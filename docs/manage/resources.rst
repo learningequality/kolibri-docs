@@ -56,7 +56,7 @@ Import channels and resources into Kolibri
 To import resources into Kolibri, follow these steps.
 
 #. Click :guilabel:`IMPORT` in the |channel| **Channels** tab on the |device| **Device** page.
-#. Choose the source option: **Kolibri Studio**, **Local network or internet**, or **Attached drive or memory card**.
+#. Choose the source option: **Kolibri Studio (online)**, **Local network or internet**, or **Attached drive or memory card**.
 
    .. figure:: /img/import-choose-source.png
      :alt: Use the radio buttons to select source for importing resources
@@ -73,7 +73,7 @@ Import from Kolibri Studio
 If the computer where Kolibri is running has an Internet connection with the sufficient bandwidth, follow these steps to import resources channels.
 
 
-#. Choose option *Kolibri Studio*, click :guilabel:`CONTINUE` and you will be able to see all the available **public** resources channels.
+#. Choose option *Kolibri Studio (online)*, click :guilabel:`CONTINUE` and you will be able to see all the available **public** resources channels.
 
    .. figure:: /img/kolibri-studio.png
      :alt: Available channels on Kolibri Studio page where you can select which public channel you want to import resources from.
@@ -92,7 +92,7 @@ If the computer where Kolibri is running has an Internet connection with the suf
 #. In the following page you will see all the details for the selected channel: description, version, total size and number of learning resources, with the information weather you have some of the resources from that channel already imported on the local device.
 
    .. figure:: /img/select-content.png
-	   :alt: 
+     :alt: 
 
 #. Click the topics links to browse through the channel resources. Use the *Select all* checkbox to import all the resources in the channel, or select only certain topics or resources. As you keep selecting, you will see the total number and size of *resources selected* at the bottom of the page.
 

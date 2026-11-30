@@ -1,4 +1,3 @@
-
 .. _manage_lessons:
 
 Lessons
@@ -33,30 +32,38 @@ To create a new |lesson| lesson, follow these steps.
    .. .. figure:: /img/lesson-options.png
      :alt: New lesson with no resources added; navigate to Options button and click to open it for more actions.
 
-4. Click :guilabel:`MANAGE RESOURCES` and select the channel from which you wish to select resources for the lesson.
+4. Click :guilabel:`MANAGE RESOURCES`. A side panel opens on the right, where you can browse the channels available on your device and select the resources for the lesson.
 
-   .. .. figure:: /img/select-lesson-resources.png
-     :alt: This window presents a list of channels from which you can choose to add resources to the lesson.
+   * If you have :ref:`saved resources to bookmarks <learn_bookmarks>`, you will also see a **Bookmarks** card, from where you can select them.
 
-5. Keep navigating the topic tree of the selected channel until you arrive to single resources. Use the checkboxes to select the resources you want to include in the lesson, and you will see a notification at the bottom of the page that the resource has been added.
+   .. TODO(screenshot): Manage resources side panel, landing view with the Search button, the Bookmarks card and the list of channels.
 
-   .. .. figure:: /img/select-lesson-resources2.png
-     :alt: 
+5. Click a channel and keep navigating the topic tree until you arrive to single resources. Use the checkboxes to select the resources you want to include in the lesson. Use the **Select all** checkbox to select all the resources listed on the page at once.
 
-6. Use the **Search** feature to look for resources about a specific subject. Write the search term in the field, and press the :guilabel:`ENTER` key or click the |search| (search) button to display the results. When you finish, click the :guilabel:`EXIT SEARCH` button to return to the list of selected resources.
-   
-   .. .. figure:: /img/search-lesson-resources.png
-     :alt: There are 3 filters available to refine the search; click to open each and select one of the options.
+   .. TODO(screenshot): topic tree view with some resources selected, and the selected resources link at the bottom of the panel.
 
-     You can filter the search results by *type* of resource (video, document, exercise...), include only those from a specific *channel*, or exclude :ref:`resources for coaches <coach_resource>`.
+6. Click the :guilabel:`SEARCH` button to look for specific resources, or to narrow down the list. Combine any of the available options:
 
+   * **Keywords**: type a word or a combination of words.
+   * **Activities**: click the type of learning activity, such as *Watch*, *Listen*, *Read*, or *Practice*.
+   * **Category**: select a category, for example a school subject, and then one of its subcategories, if available.
+   * **Language**, **Level** and **Accessibility**: open the section and activate one or more checkboxes.
+   * **Show resources**: activate the checkboxes to see only resources with specific characteristics, such as being suitable for beginners, or needing an internet connection, other materials or special software.
 
-7. Click the :guilabel:`SAVE & FINISH` button to close the **Manage resources** window and return to the main view of the lesson.
+   The matching resources are displayed automatically as you set the options.
+
+   .. note:: Only the options that match the resources available on your device are displayed. If you click :guilabel:`SEARCH` while you are inside a folder of a channel, the search is limited to that folder.
+
+   .. TODO(screenshot): search and filters view in the side panel, with the Category, Language, Level, Accessibility and Show resources sections.
+
+7. Click the link at the bottom of the panel that shows the number of selected resources (for example, *3 resources selected*) to review your selection. Use the |minus| (remove resource) button next to a resource to remove it from the selection.
+
+8. Click the :guilabel:`SAVE & FINISH` button to add the selected resources to the lesson and close the side panel. The button becomes active once you have selected at least one resource.
 
    .. figure:: /img/lesson-visible.png
      :alt:
 
-8. After you've selected the resources for the lesson, you can:
+9. After you've selected the resources for the lesson, you can:
 
    * Grab the |dragHorizontal| (drag) button to reorder lesson resources with the mouse (drag and drop).
    * Use the |chevronUp| (up) and |chevronDown| (down) buttons to reorder by keyboard navigation.
@@ -64,7 +71,7 @@ To create a new |lesson| lesson, follow these steps.
 
      You will see a confirmation notification at the bottom every time you change something in the lesson.
 
-9. To add more resources to the same lesson and keep editing if needed, follow the steps 4 to 9 again.
+10. To add more resources to the same lesson and keep editing if needed, follow the steps 4 to 8 again.
 
 
 Change lesson visibility
@@ -152,5 +159,4 @@ Whenever you see the |print| (print) and |download| (download) buttons, you will
 
 #. Click the |print| (print) button for the report you want to print or save as PDF file on your local drive. You will either have to select your paper printer device, or the *Save as PDF* option in the print dialog.
     
-#. Click the |download| (download) button for the report you want to export as CSV file on your local drive. 
-
+#. Click the |download| (download) button for the report you want to export as CSV file on your local drive.
