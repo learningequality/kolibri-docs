@@ -3,7 +3,7 @@
 Classes
 #######
 
-You can view, create and delete classes, as well as search, filter and enroll Kolibri users in them, using the |classes| **Classes** tab in your |facility| **Facility** dashboard. Default view displays the list of all classes in your facility, with the number of enrolled users for each class, and the coaches assigned.
+You can view, create, copy, rename and delete classes, as well as enroll Kolibri users in them, using the |classes| **Classes** tab in your |facility| **Facility** dashboard. Default view displays the list of all classes in your facility, with the number of enrolled users for each class, and the coaches assigned.
 
 .. figure:: /img/classes.png
   :alt: Open Facility page and navigate to Classes tab to see the the list of all the classes, and access the options to manage them.
@@ -31,12 +31,25 @@ To add a new class, follow these steps.
 #. Click :guilabel:`SAVE` to add the new class, or :guilabel:`CANCEL` to exit.
 
 
+Copy class
+----------
+
+You can create a copy of an existing class, with its learners and coaches, for example to start a new school year or a new program.
+
+#. Click the |optionsVertical| (options) button of the class in the list, or the :guilabel:`OPTIONS` button on the class page, and select **Copy class**.
+#. In the **Copy class** window, the **Class name** field is pre-filled with *Copy of* and the name of the original class. Keep it or write a different name for the new class: it must be different from the names of the existing classes.
+#. Select **Copy all learners** to enroll in the new class the same learners as in the original class (selected by default), and **Copy all coaches** to assign the same coaches. The checkboxes show the number of learners and coaches of the original class.
+#. Click :guilabel:`MAKE A COPY`. A notification tells you that the class was copied successfully.
+
+.. TODO(screenshot): Copy class window.
+
+
 Delete class
 ------------
 
 To delete class, follow these steps.
 
-#. Click :guilabel:`DELETE CLASS` for the chosen class from the list.
+#. Click the |optionsVertical| (options) button of the chosen class in the list, or the :guilabel:`OPTIONS` button on the class page, and select **Delete class**.
 #. Click :guilabel:`DELETE` in the confirmation window to proceed, or :guilabel:`CANCEL` to exit without deleting the class.
 
 .. note::
@@ -46,7 +59,7 @@ To delete class, follow these steps.
 Edit class, learners and coaches
 --------------------------------
 
-A newly created class does not have any learners or coaches. To edit a class select it from the default view in the |classes| **Classes** tab. In this view, you can change class name, add or remove currently enrolled learners and assign or remove coaches from the class.
+A newly created class does not have any learners or coaches. To edit a class select it from the default view in the |classes| **Classes** tab. In this view, you can change class name, add or remove currently enrolled learners and assign or remove coaches from the class. To enroll learners, assign coaches or remove users for many users and classes at once, use the :ref:`actions of the Users tab <bulk_class_actions>`.
 
 .. figure:: /img/new-class.png
   :alt: New class will have no enrolled learners and no assigned coaches.
@@ -113,6 +126,6 @@ Rename class
 
 To edit class name, follow these steps.
 
-#. Click on the **Edit** link next to the class’ name.
+#. Click the |optionsVertical| (options) button of the class in the list, or the :guilabel:`OPTIONS` button on the class page, and select **Rename class**.
 #. Write the new name in the **Class name** field.
 #. Click :guilabel:`SAVE` to confirm the edited information, or :guilabel:`CANCEL` to exit without saving.

@@ -120,7 +120,7 @@ Library
 
 Use the |library| **Library** tab to navigate through the channels with learning materials available in Kolibri. You can browse it as you wish, or according to indications from your teachers and coaches.
 
-Depending on how your school and teachers or coaches decided to organize the materials, you may have one or more channels available here. Follow the indications by your teachers or coaches on how to use the resources from each available channel.
+Depending on how your school and teachers or coaches decided to organize the materials, you may have one or more channels available here. Follow the indications by your teachers or coaches on how to use the resources from each available channel. If other Kolibri devices are available in your network, you may also find their libraries at the bottom of the page: read more about :ref:`other libraries <learn_other_libraries>`.
 
 .. .. figure:: img/channels.png
   :alt: 
@@ -148,9 +148,14 @@ When you open any resource or activity in Kolibri, you will see a series of icon
 * type of the resource (video, document, app, etc.)
 * title of the resource
 * progress icon indicates if you |mastered| completed the resource, or it is still |inProgress| in progress
-* |resourceList| **View resources** button allows you to see other resources in the same folder or a lesson
-* |bookmarkEmpty| **Bookmark** button allows you to save the location of the resource so you can access it easily from the |bookmark| **Bookmark** page.
-* |info| **View information** allows you to open a sidebar with additional information about the resource. Use the :guilabel:`DOWNLOAD RESOURCE` button at the bottom to download the resource files to your computer.
+* |resourceList| **View folder resources** (or **View lesson resources**, if you opened the resource from a lesson) button allows you to see other resources in the same folder or lesson
+* |bookmarkEmpty| **Save to bookmarks** button allows you to save the location of the resource so you can access it easily from the |bookmark| **Bookmarks** tab.
+* |download| **Download** button appears when you are browsing :ref:`the library of another device <learn_other_libraries>` and downloads are allowed. It adds the resource to :ref:`your downloads <learn_my_downloads>`.
+* |star| **Mark resource as complete** button appears only for the resources for which the channel curator has enabled this option in Kolibri Studio. Confirm your choice in the window that opens.
+* |forwardRounded| **Next steps** button appears once you complete the resource, and opens the **Resource completed** window.
+* |info| **View information** allows you to open a sidebar with additional information about the resource, such as the description, estimated time, level, language, author, copyright holder and license. If it is enabled in the facility settings, use the :guilabel:`SAVE TO DEVICE` button at the bottom to save the resource files on your device.
+
+If your screen is narrow, some of these buttons will be available from the |optionsHorizontal| **More options** menu.
 
 
 .. _content_types:
@@ -163,7 +168,7 @@ You may see different types of icons for activities available in Kolibri channel
 * |watchSolid| **Watch** for videos
 * |listenShaded| **Listen** for audio
 * |practiceShaded| **Practice** for exercises
-* |readShaded| **Read** for PDF and ePUB documents
+* |readShaded| **Read** for PDF and ePUB documents, and Bloom books
 * |interactShaded| **Explore** for interactive apps
 
 
@@ -174,6 +179,16 @@ When you start doing an exercise, viewing a video, or reading a document, it wil
 		:align: left
 
 	Progress indicator icons for learning resources.
+
+When you complete a resource, the **Resource completed** window opens. If you are signed in, you will see the points you earned, and if you are not, you will be invited to sign in or create an account to begin earning points. Depending on the resource, you can then:
+
+* Click :guilabel:`MOVE ON` to open the next resource in the folder.
+* Click :guilabel:`STAY HERE` to stay on the resource and keep practicing.
+* Click one of the related resources that Kolibri suggests under **You may find helpful**.
+
+You can open this window again with the |forwardRounded| **Next steps** button in the top bar of the resource.
+
+.. TODO(screenshot): Resource completed window.
 
 
 |practiceShaded| Exercises
@@ -196,7 +211,7 @@ Independent of the required action (writing an answer yourself or choosing one o
 
 	     The correct answers are not in a row; this exercise will be completed only after you give 5 correct answers one after another.
 
-#. Once you have achieved the required number of correct answers in a row, you will be rewarded points, and see the suggestion to continue. Click the card under the **Next resource** heading below to continue learning with the rest of the material in that topic.
+#. Once you have achieved the required number of correct answers in a row, you will be rewarded points, and the **Resource completed** window will open with suggestions on how to continue, for example to move on to the next resource in that topic.
 #. If you are unable to solve some questions, try reviewing the videos in that same topic, or seek help from your peers or teacher/coach.
 
 
@@ -259,7 +274,7 @@ When a video has captions available, you can choose to view them at the bottom o
 * Use the |fullscreen| (fullscreen) button in the upper right corner to open the ebook in fullscreen view.
 * With the :guilabel:`+` and :guilabel:`-` buttons you can zoom the document in and out.
 * Use the :guilabel:`Esc` key or the |fullscreen_exit| (fullscreen exit) button to close the fullscreen view and return.
-* Use the :guilabel:`DOWNLOAD RESOURCE` button below the PDF viewer to download the PDF file to your computer.
+* To save the PDF file on your device, use the :guilabel:`SAVE TO DEVICE` button in the |info| **View information** sidebar, if it is enabled in the facility settings.
 
   .. figure:: img/pdf.png
 		:alt: 
@@ -276,10 +291,27 @@ To read digital books in Kolibri you have several available controls inside the 
 * Use the |fullscreen| (fullscreen) button in the upper right corner to open the ebook in fullscreen view.
 * Close the fullscreen view with the :guilabel:`Esc` key or the |fullscreen_exit| (fullscreen exit) button.
 * Navigate through the book pages with |back| (previous page) and |forward| (next page) buttons, or with the slider control at the bottom.
-* Use the :guilabel:`DOWNLOAD RESOURCE` button below the viewer to download the ePub file to your computer.
+* To save the ePub file on your device, use the :guilabel:`SAVE TO DEVICE` button in the |info| **View information** sidebar, if it is enabled in the facility settings.
 
   .. figure:: img/epub.*
 		:alt: 
+
+|readShaded| Bloom book viewer options
+""""""""""""""""""""""""""""""""""""""
+
+Bloom books are listed as **Read** activities, with the same |readShaded| icon as PDF and ePUB documents.
+
+* Navigate through the book pages with |back| (previous page) and |forward| (next page) buttons.
+* Use the |fullscreen| (fullscreen) button in the upper right corner to open the book in fullscreen view.
+* Close the fullscreen view with the :guilabel:`Esc` key or the |fullscreen_exit| (fullscreen exit) button.
+
+Depending on the content of each book, you may also see some of these buttons, all of them, or none:
+
+* **Read aloud** activates the read aloud feature of the book.
+* **Ignore image descriptions** skips the descriptions of images.
+* **Choose language** allows you to choose the language of the book.
+
+.. TODO(screenshot): Bloom book open in the viewer.
 
 Slideshow viewer options
 """"""""""""""""""""""""
@@ -291,14 +323,17 @@ To navigate the slides of a slideshow, you may use the on-screen navigation cont
 * You can choose a specific slide by clicking the round icons at the bottom of the slideshow view. 
   
 
+.. _learn_search:
+
 Search
 ^^^^^^
 
-If you are looking for a specific subject, topic, or term, use the **Search** feature:
+If you are looking for a specific subject, topic, or term, use the **Filter and search** panel on the left side of the **Library** page. If you are using Kolibri on a smaller screen, click the |filter| :guilabel:`FILTER` button to open it.
 
-#. Type a word or combination of words you are looking for in the **Keyword**  search field located in the sidebar. If you are using Kolibri on a smaller screen, click the |filter| :guilabel:`CHECK` button to open the sidebar.
+#. Type a word or combination of words you are looking for in the **Keywords** search field.
 #. Press :guilabel:`Enter` or click the |search| (search) button to display the results.
-#. Filter the search results by type of activity, language or channel.
+#. Narrow down the results with the other options in the panel: **Categories**, **Activities**, **Language**, **Level**, **Accessibility**, and **Show resources**.
+#. The number of results and the active filters are displayed above the results. Use the *View as grid* and *View as list* buttons to change how the results are displayed.
 #. Reset the filters by clicking the **Clear all** link.
 
    .. .. figure:: img/search.png
@@ -306,12 +341,55 @@ If you are looking for a specific subject, topic, or term, use the **Search** fe
 
 
 
+.. _learn_bookmarks:
+
 Bookmarks
 ^^^^^^^^^
 
+For each resource or material you open from the |library| **Library**, you can use the |bookmarkEmpty| **Save to bookmarks** button in the upper right corner to save it.
+
+All the resources you saved to bookmarks are available in the |bookmark| **Bookmarks** tab of the |learn| **Learn** dashboard.
+
+.. TODO(screenshot): resource top bar with the Save to bookmarks button, and the Bookmarks tab with a few saved resources.
 
 
+.. _learn_other_libraries:
 
+Other libraries
+^^^^^^^^^^^^^^^
+
+If your device is connected to a network where other Kolibri devices are available, you will see the **Other libraries** section at the bottom of the |library| **Library** page. Kolibri searches for the libraries around you, and tells you when it has found all the available ones.
+
+* Click a library to browse its channels and resources.
+* Click the **More** link to see **All libraries** around you. Use the **Pin to my library page** button of a library to display it under **Pinned** on your **Library** page, and **Remove pin from my library page** to remove it.
+
+.. note:: Some libraries, like the **Kolibri Library**, need an Internet connection to browse and download resources.
+
+.. TODO(screenshot): Other libraries section of the Library page, and the All libraries page.
+
+
+.. _learn_my_downloads:
+
+Download resources from other libraries
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+If your administrator allowed learners to download resources, you can add resources from other libraries to your own device, and use them later.
+
+#. Browse a library in the **Other libraries** section, and find the resource you want.
+#. Click the |download| **Download** button on the resource card, or in the top bar when you open the resource. You will see the *Download requested* message: click **Go to downloads** to see the progress.
+#. Kolibri will download the resource when it is available in your network.
+
+You can see and manage all the downloaded resources in the |download| **My downloads** page, that you can open from the main sidebar menu (below |learn| **Learn**).
+
+* At the top you can see the **Total size of my downloads** and the **Available storage** on your device.
+* Use the **Activity type** filter to see only some types of resources, and the **Sort by** menu to order them: **Newest**, **Oldest**, **Largest file size**, or **Smallest file size**.
+* The table shows the **Name**, **File size**, **Date added** and **Status** of each resource: waiting to download, in progress, downloaded, or failed. If a download fails, Kolibri may try again after some minutes.
+* To remove resources from your device, select them with the checkboxes, click :guilabel:`REMOVE SELECTED`, and confirm by clicking :guilabel:`REMOVE`.
+* You can also click the |optionsHorizontal| **More options** button of a downloaded resource card, and select **Remove from my library**.
+
+.. note:: If your device does not have enough storage for new resources, a notification will ask you to remove some resources from **My downloads**.
+
+.. TODO(screenshot): My downloads page.
 
 
 .. _lessons:
@@ -319,7 +397,7 @@ Bookmarks
 Lessons
 ^^^^^^^
 
-Your teacher or coach may prepare a |lesson| lesson, a recommended set of learning materials for you or your class to view. You may have more than one lesson available at the time in the |classes| **Classes** tab, below the **Lessons** heading. 
+Your teacher or coach may prepare a |lesson| lesson, a recommended set of learning materials for you or your class to view. You may have more than one lesson available at the time. You will see the recent ones on the |learn| **Home** page, under the **Recent lessons** heading, and all of them in the page of the class, under the **Your lessons** heading: select one of your classes under **Your classes** on the Home page.
 
 Click on a lesson title to open its materials, and follow the indications of your teachers or coaches on how to use them.
 
@@ -332,28 +410,36 @@ Click on a lesson title to open its materials, and follow the indications of you
 Quizzes 
 ^^^^^^^
 
-If your teacher or coach scheduled an |quiz| quiz for you or your class, it will be available in the |classes| **Classes** tab, under the **Quizzes** heading. You may have more than one quiz available at the time.
+If your teacher or coach scheduled a |quiz| quiz for you or your class, and started it, you will see it on the |learn| **Home** page under the **Recent quizzes** heading, and in the page of the class under the **Your quizzes** heading: select one of your classes under **Your classes** on the Home page to open it. You may have more than one quiz available at the time.
 
 .. .. figure:: img/exams3.png
 	:alt: 
 
+The quiz cards show your progress.
 
-If the quiz is listed as *Not started*, follow these steps.
+* A quiz that you did not start yet has no progress indicator.
+* A quiz that you started but did not submit yet is marked with the |inProgress| (in-progress) icon and the number of questions left, so you can easily recognize it, and click to resume when you are ready.
+* A quiz that you submitted shows your score, for example *Score: 80%*, with the |mastered| (completed) icon. If your coach decided to show the quiz reports only after the quiz ends, you will see the |permissions| (lock) icon instead until then.
+
+To take a quiz, follow these steps.
 
 #. Click on the quiz when you are ready to start taking it.
-#. You can go on answering the questions in the order you prefer: move through questions with :guilabel:`PREVIOUS` and :guilabel:`NEXT` buttons, or click on the question number in the column on the left side.
+#. You can go on answering the questions in the order you prefer: move through the questions with the :guilabel:`PREVIOUS` and :guilabel:`NEXT` buttons, or click on a question in the list on the left side. If the quiz has more than one section, the questions are grouped by section, and you can open and close each of them. On a smaller screen, use the **Questions** menu instead (and the **Quiz sections** menu, if the quiz has more than one section).
 
    .. figure:: img/exam-detail.png
-		 :alt: 
+      :alt: 
 
-#. Each time you fill in the answer field, or select one of the available options, the question will be marked by a colored dot in the column on the left side.
+#. Each time you fill in the answer field, or select one of the available options, the question will be marked with a filled |unpublishedResource| dot in the list. The questions that you did not answer yet are marked with an empty |unpublishedChange| circle.
+#. At the top of the quiz you can see the **Time spent** on it. On a larger screen you can also see at the bottom how many questions you answered.
 #. You can review and correct your answers to all questions as many times you need before submitting.
-#. Press the *Back to quiz list* if you want to pause the quiz and come back later. 
-#. Press the button :guilabel:`SUBMIT QUIZ` when you want to submit it for grading. 
+#. Click the |close| (close) button in the upper left corner if you want to pause the quiz and come back later.
+#. Click the :guilabel:`SUBMIT QUIZ` button when you want to submit it for grading. If some of the questions are not answered, a window tells you how many, and reminds you that you cannot change your answers after you submit. Click :guilabel:`SUBMIT QUIZ` again to confirm.
 
-A quiz that you did not yet submit will be marked with the |inProgress| (in-progress) icon, so you can easily recognize it, and click to resume when you are ready.
+.. note:: If some of the resources of the quiz are missing or are not supported on your device, Kolibri will not allow you to submit the quiz, and will display a message. Ask your coach or administrator for help.
 
-Once you complete and submit a quiz, it will be marked with the |mastered| (completed) icon, but you can still click on it to see the score and review the report with your answers.
+.. TODO(screenshot): quiz page with the list of questions grouped by sections, the Time spent timer and the Submit quiz button.
+
+Once you submit a quiz, it will be marked with the |mastered| (completed) icon, and you can still click on it to see the score and review the report with your answers, as soon as it is visible. If the report is not visible yet, you will see the message *Quiz report coming soon*: you can see your quiz report when your coach ends the quiz.
 
 .. figure:: img/exam-result.png
 	:alt:  

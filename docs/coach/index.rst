@@ -20,7 +20,7 @@ Click on a class to access the progress-tracking features and create lessons, qu
 Class home
 ~~~~~~~~~~
 
-On the |dashboard| **Class Home** tab you can see the overview of the class activity and track progress of the learners on lessons and quizzes assigned to them.
+On the |dashboard| **Class Home** tab you can see the overview of the class activity and track progress of the learners on lessons and quizzes assigned to them. At the top of the page you can see the name of the class, its coaches and the number of learners.
 
 .. figure:: /img/coach-home.*
   :alt: Open the Coach page to view the list of classes
@@ -32,7 +32,7 @@ On the |dashboard| **Class Home** tab you can see the overview of the class acti
 
 To view the currently connected learner devices and check how recently they have synced with the classroom server, follow these steps
 
-#. Click the *View learner devices* link under the class name.
+#. Click the *View learner devices* link next to the number of learners.
 #. Review which learner devices are connected to the central Kolibri server, and when did they last synced the progress activity.
 
    .. .. figure:: /img/view-learners.png
@@ -79,7 +79,7 @@ As learners interact with lessons and quizzes, you can track their progress in t
 * When multiple learners are working on the same lesson or quiz, you will see a notification like *Learner1 and 3 other have started...*
 * When learners input multiple incorrect answers to a question in a lesson, the notification in the **Class activity** block will display that one or more learners |helpNeeded| need help with a specific resource.
 * You can click each notification link to review the complete progress on resource data.
-* Click :guilabel:`VIEW ALL` to access the full list of activity notifications (only the 5 most recent are displayed in the block).
+* Click :guilabel:`VIEW ALL` to access the full list of activity notifications (only the 10 most recent are displayed in the block).
 
 
 Kolibri presents actionable reports for each lesson and quiz the class learners have been assigned, together with the possibility to observe the progress by groups and individual learners.

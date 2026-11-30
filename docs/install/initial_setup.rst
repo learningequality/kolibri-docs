@@ -25,32 +25,32 @@ To do the initial setup of Kolibri for use at home, follow these steps.
 #. **Select the On my own** setup option.
    
    .. figure:: /img/on-my-own.png
-	   :alt:  
+      :alt:  
 
-	   Select On my own for personal or home use of Kolibri.
+      Select On my own for personal or home use of Kolibri.
 
 
 #. **Select the default language** for Kolibri.
 
    .. figure:: /img/select-language.png
-		 :alt:  
+       :alt:  
 
-		 Select the default Kolibri language.
+       Select the default Kolibri language.
 
    .. warning::
-	   The default language configured for content in your browser preferences might override the language you choose in this step. To ensure that Kolibri displays in the desired language, make sure to configure it as default in the browsers of all the devices that will be used to view Kolibri content.
+      The default language configured for content in your browser preferences might override the language you choose in this step. To ensure that Kolibri displays in the desired language, make sure to configure it as default in the browsers of all the devices that will be used to view Kolibri content.
 
 #. **Create a super admin account.** This user will be a **super admin**, able to manage all the content and all other Kolibri users on this device. 
 
    .. warning::
-		 **Make sure to save these super admin credentials in a safe place!** 
+       **Make sure to save these super admin credentials in a safe place!** 
 
-		 Device super admin credentials cannot be retrieved when lost, and you will have to manually create another super admin account to manage your device.
+       Device super admin credentials cannot be retrieved when lost, and you will have to manually create another super admin account to manage your device.
 
    .. .. figure:: /img/super-admin.png
-	   :alt:  
+      :alt:  
 
-		 Select the username and password for the super admin.
+       Select the username and password for the super admin.
 
 
 Once you finish the initial setup, proceed to :ref:`import some learning resources <manage_resources_ref>`, and :ref:`create users <manage_users_ref>` if more people at your home are going to be using Kolibri. Make sure to check how to :ref:`configure other devices <access_LAN>` (computers, tablets or smartphones) in the home network to access Kolibri.
@@ -65,23 +65,23 @@ Group learning
    .. figure:: /img/group-learning.png
      :alt:  
 
-     Select Group learning for use of Kolibri in group learning environments.		
-	
+     Select Group learning for use of Kolibri in group learning environments.    
+   
 
 #. **Select the name for the device**. Choose a meaningful and recognizable name because it will help you identify it during syncing and importing processes later on. If many devices are connected to your local network at the same time, the device where the Kolibri server is running must be easily recognizable for users on other devices who need to sync with it.
 
    .. figure:: /img/device-name.png
-	   :alt:  
+      :alt:  
 
-	   Select a meaningful name for the device.	
+      Select a meaningful name for the device.  
 
 
 #. **Select device type**. If you want to set up a :term:`full device <Device>` you can create a new facility, or import one from another device in your local network. To import only one or more learner accounts, select the :ref:`learn-only device <learn_only_device>`. 
 
    .. figure:: /img/select-device-type-full.png
-	   :alt:  
+      :alt:  
 
-	   Select the how do you want to set up your device.
+      Select the how do you want to set up your device.
    
 Full device
 ***********
@@ -97,9 +97,9 @@ Create a new learning facility
 #. **Type of facility**. When you create a new learning facility you can choose between **Non-formal** (libraries, orphanages, correctional facilities, youth centers, computer labs and similar), or a **Formal** type of learning facility (schools and other formal learning contexts).
 
    .. figure:: /img/facility-type-name.png
-	   :alt: Step 1 of 5. 
+      :alt: Step 1 of 5. 
 
-	   Select what type of learning environment is your learning facility and give it a name.
+      Select what type of learning environment is your learning facility and give it a name.
 
 #. Enable **Guest access**. 
 
@@ -112,9 +112,9 @@ Create a new learning facility
 #. **User account creation**.
 
    .. figure:: /img/sign-up.png
-	   :alt: Step 3 of 5. 
+      :alt: Step 3 of 5. 
 
-	   Select if anyone can create a user account for themselves, or if user accounts must be created by Kolibri admins.
+      Select if anyone can create a user account for themselves, or if user accounts must be created by Kolibri admins.
 
 
 #. **Enable passwords for learners**. Simplified sign-in, without the password requirement, allows easier access for younger learners.
@@ -122,7 +122,7 @@ Create a new learning facility
    .. .. figure:: /img/enable-passwords.png
      :alt: Step 4 of 5.
 
-	    Select if learners must type in their passwords to sign in on Kolibri.
+       Select if learners must type in their passwords to sign in on Kolibri.
 
 
 #. **Responsibilities of the administrator**. When you are setting up a Kolibri facility you need to take into consideration the relevant privacy laws and regulations. As **super admin**, you or someone you delegate will be responsible for protecting and managing the user accounts and personal information stored on the device. Review the data usage and privacy statement before finishing the facility setup.
@@ -166,7 +166,7 @@ If you are part of a wider learning environment, where several learning faciliti
 #. Select the **Import all data from an existing learning facility** option.
 
    .. figure:: /img/import-learning-facility.png
-	   :alt: 
+      :alt: 
 
 #. Any device that has Kolibri running in the local network should appear in the **Select device** window. Read more on how set up a local network in the `Kolibri Hardware Guide <https://learningequality.org/r/hardware-guide>`_.
 
@@ -195,9 +195,9 @@ If you are part of a wider learning environment, where several learning faciliti
 #. Provide the credentials (username and password) for either the **facility admin** of the facility you want to import, or for the **super admin** of the device you are importing from.
 
    .. figure:: /img/import-facility-creds.png
-		 :alt: Step 3 of 5.
+       :alt: Step 3 of 5.
 
-		 Provide admin credentials for the facility you want to import.
+       Provide admin credentials for the facility you want to import.
 
 
 #. **Create a super admin account**. The account you create in this step will be a **super admin for your device**, and be able to manage all the device content, all the facility users, and their permissions.
@@ -205,17 +205,17 @@ If you are part of a wider learning environment, where several learning faciliti
    You can choose to create a new super admin account or to use the credentials of the super admin of the device from where you imported the facility.
 
    .. warning::
-		 **Make sure to save the super admin credentials in a safe place!** 
+       **Make sure to save the super admin credentials in a safe place!** 
 
-		 Device super admin credentials cannot be retrieved when lost, and you will have to manually create another super admin account to manage your device.			
+       Device super admin credentials cannot be retrieved when lost, and you will have to manually create another super admin account to manage your device.         
 
 
 #. **Responsibilities of the administrator**. When you are setting up a Kolibri facility, especially in formal environments like schools, you need to take into consideration the relevant privacy laws and regulations. As **super admin**, you or someone you delegate, will be responsible for protecting and managing the user accounts and personal information stored on the device. Review the data usage and privacy statement before finishing the facility setup.
 
    .. figure:: /img/super-admin-resp2.png
-	   :alt: Step 5 of 5.
+      :alt: Step 5 of 5.
 
-	   Review the super admin responsibilities regarding the data usage and privacy.
+      Review the super admin responsibilities regarding the data usage and privacy.
 
 #. Wait for the facility data to load on your device. It may take some time, so please be patient. When you see the confirmation that the process is completed click the :guilabel:`Continue` button.
 
@@ -239,10 +239,13 @@ When setting up a :term:`learn-only device <Learn-only device>`, you can:
 
   Keep also in mind that if you have a coach or admin user account on the main facility, and you want to import it on a learn-only device, you will only have access to the learner features on this new device, and not the coach and admin permissions you used to have on the main facility the account is imported from.
 
+.. note::
+  After the setup, a super admin can import more users to the learn-only device, or remove them, from the **Users** tab in the **Device** page. Read more about :ref:`how to manage the users on a learn-only device <lod_users>`.
+
 #. Select the **Learn-only device** option and click the :guilabel:`Continue` button.
 
    .. figure:: /img/select-device-type-lod.png
-	   :alt:  
+      :alt:  
 
 Create a new account for an existing facility
 """""""""""""""""""""""""""""""""""""""""""""
@@ -254,12 +257,12 @@ Create a new account for an existing facility
 
 #. Any device that has Kolibri running in the local network should appear in the **Select device** window. 
 
-	 Select the device and click the :guilabel:`Continue` button.
+    Select the device and click the :guilabel:`Continue` button.
 
-	 .. warning:: **Firewalls** may impede your ability to see other devices in your local network or add them as source. If you are unable to see other devices, make sure to:
+    .. warning:: **Firewalls** may impede your ability to see other devices in your local network or add them as source. If you are unable to see other devices, make sure to:
 
-	 * disable the firewalls on all the devices that you need to sync
-	 * restart Kolibri for broadcast to take effect
+    * disable the firewalls on all the devices that you need to sync
+    * restart Kolibri for broadcast to take effect
 
 #. **Select facility**. If there are several facilities on the device, select the one you want to associate the learner account with. 
 
@@ -281,8 +284,8 @@ Import one or more accounts from an existing facility
 
    .. warning:: **Firewalls** may impede your ability to see other devices in your local network or add them as source. If you are unable to see other devices, make sure to:
 
-	 * disable the firewalls on all the devices that you need to sync
-	 * restart Kolibri for broadcast to take effect
+    * disable the firewalls on all the devices that you need to sync
+    * restart Kolibri for broadcast to take effect
 
 #. **Select facility**. If there are several facilities on the device, select the one you want to import the learner account from. 
 
@@ -293,4 +296,4 @@ Import one or more accounts from an existing facility
 
 #. Wait for the learner data to load on your device. It may take some time, so please be patient. When you see the confirmation that the process is completed, you can choose to create another learner account on the same device. Otherwise, click the :guilabel:`Finish` button.
    
-Once you finish the initial setup, you will see the :ref:`learn_home` page with the classes you have been enrolled in the main facility, and their respective assignements. If the account you just imported to your learn-only device was not enrolled in any classes on the main facility, you will see the :ref:`library` page, where you can navigate the libraries of other Kolibris in the local network, and even download some resources from them to keep in the library of your own device. 
+Once you finish the initial setup, you will see the :ref:`learn_home` page with the classes you have been enrolled in the main facility, and their respective assignements. If the account you just imported to your learn-only device was not enrolled in any classes on the main facility, you will see the :ref:`library` page, where you can navigate the libraries of other Kolibris in the local network, and even download some resources from them to keep in the library of your own device.
