@@ -8,7 +8,7 @@ By default Kolibri users can have one of 3 roles with respective permissions to 
 Learner
 =======
 
-**Learners** have access to the |learn| **Learn** dashboard with the tabs |dashboard| **Home**, |library| **Library**, and |bookmark| **Bookmark**.
+**Learners** have access to the |learn| **Learn** dashboard with the tabs |dashboard| **Home**, |library| **Library**, and |bookmark| **Bookmarks**.
 
 .. .. figure:: /img/navbar-learner.png
   :alt:
@@ -20,7 +20,7 @@ Learners can:
 Coach
 =====
 
-**Coaches** have access to the same tabs as learners, but they also have permissions to access the |coach| **Coach** dashboard with the tabs |dashboard| **Class Home**, |reports| **Reports**, and |edit| **Plan**.
+**Coaches** have access to the same tabs as learners, but they also have permissions to access the |coach| **Coach** dashboard with the tabs |dashboard| **Class home**, |lesson| **Lessons**, |quiz| **Quizzes**, |person| **Learners**, and |group| **Groups**.
 
 .. .. figure:: /img/navbar-coach.png
   :alt:
@@ -30,14 +30,12 @@ Coaches can:
 * View resources and have their progress tracked
 * Access the *Coach* dashboard
 
-  - Track progress of other users and usage stats for individual exercises (in the *Reports* tab)
-  - (in the *Plan* tab)
+  - Track progress of other users and usage stats for individual exercises (in the *Class home*, *Lessons*, *Quizzes* and *Learners* tabs)
+  - Create/Edit/Delete *Lessons* and assign them to users (in the *Lessons* tab)
+  - Create/Edit/Delete *Quizzes* and assign them to users (in the *Quizzes* tab)
+  - Create/Edit/Delete *Groups* in *Classes* and add users to them (in the *Groups* tab)
 
-    - Create/Edit/Delete *Groups* in *Classes* and add users to them
-    - Create/Edit/Delete *Quizzes* and assign them to users
-    - Create/Edit/Delete *Lessons* and assign them to users
-
-.. note:: *Facility coaches* have access to all classes, *class coaches* only to ones they are assigned to		
+.. note:: *Facility coaches* have access to all classes, *class coaches* only to ones they are assigned to    
 
 Facility admin
 ==============

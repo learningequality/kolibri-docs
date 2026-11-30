@@ -1,4 +1,3 @@
-
 .. _manage_quizzes:
 
 Quizzes
@@ -18,59 +17,101 @@ Manage quizzes
 Create new quiz
 """""""""""""""
 
-To create a new |quiz| quiz, click the :guilabel:`NEW QUIZ` button and select **Create new quiz**.
+To create a new |quiz| quiz, click the :guilabel:`NEW QUIZ` button. If there are practice quizzes available on your device, a menu opens, and you need to select **Create new quiz**. To use a ready-made quiz instead, read :ref:`how to select a practice quiz <select_practice_quiz>`.
 
 #. Fill in the field for the quiz title in the *Create new quiz* |nbrs| page.
-#. Select the *Report visibility* to learners: either after each learner submit their quiz, or after the coach ends the quiz.
-#. Select the learners and groups to whom you wish to assign the quiz under the *Recipients* heading.
-#. Quiz can have one or more sections. 
-    * You can choose between **Randomized** and **Fixed** section order (default).
-    * Click the :guilabel:`+ ADD SECTION` button to add more sections to the quiz. |br|
-#. Click the :guilabel:`+ ADD QUESTIONS` button to select and add questions from exercise resources in the library.
+#. Select the *Report visibility* to learners: either **After learner submits the quiz**, or **After coach ends the quiz**.
+#. Under the *Recipients* heading, select **Entire class**, or **Groups and individual learners**.
+
+   * If you select the second option, click the *Select* link (or *Change*, if you have already made a selection) to open the **Select groups and individual learners** side panel.
+   * Check the groups, **All ungrouped learners**, and the individual learners to whom you wish to assign the quiz, and click :guilabel:`SAVE`.
+
+#. Select the *Section order*: **Randomized** (each learner sees a different section order) or **Fixed** (each learner sees the same section order; default). When the order is **Fixed**, click the *Edit - Section order* link to change the order of the sections with the |dragHorizontal| (drag) button, or with the |chevronUp| (up) and |chevronDown| (down) buttons if you navigate by keyboard.
+#. Quiz can have one or more sections, displayed as tabs. Click the :guilabel:`+ ADD SECTION` button to add more sections to the quiz. |br|
+#. Click the :guilabel:`+ ADD QUESTIONS` button to select and add questions from exercise resources in the library. A side panel opens.
 #. Adjust the number of questions you want the quiz to contain. You can use the arrow field value modifiers with the mouse, or :guilabel:`-` and :guilabel:`+` buttons if you are using the keyboard.
 
-   * The default value is 10, and it is not recommended that you add more than 25 questions to a section.
+   * The default value is 10, and the maximum is 25 questions per section. The side panel shows how many more questions you can add to the section.
    * When you proceed, Kolibri will automatically add the chosen number of questions from the exercise resources you select in the next step.
-   * Activate the **Choose questions manually** if you prefer to select the individual questions manually (instead of letting Kolibri add random questions from the selected exercise resources).
+   * Activate the **Choose questions manually** if you prefer to select the individual questions manually (instead of letting Kolibri add random questions from the selected exercise resources). Changing this option removes your current selections.
+   * If there are fewer questions available on your device than the maximum number you can add, a warning tells you how many there are in total. Ask your administrator to add more resources to the device.
 
 #. Click the :guilabel:`CONTINUE` button.
-#. Select a channel from the library, navigate through the topic tree and activate checkboxes of the exercises you want Kolibri to add questions from, to include in the quiz. 
+#. Select a channel from the library, navigate through the topic tree and activate checkboxes of the exercises you want Kolibri to add questions from, to include in the quiz. If you have :ref:`bookmarked <learn_bookmarks>` exercises, you will also see a **Bookmarks** card.
 
-   * At the bottom of the page you can see the link **(number) resources selected** that allows you to review and change the selected resources. 
+   * At the top of the panel you can see how many resources (or questions, if you chose them manually) you can select. Use the :guilabel:`SETTINGS` button to go back and change the number of questions or the selection mode.
+   * At the bottom of the page you can see the link **(number) resources selected** that allows you to review and change the selected resources.
 
-#. Use the **Search** feature to look for topics and exercises about a specific subject. 
+#. Click the :guilabel:`SEARCH` button to look for topics and exercises about a specific subject, or to narrow down the list. Combine any of the available options:
 
-   * Write the search term in the field, press the :guilabel:`ENTER` key or click the |search| (search) button to display the results.
+   * **Keywords**: type a word or a combination of words.
+   * **Category**: select a category, for example a school subject, and then one of its subcategories, if available.
+   * **Language**, **Level** and **Accessibility**: open the section and activate one or more checkboxes.
+   * **Show resources**: activate the checkboxes to see only resources with specific characteristics, such as being suitable for beginners, or needing an internet connection, other materials or special software.
 
-   * You can filter the search results by *category* of resource, include only those from a specific *language* or *level*.
+   The matching resources are displayed automatically as you set the options.
 
-#. When you are done, click the :guilabel:`+ ADD (number) QUESTIONS` to return to the main view of the quiz.
+#. When you are done, click the :guilabel:`ADD (number) QUESTIONS` button to return to the main view of the quiz.
 #. There are several features to help you work with questions:
 
    * Click on the question title to expand and review the full content of the question, and click the title again to collapse it back.
    * Use the |collapseAll| (collapse all) and |expandAll| (expand all) buttons to open and close the full content of all questions in the section.
-   * Select and auto-replace |autoReplace| or manually replace |refresh| questions from the same resources you selected in the steps above.
+   * Use the **Select all** checkbox, or the checkboxes next to the questions, to select them. Then use the |autoReplace| (auto-replace) or |refresh| (replace) buttons to replace the selected questions with other questions from the same resources you selected in the steps above. Each question also has its own auto-replace and replace buttons.
    * Select and remove |trash| questions from the section.
    * Reorder the questions in the section by using the |dragHorizontal| (drag) button with the mouse (drag and drop), or with |chevronUp| (up) and |chevronDown| (down) buttons if you navigate by keyboard.
 
 #. Use the :guilabel:`OPTIONS` button to access the |edit| **Edit section**, |delete| **Delete section**, and |plus| **Add more questions** features.
 
-#. Click :guilabel:`SAVE` button to save the current state and continue adding or reordering questions, or the :guilabel:`SAVE & CLOSE` button, to finish editing the quiz (you will see a confirmation notification at the bottom). 
+   * **Edit section** opens the *Section settings* side panel, where you can change the section title, add an optional description, and select the *Question order*: **Randomized** (each learner sees a different question order) or **Fixed** (each learner sees the same question order; default). Click :guilabel:`APPLY SETTINGS` to confirm.
+
+#. Click :guilabel:`SAVE` button to save the current state and continue adding or reordering questions, or the :guilabel:`SAVE AND CLOSE` button, to finish editing the quiz (you will see a confirmation notification at the bottom). Both buttons are disabled until the quiz has at least one question.
+
+.. TODO(screenshot): Create new quiz page with the report visibility, recipients and section order controls.
+
+.. TODO(screenshot): side panel with the settings for the number of questions, and the resource selection view.
+
+.. _select_practice_quiz:
+
+Select a practice quiz
+""""""""""""""""""""""
+
+Practice quizzes are ready-made quizzes that you can import into a class, without having to choose the questions yourself. To use one, follow these steps.
+
+#. Click the :guilabel:`NEW QUIZ` button and select **Select quiz**. This option is available only if there are practice quizzes in the channels on your device.
+#. In the side panel, select a channel and navigate to the practice quiz you want to use. You can select only one practice quiz.
+#. Click the :guilabel:`SELECT QUIZ` button. Kolibri adds all the questions of the practice quiz to the new quiz, and creates additional sections when needed, as a section can contain up to 25 questions.
+#. Fill in the quiz title (it is not pre-filled), select the report visibility and the recipients as described above, and save the quiz.
+
+.. TODO(screenshot): side panel listing the practice quizzes.
+
+
 
 Start and end quiz
 """"""""""""""""""
 
 Newly created quizzes are by default *not started*, meaning that learners will not see them in the **Learn > Classes** view. 
 
-* Click the :guilabel:`START QUIZ` button to enable learners to see the quiz and start answering the questions. Button will change the label to indicate that the quiz is now opened for learners, and can be *ended*.
+* Click the :guilabel:`START QUIZ` button to enable learners to see the quiz and start answering the questions, and confirm by clicking :guilabel:`CONTINUE` in the window that opens. Button will change the label to indicate that the quiz is now opened for learners, and can be *ended*.
 
-* Click the :guilabel:`END QUIZ` button once the designated time had passed, and you want to stop learners from interacting with it.
+* Click the :guilabel:`END QUIZ` button once the designated time had passed, and you want to stop learners from interacting with it. Confirm by clicking :guilabel:`CONTINUE` in the window that opens: all learners will be given a final score and a quiz report, and unfinished questions will be counted as incorrect.
   
   .. .. figure:: /img/start-end-quiz.png
     :alt: 
 
+You can start and end a quiz from its own page, or from the **Status** column in the list of quizzes in the **Quizzes** tab.
+
 
 .. warning:: You can edit all the quiz features, including adding and changing questions, **until you start the quiz**. Once the quiz is **started** you will be able to edit the title, visibility of the report, recipients and the order of sections, **but you will not be able to add or change the questions**.
+
+Change report visibility
+""""""""""""""""""""""""
+
+When you create a quiz, you select when learners can see their quiz report: either after they submit the quiz, or after you end it. You can change this setting later in the **Edit** (or **Edit details**) page of the quiz.
+
+Once the quiz has ended, you can also use the **Report visible to learners** switch on the quiz page to make the report visible or not visible to learners at any time.
+
+.. note:: If your server syncs with learn-only devices, a confirmation window explains that the resource files of the quiz will be downloaded to those devices (or removed from them) when you change the visibility of the report. You can choose not to see this message again.
+
 
 
 Change quiz recipients
@@ -79,9 +120,9 @@ Change quiz recipients
 Newly created quizzes are by default visible to entire class. To change quiz *Recipients*, that is select groups or individual learners instead of the whole class, follow these steps.
 
 #. Click to open a quiz from the list in the **Quizzes** tab.
-#. Click the |optionsHorizontal| (options) button and select **Edit details** option.
-#. Select the learners and groups to whom you wish to assign the quiz under the *Recipients* heading.
-#. Click :guilabel:`SAVE` button to save the current state and continue editing, or the :guilabel:`SAVE & CLOSE` button, to finish editing the quiz (you will see a confirmation notification at the bottom). 
+#. Click the |optionsHorizontal| (options) button and select **Edit** (or **Edit details**, if the quiz has already been started) option.
+#. Under the *Recipients* heading, select **Entire class**, or **Groups and individual learners**. If you select the second option, click the *Select* link (or *Change*, if you have already made a selection) to open the **Select groups and individual learners** side panel, check the groups, **All ungrouped learners**, and the individual learners to whom you wish to assign the quiz, and click :guilabel:`SAVE`.
+#. Click :guilabel:`SAVE` button to save the current state and continue editing, or the :guilabel:`SAVE AND CLOSE` button, to finish editing the quiz (you will see a confirmation notification at the bottom). 
 
 .. .. figure:: /img/exam-visibility.png
     :alt: 
@@ -105,9 +146,9 @@ Rename quiz
 To rename quiz, follow these steps.
 
 #. Click to open a quiz from the list in the **Quizzes** tab.
-#. Click the |optionsHorizontal| (options) button and select **Edit details** option.
-#. Change the quiz title and/or the description.
-#. Click :guilabel:`SAVE` button to save the current state and continue editing, or the :guilabel:`SAVE & CLOSE` button, to finish editing the quiz (you will see a confirmation notification at the bottom). 
+#. Click the |optionsHorizontal| (options) button and select **Edit** (or **Edit details**, if the quiz has already been started) option.
+#. Change the quiz title.
+#. Click :guilabel:`SAVE` button to save the current state and continue editing, or the :guilabel:`SAVE AND CLOSE` button, to finish editing the quiz (you will see a confirmation notification at the bottom). 
 
 Delete quiz
 """""""""""
@@ -131,6 +172,8 @@ In the main view of the **Quizzes** tab you can view the summary of the progress
 * **Progress** column presents the summary of learners that |inProgress| *started* and |mastered| *completed* each quiz.
 * The **Status** column indicates whether the quiz is *opened* for learners (whether they can still answer the questions), or whether the quiz has *ended*. It also indicates whether the quiz is still visible to learners in the **Learn > Classes** view.
 
+Use the **Status** and **Recipients** filters above the table to find specific quizzes.
+
 .. .. figure:: /img/quizzes.*
   :alt: 
 
@@ -145,7 +188,7 @@ In the main view of the **Quizzes** tab you can view the summary of the progress
   
    * |correct| green check mark icon indicates the **correct** answer
    * |incorrectReport| red X mark icon indicates the **incorrect** answer
-   * |delete| gray X mark icon indicates an **unanswered** question
+   * |notStarted| gray circle icon indicates an **unanswered** question
 
      .. figure:: /img/exam-report-detail.png
        :alt: 
@@ -157,4 +200,4 @@ Whenever you see the |print| (print) and |download| (download) buttons, you will
 
 #. Click the |print| (print) button for the report you want to print or save as PDF file on your local drive. You will either have to select your paper printer device, or the *Save as PDF* option in the print dialog.
     
-#. Click the |download| (download) button for the report you want to export as CSV file on your local drive. 
+#. Click the |download| (download) button for the report you want to export as CSV file on your local drive.
