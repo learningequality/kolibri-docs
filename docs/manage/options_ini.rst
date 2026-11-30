@@ -78,6 +78,8 @@ Below example will display only English, Gujarati, Hindi, Marathi and Telugu lan
    [Deployment]
    LANGUAGES = 'en', 'gu-in', 'hi-in', 'mr', 'te'
 
+.. warning:: Use the exact ``intl_code`` values from the table below. Kolibri will not start, and will display an error, if the list contains a code that is not in the table.
+
 Kolibri currently supports the following locales:
 
 +---------------------------+-----------------+
@@ -95,11 +97,11 @@ Kolibri currently supports the following locales:
 +---------------------------+-----------------+
 | Chinese (simplified)      | ``zh-hans``     | 
 +---------------------------+-----------------+
-| Chinyanja                 | ``nyn``         | 
+| Chinyanja                 | ``ny``          | 
 +---------------------------+-----------------+
 | Farsi                     | ``fa``          | 
 +---------------------------+-----------------+
-| French                    | ``fr``          | 
+| French                    | ``fr-fr``       | 
 +---------------------------+-----------------+
 | Fulfulde Mbororoore       | ``ff-cm``       | 
 +---------------------------+-----------------+
@@ -131,7 +133,7 @@ Kolibri currently supports the following locales:
 +---------------------------+-----------------+
 | Portuguese (Mozmbique)    | ``pt-mz``       | 
 +---------------------------+-----------------+
-| Punjabi                   | ``pa-in``       | 
+| Punjabi                   | ``pa``          | 
 +---------------------------+-----------------+
 | Spanish (Latin America)   | ``es-419``      | 
 +---------------------------+-----------------+
@@ -140,6 +142,8 @@ Kolibri currently supports the following locales:
 | Swahili (Tanzania)        | ``sw-tz``       | 
 +---------------------------+-----------------+
 | Telugu                    | ``te``          | 
++---------------------------+-----------------+
+| Ukrainian                 | ``uk``          | 
 +---------------------------+-----------------+
 | Urdu (Pakistan)           | ``ur-pk``       | 
 +---------------------------+-----------------+
@@ -162,4 +166,3 @@ Kolibri currently supports the following locales:
         
          [Paths]
          CONTENT_FALLBACK_DIRS = ['/media/user/kolibri-content'; '/media/user2/kolibri-content-backup']
-    

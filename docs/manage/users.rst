@@ -3,10 +3,9 @@
 Users
 #####
 
-You can search for, filter, add, and edit user accounts in Kolibri from the |people| **Users** tab in your |facility| **Facility** dashboard.
+You can search for, filter, add, edit and delete user accounts in Kolibri from the |people| **Users** tab in your |facility| **Facility** dashboard. You can also enroll users in classes, assign coaches to classes, and delete users, for many users at once.
 
-.. figure:: /img/manage-users.png
-  :alt: Open Facility page and navigate to Users tab to see the the list of all the users, and access the options to manage them.	
+.. TODO(screenshot): Users tab of the Facility dashboard, with the list of users, the search box, the Filter link and the action buttons above the table.
 
 .. note::  If you have more than one facility on the device, you must first select a facility. Click on the name of the facility from the list to access its users.
 
@@ -23,16 +22,14 @@ Create a new user account
 
 To create a new user account, follow these steps.
 
-#. Click the :guilabel:`NEW USER` button.
-#. Fill in the required information (name, username, password).
+#. Click the :guilabel:`NEW USER` button. On a small screen you will find it in the :guilabel:`OPTIONS` menu.
+#. In the **Create new user** side panel, fill in the required information: full name, username, and password.
 #. Select the user type (*Admin*, *Coach* or *Learner*).
-#. Add demographic data (optional).
-#. Click :guilabel:`SAVE` to add the new user.
+#. Add the **Identifier**, **Birth year** and **Gender** (optional).
+#. Select one or more classes (optional). The field is **Enroll in a class** for learners, and **Assign to a class** for coaches and admins, who are assigned to the classes as coaches. Select **Enroll to all classes** (or **Assign to all classes**) to select all of them. The field is disabled if there are no classes in the facility.
+#. Click :guilabel:`SAVE AND CLOSE` to add the new user, or :guilabel:`SAVE AND ADD ANOTHER` to add this user and keep the side panel open to create another one.
 
-.. .. figure:: /img/add-new-account.png
-  :alt: 
-
-	Add new user account.
+.. TODO(screenshot): Create new user side panel.
 
 
 Coach type
@@ -43,18 +40,35 @@ When you create a new *Coach* user account, or change the type (role) to *Coach*
 * **Class coach**, that will have access to the coach dashboard and permissions to instruct ONLY the learners in the classes they are assigned to.
 * **Facility coach**, that will have access to the coach dashboard and permissions to instruct ALL the classes and the learners in the facility.
 
-.. figure:: /img/coach-type.png
-  :alt: Use the radio buttons to choose between class coach and facility coach.
+.. TODO(screenshot): radio buttons to choose between class coach and facility coach.
 
 
-Select users by type
---------------------
+Search and filter users
+-----------------------
 
-#. Click to open the selector under **User type** to see filtering options. **All** users are displayed by default.
-#. Toggle between options (learners, coaches, admins, super admins) to display the users according to type.
+Use the search box to find users by their full name or username.
 
-.. figure:: /img/select-users.png
-  :alt: 
+To filter the list of users, follow these steps.
+
+#. Click the **Filter** link to open the **Filter users** side panel.
+#. Select the filters that you want to combine:
+
+   * **User type**: select **All users**, or one or more of **Super admins**, **Learners**, **Admins** and **Coaches**.
+   * **Class**: select **All classes**, or one or more specific classes. You can search for a class by name.
+   * **Birth year**: select the first year in the **From** field and the last year in the **Up to** field.
+   * **Date created**: select a period: **All time**, **Last 7 days**, **Last 30 days**, **This month**, **Last 6 months** or **Last year**.
+
+#. Click :guilabel:`APPLY FILTERS` to display only the users that match. Click :guilabel:`CLEAR` to reset the filters in the side panel.
+
+The **Filter** link shows the number of active filters. Click the **Clear filters** link above the table to remove all of them. You can also sort the users by clicking the header of any column of the table, except the first one, with the checkboxes.
+
+.. TODO(screenshot): Filter users side panel.
+
+
+View new users
+**************
+
+To see only the users created in the last 30 days, click the :guilabel:`OPTIONS` button and select **View new users**. Click the **Back to Users** link to return to the full list.
 
 
 Edit user’s account
@@ -62,18 +76,17 @@ Edit user’s account
 
 To edit username, full name or account type, follow these steps.
 
-#. Click the :guilabel:`OPTIONS` button for the desired user and select the **Edit details** option.
-#. Edit **Full name**, **Username**, **User type**, **Identifier**, **Birth year** and **Gender** in the **Edit user details** window.
+#. Click the |optionsVertical| (options) button for the desired user and select the **Edit details** option.
+#. Edit **Full name**, **Username**, **User type**, **Identifier**, **Birth year** and **Gender** on the **Edit user details** page.
 #. Click :guilabel:`SAVE` to update the edited information, or :guilabel:`CANCEL` to exit without saving.
 
-.. figure:: /img/edit-account-info.png
-  :alt: 
+.. TODO(screenshot): Edit user details page.
 
 
 Reset user’s password
 *********************
 
-#. Click on the :guilabel:`OPTIONS` for the desired user and select the **Reset password** option.
+#. Click the |optionsVertical| (options) button for the desired user and select the **Reset password** option.
 #. Enter the new password in both fields in the **Reset user password** window.
 #. Click :guilabel:`SAVE` to confirm, or :guilabel:`CANCEL` to exit without changing the password.
 
@@ -81,14 +94,75 @@ Reset user’s password
   :alt: 
 
 
-Delete user’s account
+.. _bulk_class_actions:
+
+Enroll users in classes, assign coaches, or remove users from classes
+---------------------------------------------------------------------
+
+You can enroll learners in classes, assign coaches to classes, and remove users from classes, for many users at once.
+
+#. Select the users with the checkboxes in the table, or use the checkbox in the table header to select all the users of the page. Above the table you will see the number of selected users, and a **Clear selection** link.
+#. Click one of the action buttons above the table:
+
+   * :guilabel:`ENROLL IN CLASS` to enroll the users in one or more classes.
+   * :guilabel:`ASSIGN COACH` to assign the users as coaches of one or more classes.
+   * |remove| **Remove from class** to remove the users from one or more of their classes.
+
+#. In the side panel, select the classes from the list, or use the first option (**Enroll in all classes**, **Assign to all classes** or **Remove from all classes**) to select all of them. You can search for a class by name.
+#. Click :guilabel:`ENROLL`, :guilabel:`ASSIGN` or :guilabel:`REMOVE` to confirm. A notification tells you that the action was successful, and you can click **Undo** to cancel it.
+
+.. note::
+  * If you select coaches or admins and click :guilabel:`ENROLL IN CLASS`, they will be enrolled in the classes as learners. Use :guilabel:`ASSIGN COACH` to assign them as coaches.
+  * :guilabel:`ASSIGN COACH` is available when the selection includes at least one coach or admin. Learners in the selection cannot be assigned as coaches, and Kolibri tells you how many they are.
+  * The list of classes for **Remove from class** only includes the classes that the selected users belong to.
+  * If you close the side panel after selecting classes, Kolibri asks you if you want to discard your selection.
+
+.. TODO(screenshot): Users table with some users selected and the action buttons, and the Enroll side panel.
+
+You can also enroll and remove users, and assign coaches, one class at a time, from the class page: read more in :ref:`Edit class, learners and coaches <manage_classes_ref>`.
+
+
+Delete users
+------------
+
+Users are deleted in two steps. First they are moved to the **Deleted users** page, where they stay for 30 days and can be recovered. After 30 days Kolibri deletes them permanently.
+
+#. Click the |optionsVertical| (options) button for the desired user and select the **Delete** option. To delete several users, select them with the checkboxes and click the |trash| **Delete selected** button above the table.
+#. Read the warning in the **Delete (number) users** window, and click :guilabel:`DELETE` to confirm, or :guilabel:`CANCEL` to exit without deleting. If admins are among the selected users, you will see how many.
+#. A notification confirms that the users were deleted. Click **Undo** if you deleted them by mistake.
+
+Deleted users are signed out immediately, and they do not appear in classes, lessons, quizzes or groups. While they are in the trash their records are kept.
+
+.. note::
+  * The |trash| **Delete selected** button is disabled if your own account is among the selected users.
+  * Admins cannot delete super admins.
+
+.. TODO(screenshot): Delete users window.
+
+
+Recover deleted users
 *********************
 
-#. Click the :guilabel:`OPTIONS` for the desired user and select the **Delete** option.
-#. Click :guilabel:`DELETE` to confirm, or :guilabel:`CANCEL` to exit without deleting the account.
+To see the deleted users, click the :guilabel:`OPTIONS` button and select **View deleted users**. The **Deleted users** page shows the users deleted in the last 30 days, with the date of their **Permanent deletion**. Click the **Back to Users** link to return to the list of users.
 
-.. figure:: /img/delete-account-confirm.png
-  :alt: 
+To recover users, follow these steps.
+
+#. Select the users with the checkboxes.
+#. Click the |refresh| **Recover** button (**Recover selected**, if you selected more than one user). A notification tells you how many users were recovered.
+
+Recovered users get their accounts back, with all their data, and they are assigned again to the classes they were in before they were deleted.
+
+
+Delete users permanently
+************************
+
+You can delete users permanently from the **Deleted users** page before the 30 days have passed.
+
+#. Select the users with the checkboxes.
+#. Click the |trash| **Delete permanently** button.
+#. Click :guilabel:`DELETE` in the **Delete selected?** window to confirm, or :guilabel:`CANCEL` to exit.
 
 .. warning::
-  When you delete a user, all the records of their progress and interactions with the resources will be erased from the database.
+  When a user is permanently deleted, all the records of their progress and interactions with the resources are erased from the database. This cannot be undone.
+
+.. TODO(screenshot): Deleted users page.
