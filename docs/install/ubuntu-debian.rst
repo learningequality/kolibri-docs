@@ -161,6 +161,27 @@ To change the system service owner, you need to change the configuration of the 
 
 .. note:: Replace the ``$USER`` in commands above with the name of the user you wish to be the new Kolibri system service owner.
 
+.. _debian-daemon-env-vars:
+
+Configuring environment variables for the system service
+--------------------------------------------------------
+
+When Kolibri runs as a background system service on Debian or Ubuntu, environment variables configured in interactive shell startup files such as ``~/.bashrc`` do not apply to the service process.
+
+To pass environment variables (such as ``KOLIBRI_HOME`` or ``KOLIBRI_HTTP_PORT``) to the Kolibri system service:
+
+#. Open or create ``/etc/kolibri/daemon.conf`` with administrator privileges and add the environment variable assignments, one per line:
+
+   .. code-block:: bash
+
+     KOLIBRI_HOME=/path/to/new/home
+
+#. Restart the Kolibri service so the updated environment variables take effect:
+
+   .. code-block:: bash
+
+     sudo systemctl restart kolibri
+
 .. _kolibri_server_package:
 
 Higher performance with the ``kolibri-server`` package
