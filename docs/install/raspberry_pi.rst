@@ -42,3 +42,9 @@ Debian package
 If you already have a running Raspberry Pi set up or if you prefer to set up manually from an official Pi image, we recommend installing the :ref:`Kolibri Server Debian package <kolibri_server_package>`, which includes important optimizations such as static content caching and optimized CPU usage.
 
 Manual configuration of networking and WiFi on the Pi are outside the scope of these instructions.
+
+
+Other tips
+==========
+
+* **2.4 GHz Wi-Fi and USB 3.0 interference**: Unshielded or low-quality USB 3.0 cables and peripherals can generate 2.4 GHz radio-frequency interference that degrades Wi-Fi reliability and throughput. When operating on 2.4 GHz Wi-Fi, prefer well-shielded USB 3.0 devices and avoid leaving unused USB 3.0 peripherals connected.
