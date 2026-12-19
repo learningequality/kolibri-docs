@@ -47,6 +47,34 @@ To view the currently connected learner devices and check how recently they have
          :alt: 
 
 
+.. _coach_view_passwords:
+
+Picture passwords
+-----------------
+
+If the facility uses :ref:`picture passwords <picture_passwords>`, you will see the :guilabel:`VIEW PASSWORDS` button on the **Class Home** and **Learners** tabs.
+
+#. Click :guilabel:`VIEW PASSWORDS` to open the **All passwords** page, with the name, username and picture password of each learner in the class. Sort the list by **Name** or **Username**.
+#. Click :guilabel:`PRINT PASSWORDS`, choose **Print with images** or **Print with text only** in the **Print passwords** window, and click :guilabel:`CONTINUE`.
+#. Click the X in the top bar to go back to the class.
+
+If a learner forgets the pictures, check them here.
+
+.. TODO(screenshot): All passwords page in the coach dashboard.
+
+
+Attendance
+----------
+
+If the **Allow coaches to mark attendance** option is activated in the :ref:`facility settings <manage_facility_ref>`, you will see the **Attendance** block, where you can take the attendance of the class and review the most recent attendance sessions.
+
+* Click :guilabel:`MARK ATTENDANCE` to :ref:`take the attendance <mark_attendance>` of the class.
+* Each session shows its date and time, a bar with the proportion of learners present and absent, and the number of learners **Present** and **Absent** (only the 5 most recent sessions are displayed in the block).
+* Click :guilabel:`VIEW HISTORY` to access the :ref:`complete attendance history <attendance_history>`.
+
+Read more about :ref:`how to use attendance tracking <coach_attendance_ref>`.
+
+
 Quizzes
 -------
 
@@ -96,7 +124,7 @@ Coach support resources
 However, coach can decide to include any of these resources in :ref:`lessons <manage_lessons>` or :ref:`quizzes <manage_quizzes>`, in which case they will be visible to learners in the context of that lesson or a quiz.
 
 .. figure:: /img/coach-resource-studio.png
-  :alt: In Kolibri Studio content curators can set the visibility for a single resource, or for the entire topic.
+  :alt: In Kolibri Studio content curators can set the visibility for a single resource, or for the entire folder.
 
   Setting the visibility of resources in Kolibri Studio.
 
@@ -115,3 +143,4 @@ Coach resources and channels that contain them are marked with the |coachContent
   quizzes
   learners
   groups
+  attendance

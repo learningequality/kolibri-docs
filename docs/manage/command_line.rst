@@ -54,7 +54,7 @@ For example (``Channel ID`` without angle brackets ``<...>``):
   kolibri manage importchannel network a9b25ac9814742c883ce1b0579448337
   kolibri manage importcontent network a9b25ac9814742c883ce1b0579448337
 
-.. warning:: When you import channels from the command line, you still must use the **32 digit channel ID**, as the :ref:`command will not work with the token <id_token>`. Make sure to receive the correct channel ID from the person who curated the unlisted channel you need to import, or refer to `Kolibri Studio user guide <https://kolibri-studio.readthedocs.io/en/latest/share_channels.html#make-channels-available-for-import-into-kolibri>`_ how to find it in Studio user interface, if you have channel editor access.
+.. note:: The ``importchannel network`` command accepts either the **32 digit channel ID** or the :ref:`channel token <id_token>`, for example the token of a channel from the Community Library. The ``importcontent`` commands, and the commands that import from a local drive, still require the **32 digit channel ID**. Make sure to receive the correct channel ID from the person who curated the unlisted channel you need to import, or refer to `Kolibri Studio user guide <https://kolibri-studio.readthedocs.io/en/latest/share_channels.html#make-channels-available-for-import-into-kolibri>`_ how to find it in Studio user interface, if you have channel editor access.
 
 Import channels from local drive
 ********************************

@@ -129,3 +129,18 @@ To edit class name, follow these steps.
 #. Click the |optionsVertical| (options) button of the class in the list, or the :guilabel:`OPTIONS` button on the class page, and select **Rename class**.
 #. Write the new name in the **Class name** field.
 #. Click :guilabel:`SAVE` to confirm the edited information, or :guilabel:`CANCEL` to exit without saving.
+
+
+.. _print_picture_passwords:
+
+Print picture passwords
+***********************
+
+If the facility uses :ref:`picture passwords <picture_passwords>`, you can view and print the passwords of all the learners in a class, to give them to the learners.
+
+#. Open the class page and click the :guilabel:`OPTIONS` button, then select **Print picture passwords**. This option is not available in the options button of the class in the list, and it is not shown if the facility does not use picture passwords.
+#. The **All passwords** page lists the **Name**, **Username** and **Password** (3 pictures) of each learner. Click the column headings to sort the list by name or username.
+#. Click :guilabel:`PRINT PASSWORDS`. In the **Print passwords** window, choose **Print with images** (default) or **Print with text only**, and check the preview, with the name, username and the 3 numbered pictures of each learner.
+#. Click :guilabel:`CONTINUE` to open the print window of your browser, or :guilabel:`CANCEL` to exit. Each learner's name, username and password are printed on a separate card.
+
+.. TODO(screenshot): All passwords page and Print passwords window.

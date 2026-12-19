@@ -28,6 +28,19 @@ To sign in to **Kolibri** and start learning, follow these steps:
 
 If you have used the same device before, you may see the field to directly type in your username and password (if required) on the main sign in page.
 
+If your facility uses :ref:`picture passwords <picture_passwords>`, you can sign in by selecting your pictures:
+
+#. Click the *Sign in with pictures* link.
+#. Select your 3 pictures, in order. The pictures you select appear in the 3 numbered boxes. To change one, unselect it and select another.
+#. Click the arrow button.
+#. In the **Is this you?** window, check your name and pictures, and click the check mark (**Yes**) to continue. Click the X (**No, go back**) if the name is not yours.
+
+If the pictures are not right, you will see the **Wrong pictures, try again.** message. If you forget your pictures, ask your coach: coaches can see them in the class. Use the *Sign in with username* link to go back to the username field.
+
+You can see your own pictures in your |profile| **Profile** page, in the **Password** row.
+
+.. TODO(screenshot): Sign in page with the 12 pictures, and the Is this you? window.
+
 If the device you are using has more than one facility, you will have to select the facility (for example you school name) that your account is associated with, and only then input your username and password (if required). 
 
 .. .. figure:: img/login-modal-facility.png
@@ -129,12 +142,12 @@ Depending on how your school and teachers or coaches decided to organize the mat
 Navigate Kolibri folders with breadcrumb links
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-When you are browsing through folders in a Kolibri channel, **breadcrumb** links indicate previously visited, more general topics. Current folder is at the last position, and you can click any of the previous links in the breadcrumb to go back to a specific broader topic.
+When you are browsing through folders in a Kolibri channel, **breadcrumb** links indicate previously visited parent folders. Current folder is at the last position, and you can click any of the previous links in the breadcrumb to go back to a specific parent folder.
 
 .. figure:: img/breadcrumbs.png
 	:alt: 
 
-If the full length of the breadcrumbs becomes too wide for the width of your display, the more general topics will be hidden. Click the leftmost down arrow button to access them.
+If the full length of the breadcrumbs becomes too wide for the width of your display, the parent folders will be hidden. Click the leftmost down arrow button to access them.
 
 .. figure:: img/breadcrumbs-folded.png
 	:alt: Click the expand more button to reveal folded breadcrumb links.
@@ -154,6 +167,9 @@ When you open any resource or activity in Kolibri, you will see a series of icon
 * |star| **Mark resource as complete** button appears only for the resources for which the channel curator has enabled this option in Kolibri Studio. Confirm your choice in the window that opens.
 * |forwardRounded| **Next steps** button appears once you complete the resource, and opens the **Resource completed** window.
 * |info| **View information** allows you to open a sidebar with additional information about the resource, such as the description, estimated time, level, language, author, copyright holder and license. If it is enabled in the facility settings, use the :guilabel:`SAVE TO DEVICE` button at the bottom to save the resource files on your device.
+
+  .. note::
+    In the Kolibri desktop app, your system asks you where to save the file, or saves it in the **Downloads** folder. In the Kolibri app for Android, the file is saved in the **Downloads** folder of your device, and Kolibri shows the messages *Downloading (file name)…* and *Saved (file name) to Downloads* (or *Could not download (file name)* if something goes wrong).
 
 If your screen is narrow, some of these buttons will be available from the |optionsHorizontal| **More options** menu.
 
@@ -211,8 +227,8 @@ Independent of the required action (writing an answer yourself or choosing one o
 
 	     The correct answers are not in a row; this exercise will be completed only after you give 5 correct answers one after another.
 
-#. Once you have achieved the required number of correct answers in a row, you will be rewarded points, and the **Resource completed** window will open with suggestions on how to continue, for example to move on to the next resource in that topic.
-#. If you are unable to solve some questions, try reviewing the videos in that same topic, or seek help from your peers or teacher/coach.
+#. Once you have achieved the required number of correct answers in a row, you will be rewarded points, and the **Resource completed** window will open with suggestions on how to continue, for example to move on to the next resource in that folder.
+#. If you are unable to solve some questions, try reviewing the videos in that same folder, or seek help from your peers or teacher/coach.
 
 
 |pointsActive| Points
@@ -328,17 +344,32 @@ To navigate the slides of a slideshow, you may use the on-screen navigation cont
 Search
 ^^^^^^
 
-If you are looking for a specific subject, topic, or term, use the **Filter and search** panel on the left side of the **Library** page. If you are using Kolibri on a smaller screen, click the |filter| :guilabel:`FILTER` button to open it.
+If you are looking for a specific subject, topic, or term, use the search bar at the top of the |library| **Library** page.
 
-#. Type a word or combination of words you are looking for in the **Keywords** search field.
-#. Press :guilabel:`Enter` or click the |search| (search) button to display the results.
-#. Narrow down the results with the other options in the panel: **Categories**, **Activities**, **Language**, **Level**, **Accessibility**, and **Show resources**.
-#. The number of results and the active filters are displayed above the results. Use the *View as grid* and *View as list* buttons to change how the results are displayed.
-#. Reset the filters by clicking the **Clear all** link.
+#. Click the **Find something to learn** field. If you already searched before, Kolibri shows your **Recent searches**: select one to search for it again.
+#. Type a word or combination of words you are looking for. While you type, Kolibri suggests matching resources, with their activity type (for example *Read* or *Watch*). Select a suggestion to go directly to that resource.
+#. Press :guilabel:`Enter` or click the |search| (start search) button to display all the results.
+#. The number of results is displayed above them (for example *4 results*, or *More than 25 results* if there are many). If nothing matches your search, you will see *0 results*. Use the *View as list* and *View as grid* buttons to change how the results are displayed.
+#. Narrow down the results with the filter buttons under the search bar:
 
-   .. .. figure:: img/search.png
-		 :alt: Use the select controls to filter the results by channel or type.
+   * Your search words, with an X button to remove them.
+   * Quick filters for some of the activity types (for example **Read** or **Watch**) and categories (for example **Basic skills**). Click a button to apply the filter, and click it again to remove it. Kolibri shows only the quick filters that are available for the results.
+   * :guilabel:`All filters`, to open the **All filters** panel with the **Activities** (**Explore**, **Listen**, **Practice**, **Read**, **Reflect** and **Watch**), **Category**, **Language**, **Level**, **Accessibility** and **Show resources** options. The options that are not available for the current results are disabled. Close the panel with the X button.
 
+   On small screens the elements under the search bar are rearranged to fit the screen, and the **All filters** panel covers the whole visible area.
+
+#. Click **Clear all** to remove the search words and all the filters.
+
+   .. TODO(screenshot): Library page with the search bar, the filter buttons and the results.
+
+   .. TODO(screenshot): the **All filters** panel.
+
+Search in a folder
+""""""""""""""""""
+
+When you open a channel or a folder from the Library, the search field changes to **Search in folder** and the name of the folder, and Kolibri looks for results only inside that folder. The results page has the same filter buttons and the :guilabel:`All filters` panel. When the same resource is found in two or more folders or channels, its card shows a link with the number of locations at the bottom, for example *5 locations*. Click the link to open a window with the details of those locations, which are also links to go to each of them. Click :guilabel:`CLOSE` to go back to the search results.
+
+.. TODO(screenshot): search results inside a folder.
 
 
 .. _learn_bookmarks:

@@ -18,8 +18,8 @@ Kolibri currently supports the following combinations of operating systems and b
 * iOS 10+: Safari, Chrome and Firefox
 
 .. warning:: 
-  *	Videos resources in Kolibri are in MP4 file format. While most browsers do not require additional plugins or codecs, open source platforms and browsers will require you to install codecs separately. If you encounter the error *No compatible source was found for this media* when you try to play videos in Firefox on Ubuntu for example, you must install the `restricted extras package <https://help.ubuntu.com/community/RestrictedFormats>`__.
-  *	**If you are still unable to view videos in open source browsers like Chromium or Firefox, try using Google Chrome**.
+  * Videos resources in Kolibri are in MP4 file format. While most browsers do not require additional plugins or codecs, open source platforms and browsers will require you to install codecs separately. If you encounter the error *No compatible source was found for this media* when you try to play videos in Firefox on Ubuntu for example, you must install the `restricted extras package <https://help.ubuntu.com/community/RestrictedFormats>`__.
+  * **If you are still unable to view videos in open source browsers like Chromium or Firefox, try using Google Chrome**.
 
 Set up access on other devices
 ******************************
@@ -37,6 +37,8 @@ For example, if Kolibri server is installed and started on a computer with the a
 
       Find the IP/Server URL in the Device > Info tab.
   
+  * Instead of the IP address you can use the address with the name of the device, listed in the same **Server URLs**, for example ``http://schoolserver1.local:8080``. You can change the name of the device in the :ref:`Device info <device_info>`.
+
   * You can also use the ``ipconfig`` command on Windows or ``ifconfig`` command on Linux and macOS to find the externally visible IP address of the device running the Kolibri.
 
 

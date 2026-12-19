@@ -37,12 +37,12 @@ To create a new |quiz| quiz, click the :guilabel:`NEW QUIZ` button. If there are
    * If there are fewer questions available on your device than the maximum number you can add, a warning tells you how many there are in total. Ask your administrator to add more resources to the device.
 
 #. Click the :guilabel:`CONTINUE` button.
-#. Select a channel from the library, navigate through the topic tree and activate checkboxes of the exercises you want Kolibri to add questions from, to include in the quiz. If you have :ref:`bookmarked <learn_bookmarks>` exercises, you will also see a **Bookmarks** card.
+#. Select a channel from the library, navigate through the folders and activate checkboxes of the exercises you want Kolibri to add questions from, to include in the quiz. If you have :ref:`bookmarked <learn_bookmarks>` exercises, you will also see a **Bookmarks** card.
 
    * At the top of the panel you can see how many resources (or questions, if you chose them manually) you can select. Use the :guilabel:`SETTINGS` button to go back and change the number of questions or the selection mode.
    * At the bottom of the page you can see the link **(number) resources selected** that allows you to review and change the selected resources.
 
-#. Click the :guilabel:`SEARCH` button to look for topics and exercises about a specific subject, or to narrow down the list. Combine any of the available options:
+#. Click the :guilabel:`SEARCH` button to look for folders and exercises about a specific subject, or to narrow down the list. Combine any of the available options:
 
    * **Keywords**: type a word or a combination of words.
    * **Category**: select a category, for example a school subject, and then one of its subcategories, if available.
@@ -201,3 +201,5 @@ Whenever you see the |print| (print) and |download| (download) buttons, you will
 #. Click the |print| (print) button for the report you want to print or save as PDF file on your local drive. You will either have to select your paper printer device, or the *Save as PDF* option in the print dialog.
     
 #. Click the |download| (download) button for the report you want to export as CSV file on your local drive.
+
+When you print a list, the menus and buttons are left out. In the **Lessons**, **Quizzes** and **Learners** lists and in the attendance history, the printed page shows the filters that you selected (for example **Status**, **Recipients** or **Date range**) at the top.

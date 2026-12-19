@@ -38,9 +38,9 @@ To create a new |lesson| lesson, follow these steps.
 
    .. TODO(screenshot): Manage resources side panel, landing view with the Search button, the Bookmarks card and the list of channels.
 
-5. Click a channel and keep navigating the topic tree until you arrive to single resources. Use the checkboxes to select the resources you want to include in the lesson. Use the **Select all** checkbox to select all the resources listed on the page at once.
+5. Click a channel and keep navigating the folders until you arrive to single resources. Use the checkboxes to select the resources you want to include in the lesson. Use the **Select all** checkbox to select all the resources listed on the page at once.
 
-   .. TODO(screenshot): topic tree view with some resources selected, and the selected resources link at the bottom of the panel.
+   .. TODO(screenshot): folder view with some resources selected, and the selected resources link at the bottom of the panel.
 
 6. Click the :guilabel:`SEARCH` button to look for specific resources, or to narrow down the list. Combine any of the available options:
 
@@ -160,3 +160,5 @@ Whenever you see the |print| (print) and |download| (download) buttons, you will
 #. Click the |print| (print) button for the report you want to print or save as PDF file on your local drive. You will either have to select your paper printer device, or the *Save as PDF* option in the print dialog.
     
 #. Click the |download| (download) button for the report you want to export as CSV file on your local drive.
+
+When you print a list, the menus and buttons are left out. In the **Lessons**, **Quizzes** and **Learners** lists and in the attendance history, the printed page shows the filters that you selected (for example **Status**, **Recipients** or **Date range**) at the top.

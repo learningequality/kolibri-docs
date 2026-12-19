@@ -68,7 +68,7 @@ Group learning
      Select Group learning for use of Kolibri in group learning environments.    
    
 
-#. **Select the name for the device**. Choose a meaningful and recognizable name because it will help you identify it during syncing and importing processes later on. If many devices are connected to your local network at the same time, the device where the Kolibri server is running must be easily recognizable for users on other devices who need to sync with it.
+#. **Select the name for the device**. Choose a meaningful and recognizable name because it will help you identify it during syncing and importing processes later on. If many devices are connected to your local network at the same time, the device where the Kolibri server is running must be easily recognizable for users on other devices who need to sync with it. As you type, Kolibri shows under the field the address where the device will be reachable in your local network, for example ``http://schoolserver1.local:8080`` (the name in lowercase and without spaces). You can change the name later in the :ref:`Device info <device_info>`.
 
    .. figure:: /img/device-name.png
       :alt:  

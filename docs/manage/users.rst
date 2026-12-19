@@ -24,6 +24,12 @@ To create a new user account, follow these steps.
 
 #. Click the :guilabel:`NEW USER` button. On a small screen you will find it in the :guilabel:`OPTIONS` menu.
 #. In the **Create new user** side panel, fill in the required information: full name, username, and password.
+
+   .. note::
+     If the facility uses :ref:`picture passwords <picture_passwords>`, the side panel for a *Learner* does not have password fields: it shows the **Signing in** message, explaining that Kolibri automatically assigns a picture password after the user is created. Coaches and admins still need a password.
+
+     The picture password is not displayed after you click :guilabel:`SAVE AND CLOSE`. To see it, click the |optionsVertical| (options) button of the new user in the **Users** table and select **Edit details**, or :ref:`print the picture passwords of the class <print_picture_passwords>`.
+
 #. Select the user type (*Admin*, *Coach* or *Learner*).
 #. Add the **Identifier**, **Birth year** and **Gender** (optional).
 #. Select one or more classes (optional). The field is **Enroll in a class** for learners, and **Assign to a class** for coaches and admins, who are assigned to the classes as coaches. Select **Enroll to all classes** (or **Assign to all classes**) to select all of them. The field is disabled if there are no classes in the facility.
