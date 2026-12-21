@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kolibri 0.15\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-04-25 15:56-0700\n"
+"POT-Creation-Date: 2026-12-18 17:13-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -19,147 +19,160 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.12.1\n"
 
-#: ../../coach/groups.rst:5
-msgid "Manage groups"
+#: ../../coach/groups.rst:4
+msgid "Groups"
 msgstr ""
 
-#: ../../coach/groups.rst:7
+#: ../../coach/groups.rst:6
 msgid ""
 "In case you need to further divide learners inside classes, for example "
 "to address the different progress needs, you can use the **groups** "
 "feature. Create and delete groups, as well as assign learners to them "
-"from the |group| **Groups** sub-tab in the |edit| **Plan** tab of your "
-"|coach| **Coach** dashboard. Default view displays the list of all groups"
-" for the selected class, with the number of assigned learners for each "
-"group."
+"from the |group| **Groups** tab in the |coach| **Coach** dashboard. "
+"Default view displays the list of all groups for the selected class, with"
+" the number of assigned learners for each group. Click the *Learn more* "
+"link to read a short description of the groups feature."
 msgstr ""
 
-#: ../../coach/groups.rst:13
+#: ../../coach/groups.rst:-1
+msgid "Navigate to Groups tab to view and manage groups."
+msgstr ""
+
+#: ../../coach/groups.rst:12
 msgid ""
 "To manage Kolibri groups you must sign in as **coach**, **admin** or "
 "**super admin**."
 msgstr ""
 
-#: ../../coach/groups.rst:19 ../../coach/index.rst:22 ../../coach/index.rst:158
-#: ../../coach/lessons.rst:21 ../../coach/quizzes.rst:19
-#: ../../coach/reports_groups.rst:20 ../../coach/reports_learners.rst:22
-#: ../../coach/reports_lessons.rst:14 ../../coach/reports_quizzes.rst:14
-msgid ""
-"Captions for the video are available in English, French, Swahili, Arabic,"
-" Hindi, Marathi and Brazilian Portuguese."
+#: ../../coach/groups.rst:15
+msgid "Manage groups"
 msgstr ""
 
-#: ../../coach/groups.rst:22
+#: ../../coach/groups.rst:18
 msgid "Create a new group"
 msgstr ""
 
-#: ../../coach/groups.rst:24
+#: ../../coach/groups.rst:20
 msgid "To create a new learner group, follow these steps."
 msgstr ""
 
-#: ../../coach/groups.rst:26
+#: ../../coach/groups.rst:22
 msgid "Click the :guilabel:`NEW GROUP` button."
 msgstr ""
 
-#: ../../coach/groups.rst:27
+#: ../../coach/groups.rst:23
 msgid "Give group a desired name."
 msgstr ""
 
-#: ../../coach/groups.rst:28
+#: ../../coach/groups.rst:24
 msgid ""
 "Click :guilabel:`SAVE` to confirm, or :guilabel:`CANCEL` to exit without "
 "creating a group."
 msgstr ""
 
-#: ../../coach/groups.rst:32
+#: ../../coach/groups.rst:28
 msgid "Enroll learners in a group"
 msgstr ""
 
+#: ../../coach/groups.rst:30 ../../coach/groups.rst:47
+msgid "Click to open the desired group in the **Groups** tab."
+msgstr ""
+
+#: ../../coach/groups.rst:31
+msgid ""
+"Click the :guilabel:`ENROLL LEARNERS` button, or select **Enroll "
+"learners** from the **Options** menu of the group in the list."
+msgstr ""
+
+#: ../../coach/groups.rst:33
+msgid ""
+"List in this view contains all the learners currently **not** enrolled in"
+" the selected group, in pages of 10 learners."
+msgstr ""
+
 #: ../../coach/groups.rst:34
-msgid "Click to open the desired group in the **Groups** sub-tab."
+msgid ""
+"The **Current groups** column shows the other groups each learner is "
+"enrolled in."
 msgstr ""
 
 #: ../../coach/groups.rst:35
-msgid "Click the :guilabel:`ENROLL LEARNERS` button."
-msgstr ""
-
-#: ../../coach/groups.rst:37
-msgid ""
-"List in this view contains all the learners currently **not** enrolled in"
-" the selected group."
-msgstr ""
-
-#: ../../coach/groups.rst:38
 msgid "You can search for a specific learner by name."
 msgstr ""
 
-#: ../../coach/groups.rst:44
+#: ../../coach/groups.rst
+msgid "Navigate to Groups tab to view and manage learners and groups."
+msgstr ""
+
+#: ../../coach/groups.rst:41
 msgid ""
 "Use checkboxes to select all the learners in the list, or the search "
 "field for specific learners you want to enroll in the group."
 msgstr ""
 
-#: ../../coach/groups.rst:45
+#: ../../coach/groups.rst:42
 msgid ""
 "Click :guilabel:`CONFIRM` to finish enrolling the selected learners and "
 "return to the group page."
 msgstr ""
 
-#: ../../coach/groups.rst:48
+#: ../../coach/groups.rst:45
 msgid "Remove learners from group"
 msgstr ""
 
-#: ../../coach/groups.rst:50
-msgid "Click :guilabel:`REMOVE` for the chosen learner."
-msgstr ""
-
-#: ../../coach/groups.rst:51
+#: ../../coach/groups.rst:48
 msgid ""
-"Click :guilabel:`REMOVE` to confirm, or :guilabel:`CANCEL` to exit "
-"without removing the learner."
+"Click the :guilabel:`REMOVE` button next to the learner you want to "
+"remove from the group."
 msgstr ""
 
-#: ../../coach/groups.rst:55
+#: ../../coach/groups.rst:49
+msgid ""
+"Click :guilabel:`REMOVE` in the confirmation window to proceed, or "
+":guilabel:`CANCEL` to exit without removing the learner."
+msgstr ""
+
+#: ../../coach/groups.rst:53
 msgid "Rename group"
 msgstr ""
 
-#: ../../coach/groups.rst:57
+#: ../../coach/groups.rst:55
 msgid "To rename group, follow these steps."
 msgstr ""
 
-#: ../../coach/groups.rst:59 ../../coach/groups.rst:70
+#: ../../coach/groups.rst:57
 msgid ""
-"Click the :guilabel:`OPTIONS` button on the right edge of the desired "
-"group."
+"Click the **Options** button next to the group in the list, or the "
+"|optionsHorizontal| (options) button inside the group page, and select "
+"**Rename group**."
 msgstr ""
 
-#: ../../coach/groups.rst:60
-msgid "Select the **Rename** option."
-msgstr ""
-
-#: ../../coach/groups.rst:61
+#: ../../coach/groups.rst:58
 msgid "Input the new name for the group in the confirmation window."
 msgstr ""
 
-#: ../../coach/groups.rst:62
+#: ../../coach/groups.rst:59
 msgid ""
 "Click the :guilabel:`SAVE` button to proceed, or :guilabel:`CANCEL` to "
 "exit without renaming the group."
 msgstr ""
 
-#: ../../coach/groups.rst:66
+#: ../../coach/groups.rst:63
 msgid "Delete group"
 msgstr ""
 
-#: ../../coach/groups.rst:68
+#: ../../coach/groups.rst:65
 msgid "To delete a group, follow these steps."
 msgstr ""
 
-#: ../../coach/groups.rst:71
-msgid "Select the **Delete** option."
+#: ../../coach/groups.rst:67
+msgid ""
+"Click the **Options** button next to the group in the list and select "
+"**Delete**, or click the |optionsHorizontal| (options) button inside the "
+"group page and select **Delete group**."
 msgstr ""
 
-#: ../../coach/groups.rst:72
+#: ../../coach/groups.rst:68
 msgid ""
 "Click the :guilabel:`DELETE` button in the confirmation window to "
 "proceed, or :guilabel:`CANCEL` to exit without deleting the group."
@@ -184,109 +197,120 @@ msgid ""
 "lessons, quizzes and groups."
 msgstr ""
 
+#: ../../coach/index.rst:13 ../../coach/index.rst:28
+msgid "Open the Coach page to view the list of classes"
+msgstr ""
+
 #: ../../coach/index.rst:13
 msgid ""
 "Choose one of the classes from this view to access the Kolibri coach "
 "features."
 msgstr ""
 
-#: ../../coach/index.rst:15
-msgid ""
-"Kolibri progress tracking features are available by default in the "
-"*classroom model*, when learner devices are in the same local network as "
-"those used by coaches. However, in case of the at-home usage on personal "
-"devices, it is necessary to :ref:`sync facility data between devices "
-"<sync_facility>` for coaches to be able to track learner interactions "
-"with resources that happen while they are outside of the local network."
-msgstr ""
-
-#: ../../coach/index.rst:29
+#: ../../coach/index.rst:21
 msgid "Class home"
 msgstr ""
 
-#: ../../coach/index.rst:31
+#: ../../coach/index.rst:23
 msgid ""
 "On the |dashboard| **Class Home** tab you can see the overview of the "
 "class activity and track progress of the learners on lessons and quizzes "
-"assigned to them."
+"assigned to them. At the top of the page you can see the name of the "
+"class, its coaches and the number of learners."
 msgstr ""
 
-#: ../../coach/index.rst:36
+#: ../../coach/index.rst:28
 msgid "Class Home presents an overview of learner progress and activity."
 msgstr ""
 
-#: ../../coach/index.rst:40 ../../coach/reports_quizzes.rst:4
+#: ../../coach/index.rst:33
+msgid ""
+"To view the currently connected learner devices and check how recently "
+"they have synced with the classroom server, follow these steps"
+msgstr ""
+
+#: ../../coach/index.rst:35
+msgid "Click the *View learner devices* link next to the number of learners."
+msgstr ""
+
+#: ../../coach/index.rst:36
+msgid ""
+"Review which learner devices are connected to the central Kolibri server,"
+" and when did they last synced the progress activity."
+msgstr ""
+
+#: ../../coach/index.rst:44
+msgid "Click the *Information about sync statuses* link for more details."
+msgstr ""
+
+#: ../../coach/index.rst:51 ../../coach/quizzes.rst:4
 msgid "Quizzes"
 msgstr ""
 
-#: ../../coach/index.rst:42
+#: ../../coach/index.rst:53
 msgid ""
 "You can review the progress of learners on the assigned quizzes in the "
 "|quiz| **Quizzes** block."
 msgstr ""
 
-#: ../../coach/index.rst:44
+#: ../../coach/index.rst:55
 msgid ""
 "Progress bar will indicate how many learners have |inProgress| started "
 "and |mastered| completed the quiz."
 msgstr ""
 
-#: ../../coach/index.rst:45
-msgid ""
-"You can click on the progress bar to open the complete quiz data in the "
-"|reports| **Reports** tab."
+#: ../../coach/index.rst:56
+msgid "You can click on the progress bar to open the complete quiz data."
 msgstr ""
 
-#: ../../coach/index.rst:46
+#: ../../coach/index.rst:57
 msgid ""
 "Click :guilabel:`VIEW ALL` to access the full list of notifications about"
 " quizzes (only the 3 most recent are displayed in the block)."
 msgstr ""
 
-#: ../../coach/index.rst:49
+#: ../../coach/index.rst:60
 msgid "**Quizzes** were known as **Exams** in Kolibri versions prior to 0.12."
 msgstr ""
 
-#: ../../coach/index.rst:53 ../../coach/reports_lessons.rst:4
+#: ../../coach/index.rst:64 ../../coach/lessons.rst:4
 msgid "Lessons"
 msgstr ""
 
-#: ../../coach/index.rst:55
+#: ../../coach/index.rst:66
 msgid ""
 "You can review the progress of learners on the assigned lessons in the "
 "|lesson| **Lessons** block."
 msgstr ""
 
-#: ../../coach/index.rst:57
+#: ../../coach/index.rst:68
 msgid ""
 "Progress bar will indicate how many learners have |inProgress| started "
 "and |mastered| completed the lesson, and if they |helpNeeded| need help "
 "with some of the resources in it."
 msgstr ""
 
-#: ../../coach/index.rst:58
-msgid ""
-"You can click on the progress bar to open the complete lesson data in the"
-" |reports| **Reports** tab."
+#: ../../coach/index.rst:69
+msgid "You can click on the progress bar to open the complete lesson data."
 msgstr ""
 
-#: ../../coach/index.rst:59
+#: ../../coach/index.rst:70
 msgid ""
 "Click :guilabel:`VIEW ALL` to access the full list of notification about "
 "lessons (only the 3 most recent are displayed in the block)."
 msgstr ""
 
-#: ../../coach/index.rst:63
+#: ../../coach/index.rst:74
 msgid "Class activity"
 msgstr ""
 
-#: ../../coach/index.rst:65
+#: ../../coach/index.rst:76
 msgid ""
 "As learners interact with lessons and quizzes, you can track their "
 "progress in the **Class activity** block."
 msgstr ""
 
-#: ../../coach/index.rst:67
+#: ../../coach/index.rst:78
 msgid ""
 "When learners start or complete lessons, you will see one notification "
 "displaying the title of the lesson they |inProgress| started or "
@@ -295,100 +319,43 @@ msgid ""
 " see only the quiz title notification."
 msgstr ""
 
-#: ../../coach/index.rst:68
+#: ../../coach/index.rst:79
 msgid ""
 "When multiple learners are working on the same lesson or quiz, you will "
 "see a notification like *Learner1 and 3 other have started...*"
 msgstr ""
 
-#: ../../coach/index.rst:69
+#: ../../coach/index.rst:80
 msgid ""
 "When learners input multiple incorrect answers to a question in a lesson,"
 " the notification in the **Class activity** block will display that one "
 "or more learners |helpNeeded| need help with a specific resource."
 msgstr ""
 
-#: ../../coach/index.rst:70
+#: ../../coach/index.rst:81
 msgid ""
-"You can click each notification link to review the complete resource data"
-" in the |reports| **Reports** tab."
+"You can click each notification link to review the complete progress on "
+"resource data."
 msgstr ""
 
-#: ../../coach/index.rst:71
+#: ../../coach/index.rst:82
 msgid ""
 "Click :guilabel:`VIEW ALL` to access the full list of activity "
-"notifications (only the 5 most recent are displayed in the block)."
+"notifications (only the 10 most recent are displayed in the block)."
 msgstr ""
 
-#: ../../coach/index.rst:72
-msgid ""
-"Click the *View learners* link under the class name to review which "
-"learner devices are connected to the central Kolibri server, and when did"
-" they last synced the progress activity."
-msgstr ""
-
-#: ../../coach/index.rst:78
-msgid "Click the *Information about sync statuses* link for more details."
-msgstr ""
-
-#: ../../coach/index.rst:88
-msgid "Reports"
-msgstr ""
-
-#: ../../coach/index.rst:90
-msgid ""
-"The |reports| **Reports** tab allows you to gain insight into detailed "
-"real-time progress of the learners for single resources in lessons and "
-"quizzes assigned to them."
-msgstr ""
-
-#: ../../coach/index.rst:92
+#: ../../coach/index.rst:85
 msgid ""
 "Kolibri presents actionable reports for each lesson and quiz the class "
 "learners have been assigned, together with the possibility to observe the"
 " progress by groups and individual learners."
 msgstr ""
 
-#: ../../coach/index.rst:109
-msgid "Print and export coach reports"
-msgstr ""
-
-#: ../../coach/index.rst:111
-msgid ""
-"On any coach report where you see the |print| (print) and |download| "
-"(download) buttons, you will be able to print on paper, save in a PDF "
-"format, or export as a CSV file, for further analysis or to share with "
-"others. Follow these steps."
-msgstr ""
-
-#: ../../coach/index.rst:113
-msgid ""
-"Click the |print| (print) button for the report you want to print or save"
-" as PDF file on your local drive. You will either have to select your "
-"paper printer device, or the *Save as PDF* option in the print dialog."
-msgstr ""
-
-#: ../../coach/index.rst:116
-msgid ""
-"Click the |download| (download) button for the report you want to export "
-"as CSV file on your local drive."
-msgstr ""
-
-#: ../../coach/index.rst:121
-msgid "Plan"
-msgstr ""
-
-#: ../../coach/index.rst:123
-msgid ""
-"Use the options in the |edit| **Plan** tab to create and manage the "
-"lessons, quizzes, and groups for the selected class."
-msgstr ""
-
-#: ../../coach/index.rst:136
+#: ../../coach/index.rst:92
 msgid "Coach support resources"
 msgstr ""
 
-#: ../../coach/index.rst:138
+#: ../../coach/index.rst:94
 msgid ""
 "`Kolibri Studio <https://studio.learningequality.org/>`_ supports the "
 "option to set visibility for any resource added to channels as a "
@@ -400,7 +367,7 @@ msgid ""
 "other users assigned to coach classes."
 msgstr ""
 
-#: ../../coach/index.rst:140
+#: ../../coach/index.rst:96
 msgid ""
 "However, coach can decide to include any of these resources in "
 ":ref:`lessons <manage_lessons>` or :ref:`quizzes <manage_quizzes>`, in "
@@ -408,25 +375,93 @@ msgid ""
 " or a quiz."
 msgstr ""
 
-#: ../../coach/index.rst:145
+#: ../../coach/index.rst:101
+msgid ""
+"In Kolibri Studio content curators can set the visibility for a single "
+"resource, or for the entire topic."
+msgstr ""
+
+#: ../../coach/index.rst:101
 msgid "Setting the visibility of resources in Kolibri Studio."
 msgstr ""
 
-#: ../../coach/index.rst:147
+#: ../../coach/index.rst:103
 msgid ""
 "Coach resources and channels that contain them are marked with the "
 "|coachContent| (coach resource) icon in Kolibri."
 msgstr ""
 
-#: ../../coach/index.rst:152
+#: ../../coach/index.rst:108
+msgid ""
+"Indicators of the number of available coach support resources for all the"
+" channels are visible on the Kolibri Learn page, inside each channel "
+"card."
+msgstr ""
+
+#: ../../coach/index.rst:108
 msgid "Channel with 4 support resources for coaches in Kolibri."
 msgstr ""
 
-#: ../../coach/lessons.rst:5
-msgid "Manage lessons"
+#: ../../coach/learners.rst:4
+msgid "Learners"
 msgstr ""
 
-#: ../../coach/lessons.rst:7
+#: ../../coach/learners.rst:6
+msgid ""
+"Open the |person| **Learners** tab from the main |coach| **Coach** "
+"dashboard to access the progress report for each learner. In the main "
+"view you can see the table with the name and groups of **each learner**, "
+"their average score, the number of exercises completed and resources "
+"viewed, and their last activity. Use the **Recipients** filter to see "
+"only the learners from the entire class, from a specific group, or a "
+"single learner. Use the |print| (print) and |download| (download) buttons"
+" to print the report for all learners on paper, save it in a PDF format, "
+"or export as a CSV file."
+msgstr ""
+
+#: ../../coach/learners.rst:11
+msgid "Click on a learner name to view their detailed progress report."
+msgstr ""
+
+#: ../../coach/learners.rst:12
+msgid ""
+"At the top of this view you can see the **Class**, **Username** and "
+"**Groups** of the learner, and the summary of their **Lessons "
+"completed**, **Average score**, **Exercises completed** and **Resources "
+"viewed**. Use the |print| (print) button to print the report."
+msgstr ""
+
+#: ../../coach/learners.rst:13
+msgid ""
+"The **Lessons assigned** and **Quizzes assigned** tables show the "
+"progress of the learner in each lesson and quiz, and the score for "
+"quizzes."
+msgstr ""
+
+#: ../../coach/learners.rst:15
+msgid ""
+"Click the |download| (download) button above a table to export it as a "
+"CSV file."
+msgstr ""
+
+#: ../../coach/learners.rst:16
+msgid ""
+"If the table has more rows, click the :guilabel:`VIEW MORE` button to see"
+" them."
+msgstr ""
+
+#: ../../coach/learners.rst:18
+msgid ""
+"Click on a lesson or quiz title to review the report of the learner for "
+"it. In the lesson report you can see the list of resources, with the "
+"progress of the learner and the time spent on each of them."
+msgstr ""
+
+#: ../../coach/learners.rst:19
+msgid "Click the *All learners* link to return to the list."
+msgstr ""
+
+#: ../../coach/lessons.rst:6
 msgid ""
 "Kolibri **Lessons** offer you the possibility to prepare smaller "
 "selections of available learning resources and assign them to learners on"
@@ -434,656 +469,836 @@ msgid ""
 "copy the created lessons to other classes or groups as needed."
 msgstr ""
 
-#: ../../coach/lessons.rst:9
+#: ../../coach/lessons.rst:8
 msgid ""
-"To view, create or delete lessons, as well as assign them to learners, "
-"use the **Lessons** sub-tab in the |edit| **Plan** tab of your |coach| "
-"**Coach** dashboard. Default view displays the list of all lessons "
-"created for the selected class, the number of resources they contain, "
-"groups they are assigned to, and their status indicator."
+"To view, create or delete lessons, assign them to learners, as well as "
+"view lesson reports, use the **Lessons** tab in your |coach| **Coach** "
+"dashboard. Default view displays the list of all lessons created for the "
+"selected class, size and number of resources they contain, groups they "
+"are assigned to, and their status and progress indicators."
 msgstr ""
 
-#: ../../coach/lessons.rst:15
+#: ../../coach/lessons.rst:14
 msgid ""
 "To manage |lesson| **Lessons** in Kolibri classes and groups, you must "
 "sign in as **coach**, **admin** or **super admin**."
 msgstr ""
 
-#: ../../coach/lessons.rst:24
+#: ../../coach/lessons.rst:17
+msgid "Manage lessons"
+msgstr ""
+
+#: ../../coach/lessons.rst:20
 msgid "Create new lesson"
 msgstr ""
 
-#: ../../coach/lessons.rst:26
+#: ../../coach/lessons.rst:22
 msgid "To create a new |lesson| lesson, follow these steps."
 msgstr ""
 
-#: ../../coach/lessons.rst:28
+#: ../../coach/lessons.rst:24
 msgid "Click the :guilabel:`NEW LESSON` button."
 msgstr ""
 
-#: ../../coach/lessons.rst:29
+#: ../../coach/lessons.rst:25
 msgid ""
 "Fill in the field for the lesson title, description and choose individual"
 " learners, groups or the entire class as the recipients."
 msgstr ""
 
-#: ../../coach/lessons.rst:34
+#: ../../coach/lessons.rst:30
 msgid ""
 "Click :guilabel:`SAVE CHANGES`. In this step, the lesson does not have "
 "any learning resources yet, but you can see and edit some options."
 msgstr ""
 
-#: ../../coach/lessons.rst:39
+#: ../../coach/lessons.rst:35
 msgid ""
-"Click :guilabel:`MANAGE RESOURCES` and select the channel from which you "
-"wish to select resources for the lesson."
+"Click :guilabel:`MANAGE RESOURCES`. A side panel opens on the right, "
+"where you can browse the channels available on your device and select the"
+" resources for the lesson."
 msgstr ""
 
-#: ../../coach/lessons.rst:44
+#: ../../coach/lessons.rst:37
 msgid ""
-"Keep navigating the topic tree of the selected channel until you arrive "
-"to single resources. Use the checkboxes to select the resources you want "
-"to include in the lesson, and you will see a notification at the bottom "
-"of the page that the resource has been added."
+"If you have :ref:`saved resources to bookmarks <learn_bookmarks>`, you "
+"will also see a **Bookmarks** card, from where you can select them."
 msgstr ""
 
-#: ../../coach/lessons.rst:49
+#: ../../coach/lessons.rst:41
 msgid ""
-"Use the **Search** feature to look for resources about a specific "
-"subject. Write the search term in the field, and press the "
-":guilabel:`ENTER` key or click the |search| (search) button to display "
-"the results. When you finish, click the :guilabel:`EXIT SEARCH` button to"
-" return to the list of selected resources."
+"Click a channel and keep navigating the topic tree until you arrive to "
+"single resources. Use the checkboxes to select the resources you want to "
+"include in the lesson. Use the **Select all** checkbox to select all the "
+"resources listed on the page at once."
 msgstr ""
 
-#: ../../coach/lessons.rst:54
+#: ../../coach/lessons.rst:45
 msgid ""
-"You can filter the search results by *type* of resource (video, document,"
-" exercise...), include only those from a specific *channel*, or exclude "
-":ref:`resources for coaches <coach_resource>`."
+"Click the :guilabel:`SEARCH` button to look for specific resources, or to"
+" narrow down the list. Combine any of the available options:"
 msgstr ""
 
-#: ../../coach/lessons.rst:57
+#: ../../coach/lessons.rst:47 ../../coach/quizzes.rst:47
+msgid "**Keywords**: type a word or a combination of words."
+msgstr ""
+
+#: ../../coach/lessons.rst:48
 msgid ""
-"Click the :guilabel:`CLOSE` button to close the **Manage resources** "
-"window and return to the main view of the lesson."
+"**Activities**: click the type of learning activity, such as *Watch*, "
+"*Listen*, *Read*, or *Practice*."
+msgstr ""
+
+#: ../../coach/lessons.rst:49 ../../coach/quizzes.rst:48
+msgid ""
+"**Category**: select a category, for example a school subject, and then "
+"one of its subcategories, if available."
+msgstr ""
+
+#: ../../coach/lessons.rst:50 ../../coach/quizzes.rst:49
+msgid ""
+"**Language**, **Level** and **Accessibility**: open the section and "
+"activate one or more checkboxes."
+msgstr ""
+
+#: ../../coach/lessons.rst:51 ../../coach/quizzes.rst:50
+msgid ""
+"**Show resources**: activate the checkboxes to see only resources with "
+"specific characteristics, such as being suitable for beginners, or "
+"needing an internet connection, other materials or special software."
+msgstr ""
+
+#: ../../coach/lessons.rst:53 ../../coach/quizzes.rst:52
+msgid "The matching resources are displayed automatically as you set the options."
+msgstr ""
+
+#: ../../coach/lessons.rst:55
+msgid ""
+"Only the options that match the resources available on your device are "
+"displayed. If you click :guilabel:`SEARCH` while you are inside a folder "
+"of a channel, the search is limited to that folder."
 msgstr ""
 
 #: ../../coach/lessons.rst:59
-msgid "After you've selected the resources for the lesson, you can:"
+msgid ""
+"Click the link at the bottom of the panel that shows the number of "
+"selected resources (for example, *3 resources selected*) to review your "
+"selection. Use the |minus| (remove resource) button next to a resource to"
+" remove it from the selection."
 msgstr ""
 
 #: ../../coach/lessons.rst:61
+msgid ""
+"Click the :guilabel:`SAVE & FINISH` button to add the selected resources "
+"to the lesson and close the side panel. The button becomes active once "
+"you have selected at least one resource."
+msgstr ""
+
+#: ../../coach/lessons.rst:66
+msgid "After you've selected the resources for the lesson, you can:"
+msgstr ""
+
+#: ../../coach/lessons.rst:68
 msgid ""
 "Grab the |dragHorizontal| (drag) button to reorder lesson resources with "
 "the mouse (drag and drop)."
 msgstr ""
 
-#: ../../coach/lessons.rst:62
+#: ../../coach/lessons.rst:69
 msgid ""
 "Use the |chevronUp| (up) and |chevronDown| (down) buttons to reorder by "
 "keyboard navigation."
 msgstr ""
 
-#: ../../coach/lessons.rst:63
-msgid "Click the :guilabel:`REMOVE` button to delete a resource."
+#: ../../coach/lessons.rst:70
+msgid "Click the |close| (close) button to remove a resource from the lesson."
 msgstr ""
 
-#: ../../coach/lessons.rst:68
+#: ../../coach/lessons.rst:72
 msgid ""
 "You will see a confirmation notification at the bottom every time you "
 "change something in the lesson."
 msgstr ""
 
-#: ../../coach/lessons.rst:70
+#: ../../coach/lessons.rst:74
 msgid ""
 "To add more resources to the same lesson and keep editing if needed, "
-"follow the steps 4 to 9 again."
+"follow the steps 4 to 8 again."
 msgstr ""
 
-#: ../../coach/lessons.rst:74
+#: ../../coach/lessons.rst:78
 msgid "Change lesson visibility"
 msgstr ""
 
-#: ../../coach/lessons.rst:76
+#: ../../coach/lessons.rst:80
 msgid ""
 "A newly created lesson is by default *not visible to learners*, and they "
 "will not see it in the **Learn > Classes** view."
 msgstr ""
 
-#: ../../coach/lessons.rst:78
+#: ../../coach/lessons.rst:82
 msgid ""
 "Click the **Visible to learners** switch in the summary block to enable "
 "learners to see the lesson and interact with its resources."
 msgstr ""
 
-#: ../../coach/lessons.rst:79
+#: ../../coach/lessons.rst:83
 msgid ""
 "Click the switch again to make the lesson invisible to learners once the "
 "designated time had passed."
 msgstr ""
 
-#: ../../coach/lessons.rst:85
-msgid ""
-"You can also change lesson visiblity from its own **Report**, and the "
-"list in the **Reports > Lessons** subtab."
-msgstr ""
-
-#: ../../coach/lessons.rst:89
+#: ../../coach/lessons.rst:87
 msgid "Change lesson recipients"
 msgstr ""
 
-#: ../../coach/lessons.rst:91
+#: ../../coach/lessons.rst:89
 msgid ""
 "You can change the recipients of the lesson, reassigning the lesson to a "
 "different group or the entire class. Follow these steps."
 msgstr ""
 
-#: ../../coach/lessons.rst:93 ../../coach/lessons.rst:104
-#: ../../coach/lessons.rst:118 ../../coach/lessons.rst:129
+#: ../../coach/lessons.rst:91 ../../coach/lessons.rst:102
+#: ../../coach/lessons.rst:116 ../../coach/lessons.rst:127
 msgid "Select the desired lesson from the list in the **Lessons** tab."
 msgstr ""
 
-#: ../../coach/lessons.rst:94
-msgid "Click the :guilabel:`OPTIONS` button and select **Edit details**."
+#: ../../coach/lessons.rst:92 ../../coach/lessons.rst:117
+msgid ""
+"Click the |optionsHorizontal| (options) button and select **Edit "
+"details**."
 msgstr ""
 
-#: ../../coach/lessons.rst:95
+#: ../../coach/lessons.rst:93
 msgid ""
 "Select the entire class, groups or individual learners to whom you wish "
-"to assign the lesson under the *Recipients* heading."
+"to assign the lesson under the *Recipients* |nbrs| heading."
 msgstr ""
 
-#: ../../coach/lessons.rst:96 ../../coach/quizzes.rst:72
+#: ../../coach/lessons.rst:94
 msgid ""
 "Click :guilabel:`SAVE CHANGES` to confirm, or :guilabel:`CANCEL` to exit "
 "without change."
 msgstr ""
 
-#: ../../coach/lessons.rst:100
+#: ../../coach/lessons.rst:98
 msgid "Copy lesson"
 msgstr ""
 
-#: ../../coach/lessons.rst:102
+#: ../../coach/lessons.rst:100
 msgid ""
 "To copy a lesson to a different group or another class of your facility, "
 "follow these steps."
 msgstr ""
 
-#: ../../coach/lessons.rst:105
-msgid "Click :guilabel:`OPTIONS` and select **Copy lesson**."
+#: ../../coach/lessons.rst:103
+msgid "Click the |optionsHorizontal| (options) button and select **Copy lesson**."
 msgstr ""
 
-#: ../../coach/lessons.rst:106
+#: ../../coach/lessons.rst:104
 msgid "Select the class to which you wish to copy the lesson to."
 msgstr ""
 
-#: ../../coach/lessons.rst:107
+#: ../../coach/lessons.rst:105
 msgid ""
 "Select the entire class, groups or individual learners to whom you wish "
 "to assign the lesson."
 msgstr ""
 
-#: ../../coach/lessons.rst:108 ../../coach/quizzes.rst:102
+#: ../../coach/lessons.rst:106 ../../coach/quizzes.rst:139
 msgid ""
 "Click :guilabel:`COPY` to confirm, or :guilabel:`CANCEL` to exit without "
 "change."
 msgstr ""
 
-#: ../../coach/lessons.rst:110
+#: ../../coach/lessons.rst:108
 msgid ""
 "If the lesson is copied to another group in the same class, it will "
 "appear in the **Lessons** tab as the *Copy of...*. Follow the steps in "
 "the next heading to rename it."
 msgstr ""
 
-#: ../../coach/lessons.rst:114
+#: ../../coach/lessons.rst:112
 msgid "Rename lesson"
 msgstr ""
 
-#: ../../coach/lessons.rst:116
+#: ../../coach/lessons.rst:114
 msgid "To rename a lesson, follow these steps."
 msgstr ""
 
-#: ../../coach/lessons.rst:119
-msgid "Click :guilabel:`OPTIONS` and select **Edit details**."
-msgstr ""
-
-#: ../../coach/lessons.rst:120
+#: ../../coach/lessons.rst:118
 msgid "Change the lesson title in the confirmation window."
 msgstr ""
 
-#: ../../coach/lessons.rst:121
+#: ../../coach/lessons.rst:119
 msgid ""
 "Click :guilabel:`SAVE` to confirm, or :guilabel:`CANCEL` to exit without "
 "renaming the lesson."
 msgstr ""
 
-#: ../../coach/lessons.rst:125
+#: ../../coach/lessons.rst:123
 msgid "Delete lesson"
 msgstr ""
 
-#: ../../coach/lessons.rst:127
+#: ../../coach/lessons.rst:125
 msgid "To delete a lesson, follow these steps."
 msgstr ""
 
-#: ../../coach/lessons.rst:130
-msgid "Click :guilabel:`OPTIONS` and select **Delete**."
+#: ../../coach/lessons.rst:128
+msgid "Click the |optionsHorizontal| (options) button and select **Delete**."
 msgstr ""
 
-#: ../../coach/lessons.rst:131
+#: ../../coach/lessons.rst:129
 msgid ""
 "Click :guilabel:`DELETE` in the confirmation window to proceed, or "
 ":guilabel:`CANCEL` to exit without deleting the lesson."
 msgstr ""
 
-#: ../../coach/quizzes.rst:5
-msgid "Manage quizzes"
+#: ../../coach/lessons.rst:133
+msgid "View learner progress in lessons"
 msgstr ""
 
-#: ../../coach/quizzes.rst:7
+#: ../../coach/lessons.rst:135
 msgid ""
-"You can view, create and delete quizzes, as well as assign them to "
-"learners, using the **Quizzes** sub-tab in the |edit| **Plan** tab of "
-"your |coach| **Coach** dashboard. The default view displays the list of "
-"all quizzes in a selected class, with indicators of their visibility "
-"status and groups they are assigned to."
+"In the main view of the **Lessons** tab you can view the summary of the "
+"progress for all lessons created in the class."
 msgstr ""
 
-#: ../../coach/quizzes.rst:13
+#: ../../coach/lessons.rst:137
+msgid ""
+"**Progress** column presents the summary of learners who |inProgress| "
+"*started* |nbrs| and |mastered| *completed* |nbrs| the lessons, or "
+"|helpNeeded| *need help* |nbrs| with some of the included resources."
+msgstr ""
+
+#: ../../coach/lessons.rst:139
+msgid ""
+"The switch in the **Visible to learners** column indicates whether the "
+"learners can access the lesson resources or not. You can change the "
+"lesson visibility from here, as well as in detail page of each lessons."
+msgstr ""
+
+#: ../../coach/lessons.rst:141
+msgid ""
+"You can filter the lessons by **Status** (visible or not visible) and "
+"**Recipients** (entire class or groups)."
+msgstr ""
+
+#: ../../coach/lessons.rst:146
+msgid ""
+"To view more detailed report about the progress of learners in the class "
+"for each lesson, follow these steps."
+msgstr ""
+
+#: ../../coach/lessons.rst:148
+msgid "Click on the lesson title to open it."
+msgstr ""
+
+#: ../../coach/lessons.rst:149
+msgid ""
+"In the **Resources** sub-tab, you can see the clickable list of "
+"resources, with their own *progress* |nbrs| and the *average time spent* "
+"|nbrs| values."
+msgstr ""
+
+#: ../../coach/lessons.rst:150
+msgid ""
+"When you click to open the single resource, you can see the progress "
+"report for each learner (|inProgress| *started*, |mastered| *completed* "
+"|nbrs| or |helpNeeded| *need help*), and the time spent on it."
+msgstr ""
+
+#: ../../coach/lessons.rst:151
+msgid ""
+"If the resource is an exercise, you can access the **Difficult "
+"questions** sub-tab and review each attempt with incorrect answers."
+msgstr ""
+
+#: ../../coach/lessons.rst:152
+msgid ""
+"Open the **Learners** sub-tab to access the progress report for each "
+"learner."
+msgstr ""
+
+#: ../../coach/lessons.rst:156 ../../coach/quizzes.rst:197
+msgid "Print and export coach reports"
+msgstr ""
+
+#: ../../coach/lessons.rst:158 ../../coach/quizzes.rst:199
+msgid ""
+"Whenever you see the |print| (print) and |download| (download) buttons, "
+"you will be able to print the report on paper, save in a PDF format, or "
+"export as a CSV file, for further analysis or to share with others. "
+"Follow these steps."
+msgstr ""
+
+#: ../../coach/lessons.rst:160 ../../coach/quizzes.rst:201
+msgid ""
+"Click the |print| (print) button for the report you want to print or save"
+" as PDF file on your local drive. You will either have to select your "
+"paper printer device, or the *Save as PDF* option in the print dialog."
+msgstr ""
+
+#: ../../coach/lessons.rst:162 ../../coach/quizzes.rst:203
+msgid ""
+"Click the |download| (download) button for the report you want to export "
+"as CSV file on your local drive."
+msgstr ""
+
+#: ../../coach/quizzes.rst:6
+msgid ""
+"You can view, create and delete quizzes, assign them to learners, as well"
+" as access the progress reports on resources included in each quiz, in "
+"the **Quizzes** tab of your |coach| **Coach** dashboard. The default view"
+" displays the list of all quizzes in the selected class, their size, "
+"average score, groups they are assigned to, and their status and progress"
+" indicators."
+msgstr ""
+
+#: ../../coach/quizzes.rst:12
 msgid ""
 "To manage |quiz| **Quizzes** in Kolibri classes and groups you must sign "
 "in as **coach**, **admin** or **super admin**."
 msgstr ""
 
-#: ../../coach/quizzes.rst:22
+#: ../../coach/quizzes.rst:15
+msgid "Manage quizzes"
+msgstr ""
+
+#: ../../coach/quizzes.rst:18
 msgid "Create new quiz"
 msgstr ""
 
+#: ../../coach/quizzes.rst:20
+msgid ""
+"To create a new |quiz| quiz, click the :guilabel:`NEW QUIZ` button. If "
+"there are practice quizzes available on your device, a menu opens, and "
+"you need to select **Create new quiz**. To use a ready-made quiz instead,"
+" read :ref:`how to select a practice quiz <select_practice_quiz>`."
+msgstr ""
+
+#: ../../coach/quizzes.rst:22
+msgid "Fill in the field for the quiz title in the *Create new quiz* |nbrs| page."
+msgstr ""
+
+#: ../../coach/quizzes.rst:23
+msgid ""
+"Select the *Report visibility* to learners: either **After learner "
+"submits the quiz**, or **After coach ends the quiz**."
+msgstr ""
+
 #: ../../coach/quizzes.rst:24
-msgid "To create a new |quiz| quiz, click the :guilabel:`NEW QUIZ` button."
+msgid ""
+"Under the *Recipients* heading, select **Entire class**, or **Groups and "
+"individual learners**."
 msgstr ""
 
 #: ../../coach/quizzes.rst:26
-msgid "Fill in the field for the quiz title in the *Create new quiz* page."
+msgid ""
+"If you select the second option, click the *Select* link (or *Change*, if"
+" you have already made a selection) to open the **Select groups and "
+"individual learners** side panel."
 msgstr ""
 
 #: ../../coach/quizzes.rst:27
+msgid ""
+"Check the groups, **All ungrouped learners**, and the individual learners"
+" to whom you wish to assign the quiz, and click :guilabel:`SAVE`."
+msgstr ""
+
+#: ../../coach/quizzes.rst:29
+msgid ""
+"Select the *Section order*: **Randomized** (each learner sees a different"
+" section order) or **Fixed** (each learner sees the same section order; "
+"default). When the order is **Fixed**, click the *Edit - Section order* "
+"link to change the order of the sections with the |dragHorizontal| (drag)"
+" button, or with the |chevronUp| (up) and |chevronDown| (down) buttons if"
+" you navigate by keyboard."
+msgstr ""
+
+#: ../../coach/quizzes.rst:30
+msgid ""
+"Quiz can have one or more sections, displayed as tabs. Click the "
+":guilabel:`+ ADD SECTION` button to add more sections to the quiz. |br|"
+msgstr ""
+
+#: ../../coach/quizzes.rst:31
+msgid ""
+"Click the :guilabel:`+ ADD QUESTIONS` button to select and add questions "
+"from exercise resources in the library. A side panel opens."
+msgstr ""
+
+#: ../../coach/quizzes.rst:32
 msgid ""
 "Adjust the number of questions you want the quiz to contain. You can use "
 "the arrow field value modifiers with the mouse, or :guilabel:`-` and "
 ":guilabel:`+` buttons if you are using the keyboard."
 msgstr ""
 
-#: ../../coach/quizzes.rst:28
+#: ../../coach/quizzes.rst:34
 msgid ""
-"Navigate through the topic tree and activate checkboxes of those "
-"exercises you want to include in the quiz."
-msgstr ""
-
-#: ../../coach/quizzes.rst:33
-msgid ""
-"As you keep adding and removing the exercises you will see confirmation "
-"messages at the bottom."
+"The default value is 10, and the maximum is 25 questions per section. The"
+" side panel shows how many more questions you can add to the section."
 msgstr ""
 
 #: ../../coach/quizzes.rst:35
 msgid ""
-"Use the **Search** feature to look for topics and exercises about a "
-"specific subject. Write the search term in the field, press the "
-":guilabel:`ENTER` key or click the |search| (search) button to display "
-"the results."
+"When you proceed, Kolibri will automatically add the chosen number of "
+"questions from the exercise resources you select in the next step."
+msgstr ""
+
+#: ../../coach/quizzes.rst:36
+msgid ""
+"Activate the **Choose questions manually** if you prefer to select the "
+"individual questions manually (instead of letting Kolibri add random "
+"questions from the selected exercise resources). Changing this option "
+"removes your current selections."
+msgstr ""
+
+#: ../../coach/quizzes.rst:37
+msgid ""
+"If there are fewer questions available on your device than the maximum "
+"number you can add, a warning tells you how many there are in total. Ask "
+"your administrator to add more resources to the device."
+msgstr ""
+
+#: ../../coach/quizzes.rst:39
+msgid "Click the :guilabel:`CONTINUE` button."
 msgstr ""
 
 #: ../../coach/quizzes.rst:40
 msgid ""
-"You can filter the search results by *type* of resource (exercise or "
-"topic), include only those from a specific *channel*, or exclude "
-":ref:`resources for coaches <coach_resource>`. Click :guilabel:`EXIT "
-"SEARCH` button to return to main quiz view."
+"Select a channel from the library, navigate through the topic tree and "
+"activate checkboxes of the exercises you want Kolibri to add questions "
+"from, to include in the quiz. If you have :ref:`bookmarked "
+"<learn_bookmarks>` exercises, you will also see a **Bookmarks** card."
 msgstr ""
 
 #: ../../coach/quizzes.rst:42
 msgid ""
-"When you finish selecting resources, click :guilabel:`CONTINUE` button to"
-" preview the quiz."
+"At the top of the panel you can see how many resources (or questions, if "
+"you chose them manually) you can select. Use the :guilabel:`SETTINGS` "
+"button to go back and change the number of questions or the selection "
+"mode."
 msgstr ""
 
-#: ../../coach/quizzes.rst:44
+#: ../../coach/quizzes.rst:43
 msgid ""
-"Beware that if you click the :guilabel:`GO BACK` button, you will exit "
-"the quiz builder and loose the resource selection."
+"At the bottom of the page you can see the link **(number) resources "
+"selected** that allows you to review and change the selected resources."
 msgstr ""
 
-#: ../../coach/quizzes.rst:46
-msgid "You can choose between **Randomized** and **Fixed** question order."
-msgstr ""
-
-#: ../../coach/quizzes.rst:48
+#: ../../coach/quizzes.rst:45
 msgid ""
-"To present the questions in a different (*random*) order to each learner,"
-" select :guilabel:`Randomized`."
+"Click the :guilabel:`SEARCH` button to look for topics and exercises "
+"about a specific subject, or to narrow down the list. Combine any of the "
+"available options:"
 msgstr ""
 
-#: ../../coach/quizzes.rst:53
+#: ../../coach/quizzes.rst:54
 msgid ""
-"To present the same (*fixed*) question order to all learners, select "
-":guilabel:`Fixed`. You can reorder the questions by using the "
-"|dragHorizontal| (drag) button with the mouse (drag and drop), or with "
-"|chevronUp| (up) and |chevronDown| (down) buttons if you navigate by "
-"keyboard."
+"When you are done, click the :guilabel:`ADD (number) QUESTIONS` button to"
+" return to the main view of the quiz."
+msgstr ""
+
+#: ../../coach/quizzes.rst:55
+msgid "There are several features to help you work with questions:"
+msgstr ""
+
+#: ../../coach/quizzes.rst:57
+msgid ""
+"Click on the question title to expand and review the full content of the "
+"question, and click the title again to collapse it back."
+msgstr ""
+
+#: ../../coach/quizzes.rst:58
+msgid ""
+"Use the |collapseAll| (collapse all) and |expandAll| (expand all) buttons"
+" to open and close the full content of all questions in the section."
 msgstr ""
 
 #: ../../coach/quizzes.rst:59
 msgid ""
-"Use the option *Choose a different set of questions* to obtain an "
-"alternative selection of questions to display."
+"Use the **Select all** checkbox, or the checkboxes next to the questions,"
+" to select them. Then use the |autoReplace| (auto-replace) or |refresh| "
+"(replace) buttons to replace the selected questions with other questions "
+"from the same resources you selected in the steps above. Each question "
+"also has its own auto-replace and replace buttons."
+msgstr ""
+
+#: ../../coach/quizzes.rst:60
+msgid "Select and remove |trash| questions from the section."
 msgstr ""
 
 #: ../../coach/quizzes.rst:61
 msgid ""
-"When you are satisfied with the question order click the "
-":guilabel:`FINISH` button, and you will see a confirmation notification "
-"at the bottom."
+"Reorder the questions in the section by using the |dragHorizontal| (drag)"
+" button with the mouse (drag and drop), or with |chevronUp| (up) and "
+"|chevronDown| (down) buttons if you navigate by keyboard."
+msgstr ""
+
+#: ../../coach/quizzes.rst:63
+msgid ""
+"Use the :guilabel:`OPTIONS` button to access the |edit| **Edit section**,"
+" |delete| **Delete section**, and |plus| **Add more questions** features."
 msgstr ""
 
 #: ../../coach/quizzes.rst:65
-msgid "Change quiz recipients"
+msgid ""
+"**Edit section** opens the *Section settings* side panel, where you can "
+"change the section title, add an optional description, and select the "
+"*Question order*: **Randomized** (each learner sees a different question "
+"order) or **Fixed** (each learner sees the same question order; default)."
+" Click :guilabel:`APPLY SETTINGS` to confirm."
 msgstr ""
 
 #: ../../coach/quizzes.rst:67
+msgid ""
+"Click :guilabel:`SAVE` button to save the current state and continue "
+"adding or reordering questions, or the :guilabel:`SAVE AND CLOSE` button,"
+" to finish editing the quiz (you will see a confirmation notification at "
+"the bottom). Both buttons are disabled until the quiz has at least one "
+"question."
+msgstr ""
+
+#: ../../coach/quizzes.rst:76
+msgid "Select a practice quiz"
+msgstr ""
+
+#: ../../coach/quizzes.rst:78
+msgid ""
+"Practice quizzes are ready-made quizzes that you can import into a class,"
+" without having to choose the questions yourself. To use one, follow "
+"these steps."
+msgstr ""
+
+#: ../../coach/quizzes.rst:80
+msgid ""
+"Click the :guilabel:`NEW QUIZ` button and select **Select quiz**. This "
+"option is available only if there are practice quizzes in the channels on"
+" your device."
+msgstr ""
+
+#: ../../coach/quizzes.rst:81
+msgid ""
+"In the side panel, select a channel and navigate to the practice quiz you"
+" want to use. You can select only one practice quiz."
+msgstr ""
+
+#: ../../coach/quizzes.rst:82
+msgid ""
+"Click the :guilabel:`SELECT QUIZ` button. Kolibri adds all the questions "
+"of the practice quiz to the new quiz, and creates additional sections "
+"when needed, as a section can contain up to 25 questions."
+msgstr ""
+
+#: ../../coach/quizzes.rst:83
+msgid ""
+"Fill in the quiz title (it is not pre-filled), select the report "
+"visibility and the recipients as described above, and save the quiz."
+msgstr ""
+
+#: ../../coach/quizzes.rst:90
+msgid "Start and end quiz"
+msgstr ""
+
+#: ../../coach/quizzes.rst:92
+msgid ""
+"Newly created quizzes are by default *not started*, meaning that learners"
+" will not see them in the **Learn > Classes** view."
+msgstr ""
+
+#: ../../coach/quizzes.rst:94
+msgid ""
+"Click the :guilabel:`START QUIZ` button to enable learners to see the "
+"quiz and start answering the questions, and confirm by clicking "
+":guilabel:`CONTINUE` in the window that opens. Button will change the "
+"label to indicate that the quiz is now opened for learners, and can be "
+"*ended*."
+msgstr ""
+
+#: ../../coach/quizzes.rst:96
+msgid ""
+"Click the :guilabel:`END QUIZ` button once the designated time had "
+"passed, and you want to stop learners from interacting with it. Confirm "
+"by clicking :guilabel:`CONTINUE` in the window that opens: all learners "
+"will be given a final score and a quiz report, and unfinished questions "
+"will be counted as incorrect."
+msgstr ""
+
+#: ../../coach/quizzes.rst:101
+msgid ""
+"You can start and end a quiz from its own page, or from the **Status** "
+"column in the list of quizzes in the **Quizzes** tab."
+msgstr ""
+
+#: ../../coach/quizzes.rst:104
+msgid ""
+"You can edit all the quiz features, including adding and changing "
+"questions, **until you start the quiz**. Once the quiz is **started** you"
+" will be able to edit the title, visibility of the report, recipients and"
+" the order of sections, **but you will not be able to add or change the "
+"questions**."
+msgstr ""
+
+#: ../../coach/quizzes.rst:107
+msgid "Change report visibility"
+msgstr ""
+
+#: ../../coach/quizzes.rst:109
+msgid ""
+"When you create a quiz, you select when learners can see their quiz "
+"report: either after they submit the quiz, or after you end it. You can "
+"change this setting later in the **Edit** (or **Edit details**) page of "
+"the quiz."
+msgstr ""
+
+#: ../../coach/quizzes.rst:111
+msgid ""
+"Once the quiz has ended, you can also use the **Report visible to "
+"learners** switch on the quiz page to make the report visible or not "
+"visible to learners at any time."
+msgstr ""
+
+#: ../../coach/quizzes.rst:113
+msgid ""
+"If your server syncs with learn-only devices, a confirmation window "
+"explains that the resource files of the quiz will be downloaded to those "
+"devices (or removed from them) when you change the visibility of the "
+"report. You can choose not to see this message again."
+msgstr ""
+
+#: ../../coach/quizzes.rst:118
+msgid "Change quiz recipients"
+msgstr ""
+
+#: ../../coach/quizzes.rst:120
 msgid ""
 "Newly created quizzes are by default visible to entire class. To change "
 "quiz *Recipients*, that is select groups or individual learners instead "
 "of the whole class, follow these steps."
 msgstr ""
 
-#: ../../coach/quizzes.rst:69 ../../coach/quizzes.rst:98
-msgid "Select the desired quiz from the list in the **Quizzes** subtab."
+#: ../../coach/quizzes.rst:122 ../../coach/quizzes.rst:135
+#: ../../coach/quizzes.rst:148 ../../coach/quizzes.rst:158
+msgid "Click to open a quiz from the list in the **Quizzes** tab."
 msgstr ""
 
-#: ../../coach/quizzes.rst:70
+#: ../../coach/quizzes.rst:123 ../../coach/quizzes.rst:149
 msgid ""
-"Click the :guilabel:`OPTIONS` button and select the **Edit details** "
-"option."
+"Click the |optionsHorizontal| (options) button and select **Edit** (or "
+"**Edit details**, if the quiz has already been started) option."
 msgstr ""
 
-#: ../../coach/quizzes.rst:71
+#: ../../coach/quizzes.rst:124
 msgid ""
-"Select the learners and groups to whom you wish to assign the quiz under "
-"the *Recipients* heading."
+"Under the *Recipients* heading, select **Entire class**, or **Groups and "
+"individual learners**. If you select the second option, click the "
+"*Select* link (or *Change*, if you have already made a selection) to open"
+" the **Select groups and individual learners** side panel, check the "
+"groups, **All ungrouped learners**, and the individual learners to whom "
+"you wish to assign the quiz, and click :guilabel:`SAVE`."
 msgstr ""
 
-#: ../../coach/quizzes.rst:78
-msgid "Start and end quiz"
-msgstr ""
-
-#: ../../coach/quizzes.rst:80
+#: ../../coach/quizzes.rst:125 ../../coach/quizzes.rst:151
 msgid ""
-"Newly created quizzes are by default *not started*, meaning that learners"
-" will not see it in the **Learn > Classes** view."
+"Click :guilabel:`SAVE` button to save the current state and continue "
+"editing, or the :guilabel:`SAVE AND CLOSE` button, to finish editing the "
+"quiz (you will see a confirmation notification at the bottom)."
 msgstr ""
 
-#: ../../coach/quizzes.rst:82
-msgid ""
-"Click the :guilabel:`START QUIZ` button to enable learners to see the "
-"quiz and start answering the questions. Button will change color and "
-"label to indicate that the quiz is now opened for learners, and can be "
-"*ended*."
-msgstr ""
-
-#: ../../coach/quizzes.rst:84
-msgid ""
-"Click the :guilabel:`END QUIZ` button once the designated time had "
-"passed, and you want to stop learners from interacting with it."
-msgstr ""
-
-#: ../../coach/quizzes.rst:90
-msgid ""
-"You can also start and end the quiz from its **Report** page, and the "
-"list in the **Reports > Quizzes** subtab."
-msgstr ""
-
-#: ../../coach/quizzes.rst:94
+#: ../../coach/quizzes.rst:131
 msgid "Copy quiz"
 msgstr ""
 
-#: ../../coach/quizzes.rst:96
+#: ../../coach/quizzes.rst:133
 msgid "To copy a quiz to a different group or another class, follow these steps."
 msgstr ""
 
-#: ../../coach/quizzes.rst:99
-msgid "Click :guilabel:`OPTIONS` and select **Copy quiz**."
+#: ../../coach/quizzes.rst:136
+msgid ""
+"Click the |optionsHorizontal| (options) button and select **Copy quiz** "
+"option."
 msgstr ""
 
-#: ../../coach/quizzes.rst:100
+#: ../../coach/quizzes.rst:137
 msgid ""
 "Select the class to which you wish to copy the quiz to and click "
 ":guilabel:`CONTINUE`."
 msgstr ""
 
-#: ../../coach/quizzes.rst:101
+#: ../../coach/quizzes.rst:138
 msgid ""
 "Select the entire class, groups or inidividual learners to whom you wish "
 "to assign the quiz under the *Assign quiz to* heading."
 msgstr ""
 
-#: ../../coach/quizzes.rst:104
+#: ../../coach/quizzes.rst:141
 msgid ""
 "If the quiz is copied to another group in the same class, it will appear "
 "in the **Quizzes** tab as the *Copy of...*. Follow the steps in the next "
 "section to rename it."
 msgstr ""
 
-#: ../../coach/quizzes.rst:107
+#: ../../coach/quizzes.rst:144
 msgid "Rename quiz"
 msgstr ""
 
-#: ../../coach/quizzes.rst:109
+#: ../../coach/quizzes.rst:146
 msgid "To rename quiz, follow these steps."
 msgstr ""
 
-#: ../../coach/quizzes.rst:111
-msgid ""
-"Click :guilabel:`OPTIONS` for the desired quiz and select **Edit "
-"details** option."
+#: ../../coach/quizzes.rst:150
+msgid "Change the quiz title."
 msgstr ""
 
-#: ../../coach/quizzes.rst:112
-msgid "Change the quiz title in the confirmation window."
-msgstr ""
-
-#: ../../coach/quizzes.rst:113
-msgid ""
-"Click :guilabel:`SAVE CHANGES` to confirm, or :guilabel:`CANCEL` to exit "
-"without renaming the quiz."
-msgstr ""
-
-#: ../../coach/quizzes.rst:116
+#: ../../coach/quizzes.rst:154
 msgid "Delete quiz"
 msgstr ""
 
-#: ../../coach/quizzes.rst:118
+#: ../../coach/quizzes.rst:156
 msgid "To delete quiz, follow these steps."
 msgstr ""
 
-#: ../../coach/quizzes.rst:120
+#: ../../coach/quizzes.rst:159
 msgid ""
-"Click :guilabel:`OPTIONS` for the desired quiz and select **Delete** "
+"Click the |optionsHorizontal| (options) button and select **Delete** "
 "option."
 msgstr ""
 
-#: ../../coach/quizzes.rst:121
+#: ../../coach/quizzes.rst:160
 msgid ""
 "Click :guilabel:`DELETE` in the confirmation window to proceed, or "
 ":guilabel:`CANCEL` to exit without deleting the quiz."
 msgstr ""
 
-#: ../../coach/quizzes.rst:124
+#: ../../coach/quizzes.rst:163
 msgid "All data from the quiz you are deleting will be lost."
 msgstr ""
 
-#: ../../coach/reports_groups.rst:4
-msgid "Groups"
+#: ../../coach/quizzes.rst:167
+msgid "View learner progress in quizzes"
 msgstr ""
 
-#: ../../coach/reports_groups.rst:6
+#: ../../coach/quizzes.rst:169
 msgid ""
-"Open the **Groups** sub-tab from the main |reports| **Reports** view to "
-"access the reports about the progress in lessons and quizzes **per each "
-"group**. In the main view you can see the table with summary of lessons "
-"and quizzes assigned to each group, number of learners and the last "
-"activity."
+"In the main view of the **Quizzes** tab you can view the summary of the "
+"progress for all quizzes created in the class."
 msgstr ""
 
-#: ../../coach/reports_groups.rst:8
-msgid "Click on group name to view its detailed progress report."
-msgstr ""
-
-#: ../../coach/reports_groups.rst:9
+#: ../../coach/quizzes.rst:171
 msgid ""
-"From the group **Reports** sub-tab you can click to access each lesson "
-"and quiz."
+"**Average score** in the first column is calculated only from quizzes "
+"that were completed."
 msgstr ""
 
-#: ../../coach/reports_groups.rst:10
-msgid ""
-"In the **Members** sub-tab you can view the summary of completed "
-"exercises, scores and viewed resources **for each group learner**, and "
-"click to access their full progress report."
-msgstr ""
-
-#: ../../coach/reports_groups.rst:11 ../../coach/reports_learners.rst:11
-msgid ""
-"Use the |print| (print) and |download| (download) buttons to print the "
-"report on paper, save it in a PDF format, or export as a CSV file."
-msgstr ""
-
-#: ../../coach/reports_learners.rst:4
-msgid "Learners"
-msgstr ""
-
-#: ../../coach/reports_learners.rst:6
-msgid ""
-"Open the **Learners** sub-tab from the main |reports| **Reports** view to"
-" access the progress report per each learner. In the main view you can "
-"see the table with summary of completed exercises, scores and viewed "
-"resources **for each learner**, and their last activity."
-msgstr ""
-
-#: ../../coach/reports_learners.rst:8
-msgid "Click on learner name to view their detailed progress report."
-msgstr ""
-
-#: ../../coach/reports_learners.rst:9
-msgid ""
-"From the learner **Reports** sub-tab you can click to access each lesson "
-"and quiz."
-msgstr ""
-
-#: ../../coach/reports_learners.rst:10
-msgid ""
-"In the **Activity** sub-tab you can review their activity on resources "
-"assigned."
-msgstr ""
-
-#: ../../coach/reports_lessons.rst:6
-msgid ""
-"Open the **Lessons** sub-tab from the main |reports| **Reports** view to "
-"access the progress reports on resources included in each lesson."
-msgstr ""
-
-#: ../../coach/reports_lessons.rst:16
-msgid ""
-"**Progress** column presents the summary of learners who |inProgress| "
-"*started* and |mastered| *completed* the lessons, or |helpNeeded| *need "
-"help* with some of the included resources."
-msgstr ""
-
-#: ../../coach/reports_lessons.rst:17
-msgid ""
-"The switch in the **Visible to learners** column indicates whether the "
-"learners can access the lesson resources or not. You can change the "
-"lesson visiblity from here, as well as in the **Plan > Lessons** subtab."
-msgstr ""
-
-#: ../../coach/reports_lessons.rst:24
-msgid "Click on the lesson title to view its list of resources."
-msgstr ""
-
-#: ../../coach/reports_lessons.rst:25
-msgid ""
-"In the selected lesson **Report** sub-tab, you can see the clickable list"
-" of resources, with their own *progress* and the *average time spent* on."
-msgstr ""
-
-#: ../../coach/reports_lessons.rst:26
-msgid ""
-"When you click to open the single resource, you can see the progress "
-"report for each learner (|inProgress| *started*, |mastered| *completed* "
-"or |helpNeeded| *need help*), and the time spent on it."
-msgstr ""
-
-#: ../../coach/reports_lessons.rst:27
-msgid ""
-"If the resource is an exercise, you can access the **Difficult "
-"questions** sub-tab and review each attempt with incorrect answers."
-msgstr ""
-
-#: ../../coach/reports_lessons.rst:28
-msgid ""
-"Open the **Learners** sub-tab to access the progress report per each "
-"learner."
-msgstr ""
-
-#: ../../coach/reports_lessons.rst:29
-msgid ""
-"Click the :guilabel:`OPTIONS` button and select **Edit details** or "
-"**Manage resources** option if you want to edit the lesson directly from "
-"its report. Editing the lesson details from here will have the same "
-"results as from the |edit| **Plan** tab."
-msgstr ""
-
-#: ../../coach/reports_lessons.rst:30
-msgid ""
-"Use the |print| (print) and |download| (download) buttons to print the "
-"lesson report on paper, save it in a PDF format, or export as a CSV file."
-msgstr ""
-
-#: ../../coach/reports_lessons.rst:33
-msgid ""
-"The columns *Progress* and *Recipients* in the **Reports > Lessons** sub-"
-"tab display a summary, but when you export the report as a CSV file and "
-"open it in a spreadsheet application, you will see separate columns for "
-"each progress status, compared to the summary representation in Kolibri. "
-"*Recipients (1)* column indicates if the lesson was assigned to the "
-"entire class or to group(s), in which case they will be listed in the "
-"*Recipients (2)* column."
-msgstr ""
-
-#: ../../coach/reports_lessons.rst:38
-msgid "Lesson's report exported as CSV and opened in a spreadsheet."
-msgstr ""
-
-#: ../../coach/reports_lessons.rst:41 ../../coach/reports_quizzes.rst:66
-msgid ""
-"For the rest of the reports the column headings will be the same in an "
-"exported CSV file as you can see them in Kolibri."
-msgstr ""
-
-#: ../../coach/reports_quizzes.rst:6
-msgid ""
-"Open the **Quizzes** sub-tab from the main |reports| **Reports** view to "
-"access the progress reports on resources included in each quiz."
-msgstr ""
-
-#: ../../coach/reports_quizzes.rst:16
+#: ../../coach/quizzes.rst:172
 msgid ""
 "**Progress** column presents the summary of learners that |inProgress| "
 "*started* and |mastered| *completed* each quiz."
 msgstr ""
 
-#: ../../coach/reports_quizzes.rst:17
+#: ../../coach/quizzes.rst:173
 msgid ""
 "The **Status** column indicates whether the quiz is *opened* for learners"
 " (whether they can still answer the questions), or whether the quiz has "
@@ -1091,110 +1306,714 @@ msgid ""
 "in the **Learn > Classes** view."
 msgstr ""
 
-#: ../../coach/reports_quizzes.rst:24
+#: ../../coach/quizzes.rst:175
 msgid ""
-"You can start and end the quiz from here, the same as in the **Plan > "
-"Quizzes** subtab. Use the :guilabel:`START QUIZ` to open it for learners,"
-" or the :guilabel:`END QUIZ` when you decide that the learners have had "
-"enough time to access the quiz and answer the questions."
+"Use the **Status** and **Recipients** filters above the table to find "
+"specific quizzes."
 msgstr ""
 
-#: ../../coach/reports_quizzes.rst:25
-msgid "Click on the quiz title to view its list of resources."
+#: ../../coach/quizzes.rst:182
+msgid "Click on the quiz title to review progress in detail."
 msgstr ""
 
-#: ../../coach/reports_quizzes.rst:26
+#: ../../coach/quizzes.rst:183
 msgid ""
-"In the selected quiz **Report** sub-tab, you can see the list of "
-"learners, with columns for the *progress* and obtained *score*."
+"In the **Learners** sub-tab, you can see the list of learners, with "
+"columns for the *progress* and obtained *score*."
 msgstr ""
 
-#: ../../coach/reports_quizzes.rst:27
+#: ../../coach/quizzes.rst:184
 msgid ""
 "Open the **Difficult questions** sub-tab to view the list of questions "
 "learners gave incorrect answers to, and gain insight of how many "
 "|helpNeeded| *need help* with the concept."
 msgstr ""
 
-#: ../../coach/reports_quizzes.rst:28
+#: ../../coach/quizzes.rst:185
 msgid ""
 "Click a *difficult question* in the list to review each of the incorrect "
 "answers and attempts."
 msgstr ""
 
-#: ../../coach/reports_quizzes.rst:30
+#: ../../coach/quizzes.rst:187
 msgid ""
 "When you click a name of a single learner, you can see the full report "
 "for each answer. This can help you understand which questions learners "
 "had difficulties answering correctly, and how many attempts they used."
 msgstr ""
 
-#: ../../coach/reports_quizzes.rst:32
+#: ../../coach/quizzes.rst:189
 msgid "|correct| green check mark icon indicates the **correct** answer"
 msgstr ""
 
-#: ../../coach/reports_quizzes.rst:33
+#: ../../coach/quizzes.rst:190
 msgid "|incorrectReport| red X mark icon indicates the **incorrect** answer"
 msgstr ""
 
-#: ../../coach/reports_quizzes.rst:34
-msgid "|delete| gray X mark icon indicates an **unanswered** question"
+#: ../../coach/quizzes.rst:191
+msgid "|notStarted| gray circle icon indicates an **unanswered** question"
 msgstr ""
 
-#: ../../coach/reports_quizzes.rst:39
-msgid ""
-"Click on the attempt icons to see the answers for each one. In the "
-"screenshot above learner **Abby L.** had 3 attempts on *Question 8*: the "
-"first one was incorrect, the second one (selected) was correct, but the "
-"third and finally submitted one was incorrect."
-msgstr ""
+#~ msgid ""
+#~ "In case you need to further divide"
+#~ " learners inside classes, for example "
+#~ "to address the different progress needs,"
+#~ " you can use the **groups** feature."
+#~ " Create and delete groups, as well"
+#~ " as assign learners to them from "
+#~ "the |group| **Groups** sub-tab in "
+#~ "the |edit| **Plan** tab of your "
+#~ "|coach| **Coach** dashboard. Default view "
+#~ "displays the list of all groups "
+#~ "for the selected class, with the "
+#~ "number of assigned learners for each "
+#~ "group."
+#~ msgstr ""
 
-#: ../../coach/reports_quizzes.rst:45
-msgid "**Review Exercise Progress**"
-msgstr ""
+#~ msgid ""
+#~ "Captions for the video are available "
+#~ "in English, French, Swahili, Arabic, "
+#~ "Hindi, Marathi and Brazilian Portuguese."
+#~ msgstr ""
 
-#: ../../coach/reports_quizzes.rst:47
-msgid ""
-"When a learner completes the questions of an exercises, the progress bar "
-"below the exercise will show the most recent and correct answers. In "
-"order for the exercise to be considered completed, the learner must "
-"complete the required number of correct answers (*check marks*) **in the "
-"row**."
-msgstr ""
+#~ msgid "Click to open the desired group in the **Groups** sub-tab."
+#~ msgstr ""
 
-#: ../../coach/reports_quizzes.rst:52
-msgid ""
-"The correct answers (green check marks) in the image above are not in a "
-"row; this exercise will be completed only after the learner gives 5 "
-"correct answers one after another."
-msgstr ""
+#~ msgid "Click the :guilabel:`ENROLL LEARNERS` button."
+#~ msgstr ""
 
-#: ../../coach/reports_quizzes.rst:54
-msgid ""
-"Click the :guilabel:`OPTIONS` button and select **Preview** or **Edit "
-"details** option if you want to view or edit the quiz details directly "
-"from its report. Editing the quiz details from here will have the same "
-"results as from the |edit| **Plan** tab."
-msgstr ""
+#~ msgid ""
+#~ "List in this view contains all the"
+#~ " learners currently **not** enrolled in "
+#~ "the selected group."
+#~ msgstr ""
 
-#: ../../coach/reports_quizzes.rst:55
-msgid ""
-"Use the |print| (print) and |download| (download) buttons to print the "
-"quiz report on paper, save it in a PDF format, or export as a CSV file."
-msgstr ""
+#~ msgid "Click :guilabel:`REMOVE` for the chosen learner."
+#~ msgstr ""
 
-#: ../../coach/reports_quizzes.rst:58
-msgid ""
-"The columns *Progress* and *Recipients* in the **Reports > Quizzes** sub-"
-"tab display a summary, but when you export the report as a CSV file and "
-"open it in a spreadsheet application, you will see separate columns for "
-"each progress status, compared to the summary representation in Kolibri. "
-"*Recipients (1)* column indicates if the quiz was assigned to the entire "
-"class or to group(s), in which case they will be listed in the "
-"*Recipients (2)* column."
-msgstr ""
+#~ msgid ""
+#~ "Click :guilabel:`REMOVE` to confirm, or "
+#~ ":guilabel:`CANCEL` to exit without removing"
+#~ " the learner."
+#~ msgstr ""
 
-#: ../../coach/reports_quizzes.rst:63
-msgid "Quizzes' report exported as CSV and opened in a spreadsheet."
-msgstr ""
+#~ msgid ""
+#~ "Click the :guilabel:`OPTIONS` button on "
+#~ "the right edge of the desired "
+#~ "group."
+#~ msgstr ""
+
+#~ msgid "Select the **Rename** option."
+#~ msgstr ""
+
+#~ msgid "Select the **Delete** option."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Kolibri progress tracking features are "
+#~ "available by default in the *classroom"
+#~ " model*, when learner devices are in"
+#~ " the same local network as those "
+#~ "used by coaches. However, in case "
+#~ "of the at-home usage on personal"
+#~ " devices, it is necessary to "
+#~ ":ref:`sync facility data between devices "
+#~ "<sync_facility>` for coaches to be able"
+#~ " to track learner interactions with "
+#~ "resources that happen while they are "
+#~ "outside of the local network."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "On the |dashboard| **Class Home** tab"
+#~ " you can see the overview of "
+#~ "the class activity and track progress"
+#~ " of the learners on lessons and "
+#~ "quizzes assigned to them."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You can click on the progress bar"
+#~ " to open the complete quiz data "
+#~ "in the |reports| **Reports** tab."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You can click on the progress bar"
+#~ " to open the complete lesson data "
+#~ "in the |reports| **Reports** tab."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You can click each notification link "
+#~ "to review the complete resource data "
+#~ "in the |reports| **Reports** tab."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click :guilabel:`VIEW ALL` to access the"
+#~ " full list of activity notifications "
+#~ "(only the 5 most recent are "
+#~ "displayed in the block)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click the *View learners* link under "
+#~ "the class name to review which "
+#~ "learner devices are connected to the "
+#~ "central Kolibri server, and when did "
+#~ "they last synced the progress activity."
+#~ msgstr ""
+
+#~ msgid "Reports"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The |reports| **Reports** tab allows you"
+#~ " to gain insight into detailed "
+#~ "real-time progress of the learners "
+#~ "for single resources in lessons and "
+#~ "quizzes assigned to them."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "On any coach report where you see"
+#~ " the |print| (print) and |download| "
+#~ "(download) buttons, you will be able "
+#~ "to print on paper, save in a "
+#~ "PDF format, or export as a CSV "
+#~ "file, for further analysis or to "
+#~ "share with others. Follow these steps."
+#~ msgstr ""
+
+#~ msgid "Plan"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Use the options in the |edit| "
+#~ "**Plan** tab to create and manage "
+#~ "the lessons, quizzes, and groups for "
+#~ "the selected class."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "To view, create or delete lessons, "
+#~ "as well as assign them to "
+#~ "learners, use the **Lessons** sub-tab"
+#~ " in the |edit| **Plan** tab of "
+#~ "your |coach| **Coach** dashboard. Default "
+#~ "view displays the list of all "
+#~ "lessons created for the selected class,"
+#~ " the number of resources they "
+#~ "contain, groups they are assigned to,"
+#~ " and their status indicator."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click :guilabel:`MANAGE RESOURCES` and select"
+#~ " the channel from which you wish "
+#~ "to select resources for the lesson."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Keep navigating the topic tree of "
+#~ "the selected channel until you arrive"
+#~ " to single resources. Use the "
+#~ "checkboxes to select the resources you"
+#~ " want to include in the lesson, "
+#~ "and you will see a notification at"
+#~ " the bottom of the page that "
+#~ "the resource has been added."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Use the **Search** feature to look "
+#~ "for resources about a specific subject."
+#~ " Write the search term in the "
+#~ "field, and press the :guilabel:`ENTER` "
+#~ "key or click the |search| (search) "
+#~ "button to display the results. When "
+#~ "you finish, click the :guilabel:`EXIT "
+#~ "SEARCH` button to return to the "
+#~ "list of selected resources."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You can filter the search results "
+#~ "by *type* of resource (video, document,"
+#~ " exercise...), include only those from "
+#~ "a specific *channel*, or exclude "
+#~ ":ref:`resources for coaches <coach_resource>`."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click the :guilabel:`CLOSE` button to "
+#~ "close the **Manage resources** window "
+#~ "and return to the main view of "
+#~ "the lesson."
+#~ msgstr ""
+
+#~ msgid "Click the :guilabel:`REMOVE` button to delete a resource."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "To add more resources to the same"
+#~ " lesson and keep editing if needed,"
+#~ " follow the steps 4 to 9 again."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You can also change lesson visiblity "
+#~ "from its own **Report**, and the "
+#~ "list in the **Reports > Lessons** "
+#~ "subtab."
+#~ msgstr ""
+
+#~ msgid "Click the :guilabel:`OPTIONS` button and select **Edit details**."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Select the entire class, groups or "
+#~ "individual learners to whom you wish "
+#~ "to assign the lesson under the "
+#~ "*Recipients* heading."
+#~ msgstr ""
+
+#~ msgid "Click :guilabel:`OPTIONS` and select **Copy lesson**."
+#~ msgstr ""
+
+#~ msgid "Click :guilabel:`OPTIONS` and select **Edit details**."
+#~ msgstr ""
+
+#~ msgid "Click :guilabel:`OPTIONS` and select **Delete**."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You can view, create and delete "
+#~ "quizzes, as well as assign them to"
+#~ " learners, using the **Quizzes** sub-"
+#~ "tab in the |edit| **Plan** tab of"
+#~ " your |coach| **Coach** dashboard. The "
+#~ "default view displays the list of "
+#~ "all quizzes in a selected class, "
+#~ "with indicators of their visibility "
+#~ "status and groups they are assigned "
+#~ "to."
+#~ msgstr ""
+
+#~ msgid "To create a new |quiz| quiz, click the :guilabel:`NEW QUIZ` button."
+#~ msgstr ""
+
+#~ msgid "Fill in the field for the quiz title in the *Create new quiz* page."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Navigate through the topic tree and "
+#~ "activate checkboxes of those exercises "
+#~ "you want to include in the quiz."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "As you keep adding and removing "
+#~ "the exercises you will see confirmation"
+#~ " messages at the bottom."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Use the **Search** feature to look "
+#~ "for topics and exercises about a "
+#~ "specific subject. Write the search term"
+#~ " in the field, press the "
+#~ ":guilabel:`ENTER` key or click the "
+#~ "|search| (search) button to display the"
+#~ " results."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You can filter the search results "
+#~ "by *type* of resource (exercise or "
+#~ "topic), include only those from a "
+#~ "specific *channel*, or exclude :ref:`resources"
+#~ " for coaches <coach_resource>`. Click "
+#~ ":guilabel:`EXIT SEARCH` button to return "
+#~ "to main quiz view."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "When you finish selecting resources, "
+#~ "click :guilabel:`CONTINUE` button to preview"
+#~ " the quiz."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Beware that if you click the "
+#~ ":guilabel:`GO BACK` button, you will "
+#~ "exit the quiz builder and loose "
+#~ "the resource selection."
+#~ msgstr ""
+
+#~ msgid "You can choose between **Randomized** and **Fixed** question order."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "To present the questions in a "
+#~ "different (*random*) order to each "
+#~ "learner, select :guilabel:`Randomized`."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "To present the same (*fixed*) question"
+#~ " order to all learners, select "
+#~ ":guilabel:`Fixed`. You can reorder the "
+#~ "questions by using the |dragHorizontal| "
+#~ "(drag) button with the mouse (drag "
+#~ "and drop), or with |chevronUp| (up) "
+#~ "and |chevronDown| (down) buttons if you"
+#~ " navigate by keyboard."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Use the option *Choose a different "
+#~ "set of questions* to obtain an "
+#~ "alternative selection of questions to "
+#~ "display."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "When you are satisfied with the "
+#~ "question order click the :guilabel:`FINISH`"
+#~ " button, and you will see a "
+#~ "confirmation notification at the bottom."
+#~ msgstr ""
+
+#~ msgid "Select the desired quiz from the list in the **Quizzes** subtab."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click the :guilabel:`OPTIONS` button and "
+#~ "select the **Edit details** option."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Select the learners and groups to "
+#~ "whom you wish to assign the quiz"
+#~ " under the *Recipients* heading."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Newly created quizzes are by default "
+#~ "*not started*, meaning that learners "
+#~ "will not see it in the **Learn "
+#~ "> Classes** view."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click the :guilabel:`START QUIZ` button "
+#~ "to enable learners to see the quiz"
+#~ " and start answering the questions. "
+#~ "Button will change color and label "
+#~ "to indicate that the quiz is now"
+#~ " opened for learners, and can be "
+#~ "*ended*."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click the :guilabel:`END QUIZ` button "
+#~ "once the designated time had passed, "
+#~ "and you want to stop learners from"
+#~ " interacting with it."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You can also start and end the "
+#~ "quiz from its **Report** page, and "
+#~ "the list in the **Reports > "
+#~ "Quizzes** subtab."
+#~ msgstr ""
+
+#~ msgid "Click :guilabel:`OPTIONS` and select **Copy quiz**."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click :guilabel:`OPTIONS` for the desired "
+#~ "quiz and select **Edit details** option."
+#~ msgstr ""
+
+#~ msgid "Change the quiz title in the confirmation window."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click :guilabel:`SAVE CHANGES` to confirm, "
+#~ "or :guilabel:`CANCEL` to exit without "
+#~ "renaming the quiz."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click :guilabel:`OPTIONS` for the desired "
+#~ "quiz and select **Delete** option."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Open the **Groups** sub-tab from "
+#~ "the main |reports| **Reports** view to"
+#~ " access the reports about the "
+#~ "progress in lessons and quizzes **per"
+#~ " each group**. In the main view "
+#~ "you can see the table with summary"
+#~ " of lessons and quizzes assigned to"
+#~ " each group, number of learners and"
+#~ " the last activity."
+#~ msgstr ""
+
+#~ msgid "Click on group name to view its detailed progress report."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "From the group **Reports** sub-tab "
+#~ "you can click to access each "
+#~ "lesson and quiz."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "In the **Members** sub-tab you can"
+#~ " view the summary of completed "
+#~ "exercises, scores and viewed resources "
+#~ "**for each group learner**, and click"
+#~ " to access their full progress "
+#~ "report."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Use the |print| (print) and |download|"
+#~ " (download) buttons to print the "
+#~ "report on paper, save it in a "
+#~ "PDF format, or export as a CSV "
+#~ "file."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Open the **Learners** sub-tab from "
+#~ "the main |reports| **Reports** view to"
+#~ " access the progress report per each"
+#~ " learner. In the main view you "
+#~ "can see the table with summary of"
+#~ " completed exercises, scores and viewed "
+#~ "resources **for each learner**, and "
+#~ "their last activity."
+#~ msgstr ""
+
+#~ msgid "Click on learner name to view their detailed progress report."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "From the learner **Reports** sub-tab "
+#~ "you can click to access each "
+#~ "lesson and quiz."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "In the **Activity** sub-tab you "
+#~ "can review their activity on resources"
+#~ " assigned."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Open the **Lessons** sub-tab from "
+#~ "the main |reports| **Reports** view to"
+#~ " access the progress reports on "
+#~ "resources included in each lesson."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Progress** column presents the summary "
+#~ "of learners who |inProgress| *started* "
+#~ "and |mastered| *completed* the lessons, "
+#~ "or |helpNeeded| *need help* with some"
+#~ " of the included resources."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The switch in the **Visible to "
+#~ "learners** column indicates whether the "
+#~ "learners can access the lesson resources"
+#~ " or not. You can change the "
+#~ "lesson visiblity from here, as well "
+#~ "as in the **Plan > Lessons** "
+#~ "subtab."
+#~ msgstr ""
+
+#~ msgid "Click on the lesson title to view its list of resources."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "In the selected lesson **Report** "
+#~ "sub-tab, you can see the clickable"
+#~ " list of resources, with their own"
+#~ " *progress* and the *average time "
+#~ "spent* on."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "When you click to open the single"
+#~ " resource, you can see the progress"
+#~ " report for each learner (|inProgress| "
+#~ "*started*, |mastered| *completed* or "
+#~ "|helpNeeded| *need help*), and the time"
+#~ " spent on it."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Open the **Learners** sub-tab to "
+#~ "access the progress report per each "
+#~ "learner."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click the :guilabel:`OPTIONS` button and "
+#~ "select **Edit details** or **Manage "
+#~ "resources** option if you want to "
+#~ "edit the lesson directly from its "
+#~ "report. Editing the lesson details from"
+#~ " here will have the same results "
+#~ "as from the |edit| **Plan** tab."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Use the |print| (print) and |download|"
+#~ " (download) buttons to print the "
+#~ "lesson report on paper, save it in"
+#~ " a PDF format, or export as a"
+#~ " CSV file."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The columns *Progress* and *Recipients* "
+#~ "in the **Reports > Lessons** sub-"
+#~ "tab display a summary, but when "
+#~ "you export the report as a CSV "
+#~ "file and open it in a spreadsheet"
+#~ " application, you will see separate "
+#~ "columns for each progress status, "
+#~ "compared to the summary representation "
+#~ "in Kolibri. *Recipients (1)* column "
+#~ "indicates if the lesson was assigned "
+#~ "to the entire class or to "
+#~ "group(s), in which case they will "
+#~ "be listed in the *Recipients (2)* "
+#~ "column."
+#~ msgstr ""
+
+#~ msgid "Lesson's report exported as CSV and opened in a spreadsheet."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "For the rest of the reports the"
+#~ " column headings will be the same "
+#~ "in an exported CSV file as you "
+#~ "can see them in Kolibri."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Open the **Quizzes** sub-tab from "
+#~ "the main |reports| **Reports** view to"
+#~ " access the progress reports on "
+#~ "resources included in each quiz."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You can start and end the quiz "
+#~ "from here, the same as in the "
+#~ "**Plan > Quizzes** subtab. Use the "
+#~ ":guilabel:`START QUIZ` to open it for"
+#~ " learners, or the :guilabel:`END QUIZ` "
+#~ "when you decide that the learners "
+#~ "have had enough time to access the"
+#~ " quiz and answer the questions."
+#~ msgstr ""
+
+#~ msgid "Click on the quiz title to view its list of resources."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "In the selected quiz **Report** sub-"
+#~ "tab, you can see the list of "
+#~ "learners, with columns for the "
+#~ "*progress* and obtained *score*."
+#~ msgstr ""
+
+#~ msgid "|delete| gray X mark icon indicates an **unanswered** question"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click on the attempt icons to see"
+#~ " the answers for each one. In "
+#~ "the screenshot above learner **Abby L.**"
+#~ " had 3 attempts on *Question 8*: "
+#~ "the first one was incorrect, the "
+#~ "second one (selected) was correct, but"
+#~ " the third and finally submitted one"
+#~ " was incorrect."
+#~ msgstr ""
+
+#~ msgid "**Review Exercise Progress**"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "When a learner completes the questions"
+#~ " of an exercises, the progress bar"
+#~ " below the exercise will show the "
+#~ "most recent and correct answers. In "
+#~ "order for the exercise to be "
+#~ "considered completed, the learner must "
+#~ "complete the required number of correct"
+#~ " answers (*check marks*) **in the "
+#~ "row**."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The correct answers (green check marks)"
+#~ " in the image above are not in"
+#~ " a row; this exercise will be "
+#~ "completed only after the learner gives"
+#~ " 5 correct answers one after another."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click the :guilabel:`OPTIONS` button and "
+#~ "select **Preview** or **Edit details** "
+#~ "option if you want to view or "
+#~ "edit the quiz details directly from "
+#~ "its report. Editing the quiz details "
+#~ "from here will have the same "
+#~ "results as from the |edit| **Plan** "
+#~ "tab."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Use the |print| (print) and |download|"
+#~ " (download) buttons to print the quiz"
+#~ " report on paper, save it in a"
+#~ " PDF format, or export as a CSV"
+#~ " file."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The columns *Progress* and *Recipients* "
+#~ "in the **Reports > Quizzes** sub-"
+#~ "tab display a summary, but when "
+#~ "you export the report as a CSV "
+#~ "file and open it in a spreadsheet"
+#~ " application, you will see separate "
+#~ "columns for each progress status, "
+#~ "compared to the summary representation "
+#~ "in Kolibri. *Recipients (1)* column "
+#~ "indicates if the quiz was assigned "
+#~ "to the entire class or to "
+#~ "group(s), in which case they will "
+#~ "be listed in the *Recipients (2)* "
+#~ "column."
+#~ msgstr ""
+
+#~ msgid "Quizzes' report exported as CSV and opened in a spreadsheet."
+#~ msgstr ""
 
