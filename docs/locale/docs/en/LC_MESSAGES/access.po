@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kolibri 0.15\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-04-25 15:56-0700\n"
+"POT-Creation-Date: 2026-12-18 17:13-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -20,130 +20,112 @@ msgstr ""
 "Generated-By: Babel 2.12.1\n"
 
 #: ../../access/access_lan.rst:4
-msgid "Accessing Kolibri device from other client devices"
+msgid "Accessing Kolibri server from client devices"
 msgstr ""
 
-#: ../../access/access_lan.rst:6
-msgid ""
-"Here are definitions of concepts necessary to understand how Kolibri "
-"works in your local network."
-msgstr ""
-
-#: ../../access/access_lan.rst:9
-msgid "Server"
-msgstr ""
-
-#: ../../access/access_lan.rst:11
-msgid ""
-"Any device that can make digital data (videos, files, etc.) available for"
-" browsing, either to other clients and peers on the local network, or "
-"publicly on the Internet. When Kolibri is installed and run on a device, "
-"it effectively turns that device into a ‘Kolibri server’, which means "
-"that device is capable of transmitting (‘serving’) educational resources."
-msgstr ""
-
-#: ../../access/access_lan.rst:12
-msgid "Client"
-msgstr ""
-
-#: ../../access/access_lan.rst:14
-msgid "TO-DO"
-msgstr ""
-
-#: ../../access/access_lan.rst:16
+#: ../../access/access_lan.rst:7
 msgid ""
 "After you have installed and started Kolibri on the computer that will "
-"act as a server, you need to configure other devices in the same `Local "
-"Area Network <https://en.wikipedia.org/wiki/Local_area_network>`_ (LAN), "
-"such as other computers, tablets or phones, so they can access as clients"
-" the learning resources on the server."
+"act as a :term:`server <Server>`, you need to configure other devices in "
+"the same `Local Area Network "
+"<https://en.wikipedia.org/wiki/Local_area_network>`_ (LAN), such as other"
+" computers, tablets or phones, so they can access as :term:`clients "
+"<Client>` the learning resources on the server."
 msgstr ""
 
-#: ../../access/access_lan.rst:19
+#: ../../access/access_lan.rst:10
 msgid "Compatibility"
 msgstr ""
 
-#: ../../access/access_lan.rst:21
+#: ../../access/access_lan.rst:12
 msgid ""
 "Kolibri currently supports the following combinations of operating "
 "systems and browsers for client devices:"
 msgstr ""
 
-#: ../../access/access_lan.rst:23
-msgid "Windows 7, 8.1 and 10: IE 11+, Chrome and Firefox"
+#: ../../access/access_lan.rst:14
+msgid "Windows 7, 8.1, 10 and 11: Edge, Chrome and Firefox"
 msgstr ""
 
-#: ../../access/access_lan.rst:24
+#: ../../access/access_lan.rst:15
 msgid "MacOS 10.6+: Safari, Chrome and Firefox"
 msgstr ""
 
-#: ../../access/access_lan.rst:25
+#: ../../access/access_lan.rst:16
 msgid "Linux: any browser"
 msgstr ""
 
-#: ../../access/access_lan.rst:26
-msgid "Android 4.4+: Chrome and Firefox"
+#: ../../access/access_lan.rst:17
+msgid "Android 8+: Chrome and Firefox"
 msgstr ""
 
-#: ../../access/access_lan.rst:27
+#: ../../access/access_lan.rst:18
 msgid "iOS 10+: Safari, Chrome and Firefox"
 msgstr ""
 
-#: ../../access/access_lan.rst:30
+#: ../../access/access_lan.rst:21
 msgid ""
-"Videos in Kolibri are in MP4 file format. While most browsers do not "
-"require additional plugins or codecs, open source platforms and browsers "
-"will require you to install codecs separately. If you encounter the error"
-" *No compatible source was found for this media* when you try to play "
-"videos in Firefox on Ubuntu for example, you must install the `restricted"
-" extras package <https://help.ubuntu.com/community/RestrictedFormats>`__."
+"Videos resources in Kolibri are in MP4 file format. While most browsers "
+"do not require additional plugins or codecs, open source platforms and "
+"browsers will require you to install codecs separately. If you encounter "
+"the error *No compatible source was found for this media* when you try to"
+" play videos in Firefox on Ubuntu for example, you must install the "
+"`restricted extras package "
+"<https://help.ubuntu.com/community/RestrictedFormats>`__."
 msgstr ""
 
-#: ../../access/access_lan.rst:31
+#: ../../access/access_lan.rst:22
 msgid ""
-"**If you are still unable to view videos in fully open source browsers "
-"like Chromium or Firefox, try using Google Chrome**."
+"**If you are still unable to view videos in open source browsers like "
+"Chromium or Firefox, try using Google Chrome**."
 msgstr ""
 
-#: ../../access/access_lan.rst:34
+#: ../../access/access_lan.rst:25
 msgid "Set up access on other devices"
 msgstr ""
 
-#: ../../access/access_lan.rst:36
+#: ../../access/access_lan.rst:27
 msgid ""
-"To access resources from other devices in the same network, you need to "
-"know the :ref:`IP address <ips>` of the computer where Kolibri is "
-"running. The default port is **8080**, and you must add it after the IP "
-"address."
+"In the **server-client** setup, for client devices to be able to access "
+"learning resources on the server through their browser, they need to know"
+" the :ref:`IP address <ips>` of the computer where Kolibri server is "
+"running. The default port on the server is **8080**, and you must add it "
+"after the IP address."
 msgstr ""
 
-#: ../../access/access_lan.rst:38
+#: ../../access/access_lan.rst:29
 msgid ""
-"For example, if Kolibri is installed and started on a computer with the "
-"address **192.168.8.134:8080**, you can access it from an Android tablet "
-"connected to the same network by opening the browser on the tablet and "
-"typing the address ``http://192.168.8.134:8080``."
+"For example, if Kolibri server is installed and started on a computer "
+"with the address **192.168.8.134:8080**, you can access it from an "
+"Android tablet connected to the same network by opening the browser on "
+"the tablet and typing the address ``http://192.168.8.134:8080``."
 msgstr ""
 
-#: ../../access/access_lan.rst:42
+#: ../../access/access_lan.rst:33
 msgid ""
 "You can check the IP (**Server URL**) of the device where Kolibri is "
 "running by going to |deviceInfo| **Info** tab in the |device| **Device** "
 "dashboard."
 msgstr ""
 
-#: ../../access/access_lan.rst:47
+#: ../../access/access_lan.rst
+msgid ""
+"Open the Device page and navigate to the Info tab to find the IP (Server "
+"URL) for your device."
+msgstr ""
+
+#: ../../access/access_lan.rst:38
 msgid "Find the IP/Server URL in the Device > Info tab."
 msgstr ""
 
-#: ../../access/access_lan.rst:49
+#: ../../access/access_lan.rst:40
 msgid ""
 "You can also use the ``ipconfig`` command on Windows or ``ifconfig`` "
 "command on Linux and macOS to find the externally visible IP address of "
 "the device running the Kolibri."
 msgstr ""
 
-#: ../../access/access_lan.rst:53
+#: ../../access/access_lan.rst:44
 msgid ""
 "When entering the URL in the browser, it may be required to explicitly "
 "include `http://`, for example `http://1.2.3.4:8080` or "
@@ -152,61 +134,64 @@ msgid ""
 "browsers may incorrectly add `https://` instead of `http://`."
 msgstr ""
 
-#: ../../access/access_lan.rst:55
+#: ../../access/access_lan.rst:46
 msgid ""
 "In case you decide to make Kolibri available on the port 80, instead of "
 "the default 8080, you **must always include** ``http://`` in front of the"
 " server's IP."
 msgstr ""
 
-#: ../../access/access_lan.rst:59
-msgid "In case of network problems, see :ref:`troubleshooting tips <network>`."
+#: ../../access/access_lan.rst:50
+msgid ""
+"If you encounter network issues, read this section of the "
+":ref:`troubleshooting tips <network>`."
 msgstr ""
 
-#: ../../access/access_lan.rst:60
+#: ../../access/access_lan.rst:51
 msgid ""
 "Examples and comparison of `Hardware Configurations for Kolibri "
 "<https://learningequality.org/r/hardware>`__ (PDF document)."
 msgstr ""
 
-#: ../../access/change_language.rst:4
-msgid "Change language"
+#: ../../access/android.rst:7
+msgid "Android"
 msgstr ""
 
-#: ../../access/change_language.rst:6
+#: ../../access/android.rst:9
 msgid ""
-"To change language in which the **Kolibri** user interface is displayed, "
-"follow these steps:"
+"To start the Kolibri app on Android phone or a tablet, go to **Apps** on "
+"your device and tap the **Kolibri** icon."
 msgstr ""
 
-#: ../../access/change_language.rst:8
-msgid "Open your |person| user menu in the upper right corner."
+#: ../../access/android.rst:19
+msgid "Storage"
 msgstr ""
 
-#: ../../access/change_language.rst:9
-msgid "Select the |language| **Change language** option."
-msgstr ""
-
-#: ../../access/change_language.rst:10
-msgid "Choose the desired language."
-msgstr ""
-
-#: ../../access/change_language.rst:11
+#: ../../access/android.rst:21
 msgid ""
-"Click :guilabel:`CONFIRM` and Kolibri will be displayed in the selected "
-"language."
+"When selecting resources to import to your Android device, keep in mind 2"
+" things:"
 msgstr ""
 
-#: ../../access/change_language.rst:16
-msgid "Kolibri flies in 29 languages!"
+#: ../../access/android.rst:23
+msgid "Available storage space."
 msgstr ""
 
-#: ../../access/change_language.rst:19
+#: ../../access/android.rst:25
 msgid ""
-"The default language configured in your browser preferences might "
-"override the language configured in Kolibri. To ensure that Kolibri "
-"displays in the desired language, make sure to configure it as default in"
-" the browsers of all the devices that will be used to view Kolibri."
+"Do frequent checks in **Settings > Storage** on your device to see how "
+"much internal space is available to import."
+msgstr ""
+
+#: ../../access/android.rst:27
+msgid "Mobile data consumption."
+msgstr ""
+
+#: ../../access/android.rst:29
+msgid ""
+"If you need to restrict the usage of your mobile data plan, find an "
+"Internet access point or a WiFi network that you can use while importing "
+"channels."
 msgstr ""
 
 #: ../../access/index.rst:4
@@ -215,14 +200,31 @@ msgstr ""
 
 #: ../../access/index.rst:7
 msgid ""
-"Steps to access and start the **Kolibri** server will differ depending on"
-" your operating system."
+"Steps to start and access the :term:`Kolibri server <Server>` will differ"
+" depending on your operating system."
 msgstr ""
 
 #: ../../access/index.rst:17
 msgid ""
-"Remember to configure other devices in the the same network to access the"
-" learning resources on the server."
+"If you are using the **server-client** setup (where learners are "
+"accessing their accounts on Kolibri server through a browser on their "
+"devices) in your implementation, remember to configure learner devices "
+"(:term:`clients <Client>`) to access the learning resources on the "
+":term:`server <Server>`."
+msgstr ""
+
+#: ../../access/index.rst:26
+msgid "Kolibri Android app"
+msgstr ""
+
+#: ../../access/index.rst:28
+msgid ""
+"Kolibri Android runs as a standalone app on phone and tablet mobile "
+"devices, and does not require a browser."
+msgstr ""
+
+#: ../../access/index.rst:30
+msgid ":ref:`Access Kolibri on Android device <access_android>`"
 msgstr ""
 
 #: ../../access/linux.rst:4
@@ -340,6 +342,12 @@ msgid ""
 msgstr ""
 
 #: ../../access/windows.rst:19
+msgid ""
+"When you right click the Kolibri taskbar icon, you can see the taskbar "
+"options."
+msgstr ""
+
+#: ../../access/windows.rst:19
 msgid "Kolibri taskbar options."
 msgstr ""
 
@@ -414,4 +422,149 @@ msgid ""
 "Double-click the shortcut to test if it opens the browser and loads "
 "Kolibri."
 msgstr ""
+
+#~ msgid "Accessing Kolibri device from other client devices"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Here are definitions of concepts "
+#~ "necessary to understand how Kolibri "
+#~ "works in your local network."
+#~ msgstr ""
+
+#~ msgid "Server"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Any device that can make digital "
+#~ "data (videos, files, etc.) available for"
+#~ " browsing, either to other clients "
+#~ "and peers on the local network, or"
+#~ " publicly on the Internet. When "
+#~ "Kolibri is installed and run on a"
+#~ " device, it effectively turns that "
+#~ "device into a ‘Kolibri server’, which"
+#~ " means that device is capable of "
+#~ "transmitting (‘serving’) educational resources."
+#~ msgstr ""
+
+#~ msgid "Client"
+#~ msgstr ""
+
+#~ msgid "TO-DO"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "After you have installed and started "
+#~ "Kolibri on the computer that will "
+#~ "act as a server, you need to "
+#~ "configure other devices in the same "
+#~ "`Local Area Network "
+#~ "<https://en.wikipedia.org/wiki/Local_area_network>`_ (LAN), "
+#~ "such as other computers, tablets or "
+#~ "phones, so they can access as "
+#~ "clients the learning resources on the"
+#~ " server."
+#~ msgstr ""
+
+#~ msgid "Windows 7, 8.1 and 10: IE 11+, Chrome and Firefox"
+#~ msgstr ""
+
+#~ msgid "Android 4.4+: Chrome and Firefox"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Videos in Kolibri are in MP4 file"
+#~ " format. While most browsers do not"
+#~ " require additional plugins or codecs, "
+#~ "open source platforms and browsers will"
+#~ " require you to install codecs "
+#~ "separately. If you encounter the error"
+#~ " *No compatible source was found for"
+#~ " this media* when you try to "
+#~ "play videos in Firefox on Ubuntu "
+#~ "for example, you must install the "
+#~ "`restricted extras package "
+#~ "<https://help.ubuntu.com/community/RestrictedFormats>`__."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**If you are still unable to view"
+#~ " videos in fully open source browsers"
+#~ " like Chromium or Firefox, try using"
+#~ " Google Chrome**."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "To access resources from other devices"
+#~ " in the same network, you need "
+#~ "to know the :ref:`IP address <ips>` "
+#~ "of the computer where Kolibri is "
+#~ "running. The default port is **8080**,"
+#~ " and you must add it after the"
+#~ " IP address."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "For example, if Kolibri is installed "
+#~ "and started on a computer with the"
+#~ " address **192.168.8.134:8080**, you can "
+#~ "access it from an Android tablet "
+#~ "connected to the same network by "
+#~ "opening the browser on the tablet "
+#~ "and typing the address "
+#~ "``http://192.168.8.134:8080``."
+#~ msgstr ""
+
+#~ msgid "In case of network problems, see :ref:`troubleshooting tips <network>`."
+#~ msgstr ""
+
+#~ msgid "Change language"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "To change language in which the "
+#~ "**Kolibri** user interface is displayed, "
+#~ "follow these steps:"
+#~ msgstr ""
+
+#~ msgid "Open your |person| user menu in the upper right corner."
+#~ msgstr ""
+
+#~ msgid "Select the |language| **Change language** option."
+#~ msgstr ""
+
+#~ msgid "Choose the desired language."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click :guilabel:`CONFIRM` and Kolibri will "
+#~ "be displayed in the selected language."
+#~ msgstr ""
+
+#~ msgid "Kolibri flies in 29 languages!"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The default language configured in your"
+#~ " browser preferences might override the "
+#~ "language configured in Kolibri. To "
+#~ "ensure that Kolibri displays in the "
+#~ "desired language, make sure to configure"
+#~ " it as default in the browsers "
+#~ "of all the devices that will be"
+#~ " used to view Kolibri."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Steps to access and start the "
+#~ "**Kolibri** server will differ depending "
+#~ "on your operating system."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Remember to configure other devices in"
+#~ " the the same network to access "
+#~ "the learning resources on the server."
+#~ msgstr ""
 
