@@ -36,11 +36,13 @@ To create a new |lesson| lesson, follow these steps.
 
    * If you have :ref:`saved resources to bookmarks <learn_bookmarks>`, you will also see a **Bookmarks** card, from where you can select them.
 
-   .. TODO(screenshot): Manage resources side panel, landing view with the Search button, the Bookmarks card and the list of channels.
+   .. figure:: /img/lesson-add-resources.png
+     :alt: The Add resources to lesson side panel, with the Search button, the Bookmarks card and the list of channels.
 
 5. Click a channel and keep navigating the folders until you arrive to single resources. Use the checkboxes to select the resources you want to include in the lesson. Use the **Select all** checkbox to select all the resources listed on the page at once.
 
-   .. TODO(screenshot): folder view with some resources selected, and the selected resources link at the bottom of the panel.
+   .. figure:: /img/lesson-select-resources.png
+     :alt: A folder in the side panel, with one resource selected and the selected resources link at the bottom of the panel.
 
 6. Click the :guilabel:`SEARCH` button to look for specific resources, or to narrow down the list. Combine any of the available options:
 
@@ -54,9 +56,10 @@ To create a new |lesson| lesson, follow these steps.
 
    .. note:: Only the options that match the resources available on your device are displayed. If you click :guilabel:`SEARCH` while you are inside a folder of a channel, the search is limited to that folder.
 
-   .. TODO(screenshot): search and filters view in the side panel, with the Category, Language, Level, Accessibility and Show resources sections.
+   .. figure:: /img/lesson-search-filters.png
+     :alt: The search view of the side panel, with the keyword search and the Activities, Category, Language and Level filters.
 
-7. Click the link at the bottom of the panel that shows the number of selected resources (for example, *3 resources selected*) to review your selection. Use the |minus| (remove resource) button next to a resource to remove it from the selection.
+7. Click the link at the bottom of the panel that shows the number of selected resources (for example, *3 resources selected*) to review your selection. Use the |minus| remove resource button next to a resource to remove it from the selection.
 
 8. Click the :guilabel:`SAVE & FINISH` button to add the selected resources to the lesson and close the side panel. The button becomes active once you have selected at least one resource.
 
@@ -65,9 +68,9 @@ To create a new |lesson| lesson, follow these steps.
 
 9. After you've selected the resources for the lesson, you can:
 
-   * Grab the |dragHorizontal| (drag) button to reorder lesson resources with the mouse (drag and drop).
-   * Use the |chevronUp| (up) and |chevronDown| (down) buttons to reorder by keyboard navigation.
-   * Click the |close| (close) button to remove a resource from the lesson.
+   * Grab the |dragHorizontal| drag button to reorder lesson resources with the mouse (drag and drop).
+   * Use the |chevronUp| up and |chevronDown| down buttons to reorder by keyboard navigation.
+   * Click the |close| close button to remove a resource from the lesson.
 
      You will see a confirmation notification at the bottom every time you change something in the lesson.
 
@@ -89,7 +92,7 @@ Change lesson recipients
 You can change the recipients of the lesson, reassigning the lesson to a different group or the entire class. Follow these steps.
 
 #. Select the desired lesson from the list in the **Lessons** tab.
-#. Click the |optionsHorizontal| (options) button and select **Edit details**.
+#. Click the |optionsHorizontal| options button and select **Edit details**.
 #. Select the entire class, groups or individual learners to whom you wish to assign the lesson under the *Recipients* |nbrs| heading.
 #. Click :guilabel:`SAVE CHANGES` to confirm, or :guilabel:`CANCEL` to exit without change.
 
@@ -100,7 +103,7 @@ Copy lesson
 To copy a lesson to a different group or another class of your facility, follow these steps.
 
 1. Select the desired lesson from the list in the **Lessons** tab.
-2. Click the |optionsHorizontal| (options) button and select **Copy lesson**.
+2. Click the |optionsHorizontal| options button and select **Copy lesson**.
 3. Select the class to which you wish to copy the lesson to.
 4. Select the entire class, groups or individual learners to whom you wish to assign the lesson.
 5. Click :guilabel:`COPY` to confirm, or :guilabel:`CANCEL` to exit without change.
@@ -114,7 +117,7 @@ Rename lesson
 To rename a lesson, follow these steps.
 
 #. Select the desired lesson from the list in the **Lessons** tab.
-#. Click the |optionsHorizontal| (options) button and select **Edit details**.
+#. Click the |optionsHorizontal| options button and select **Edit details**.
 #. Change the lesson title in the confirmation window.
 #. Click :guilabel:`SAVE` to confirm, or :guilabel:`CANCEL` to exit without renaming the lesson.
 
@@ -125,7 +128,7 @@ Delete lesson
 To delete a lesson, follow these steps.
 
 #. Select the desired lesson from the list in the **Lessons** tab.
-#. Click the |optionsHorizontal| (options) button and select **Delete**.
+#. Click the |optionsHorizontal| options button and select **Delete**.
 #. Click :guilabel:`DELETE` in the confirmation window to proceed, or :guilabel:`CANCEL` to exit without deleting the lesson.
 
 
@@ -155,10 +158,10 @@ To view more detailed report about the progress of learners in the class for eac
 Print and export coach reports
 """"""""""""""""""""""""""""""
 
-Whenever you see the |print| (print) and |download| (download) buttons, you will be able to print the report on paper, save in a PDF format, or export as a CSV file, for further analysis or to share with others. Follow these steps.
+Whenever you see the |print| print and |download| download buttons, you will be able to print the report on paper, save in a PDF format, or export as a CSV file, for further analysis or to share with others. Follow these steps.
 
-#. Click the |print| (print) button for the report you want to print or save as PDF file on your local drive. You will either have to select your paper printer device, or the *Save as PDF* option in the print dialog.
+#. Click the |print| print button for the report you want to print or save as PDF file on your local drive. You will either have to select your paper printer device, or the *Save as PDF* option in the print dialog.
     
-#. Click the |download| (download) button for the report you want to export as CSV file on your local drive.
+#. Click the |download| download button for the report you want to export as CSV file on your local drive.
 
 When you print a list, the menus and buttons are left out. In the **Lessons**, **Quizzes** and **Learners** lists and in the attendance history, the printed page shows the filters that you selected (for example **Status**, **Recipients** or **Date range**) at the top.

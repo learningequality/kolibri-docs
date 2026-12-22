@@ -105,7 +105,8 @@ Import a user
 
 Imported users are marked as *Imported* in the list.
 
-.. TODO(screenshot): Users tab of a learn-only device, and the first step of importing a user.
+.. figure:: /img/device-users-tab.png
+   :alt: The Users tab of a learn-only device in the Kolibri app, with the Import user button and a list of users.
 
 Remove a user
 *************

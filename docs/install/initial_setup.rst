@@ -257,12 +257,12 @@ Create a new account for an existing facility
 
 #. Any device that has Kolibri running in the local network should appear in the **Select device** window. 
 
-    Select the device and click the :guilabel:`Continue` button.
+   Select the device and click the :guilabel:`Continue` button.
 
-    .. warning:: **Firewalls** may impede your ability to see other devices in your local network or add them as source. If you are unable to see other devices, make sure to:
+   .. warning:: **Firewalls** may impede your ability to see other devices in your local network or add them as source. If you are unable to see other devices, make sure to:
 
-    * disable the firewalls on all the devices that you need to sync
-    * restart Kolibri for broadcast to take effect
+   * disable the firewalls on all the devices that you need to sync
+   * restart Kolibri for broadcast to take effect
 
 #. **Select facility**. If there are several facilities on the device, select the one you want to associate the learner account with. 
 

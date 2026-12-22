@@ -6,7 +6,7 @@ Windows
 Compatibility
 -------------
 
-* Supported: Windows 7, 8.1, 10 and 11, with IE 11+, Chrome or Firefox.
+* Supported: Windows 7, 8.1, 10 and 11, with Edge, Chrome or Firefox.
 * **Not supported:** Windows XP cannot be used to install Kolibri server, but could potentially work as a client device if the browsers are `as up-to-date as possible <https://support.mozilla.org/en-US/questions/1173904>`_.
 
 
@@ -25,16 +25,12 @@ Install
 #. Kolibri will start and open in its own app window. This may take a moment, so please be patient.
 #. Proceed with the :ref:`setup_initial` of your facility.
 
-.. TODO(verify): the installer pages and their exact labels (language, additional tasks, Install, finish page with **Launch Kolibri**), and if the Windows permission prompt is shown.
-
 .. warning:: Windows firewall may prompt you to allow Kolibri to run. Click **Allow access** to accept and proceed.
 
 	 .. figure:: /img/windows-firewall.png
-	  :alt: Windows security alert window that opens when Windows firewall needs your permission to allow the Python process, needed to run Kolibri, to be executed on your computer.
+	  :alt: Windows security alert window that opens when Windows firewall needs your permission to allow the Kolibri app (kolibriapp.exe) to communicate on private networks.
 
-	  Allow the Python process needed to run Kolibri.
-
-.. TODO(verify): the Windows firewall prompt with the new app (the figure still shows the old Python process window).
+	  Allow the Kolibri app to communicate on private networks.
 
 If an older version of Kolibri is already installed on the computer, the installer will ask if you want to upgrade it. If you run the installer for the same version, it will ask if you want to repair the installation by reinstalling it.
 

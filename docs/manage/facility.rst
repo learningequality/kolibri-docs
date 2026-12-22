@@ -44,7 +44,8 @@ In the **How learners sign in** section of the facility settings you choose how 
 * **Enter username only**: learners type in their username only, without a password. This is the same as the previous *sign in without password* option, and it works only for learners. Coaches and admins always need a password. This is the default for facilities that never changed how learners sign in.
 * **Picture password**: learners sign in by selecting a sequence of 3 pictures, with the option to use their username instead. Select the information icon next to the option to read **About picture passwords**.
 
-.. TODO(screenshot): Facility settings, *How learners sign in* section with the three options.
+.. figure:: /img/facility-sign-in-options.png
+  :alt: The How learners sign in section of the facility settings, with the options Enter username and password, Enter username only and Picture password.
 
 .. _picture_passwords:
 
@@ -72,7 +73,8 @@ Kolibri automatically assigns a picture password to every learner that already e
 .. note::
   Picture passwords are available only in facilities with fewer than 1300 learners. If your facility has 1300 learners or more, you cannot turn on *Picture password* or change the sign-in method back to it: the settings page shows the **Setting not available** message with the current number of learners. In a facility that uses picture passwords, when the limit is reached, Kolibri shows the **Learner limit reached** window if you try to add a new learner, with a **Go to Facility settings** button to change the sign-in method.
 
-.. TODO(screenshot): Facility settings with the *Picture password* options selected.
+.. figure:: /img/facility-picture-password.png
+  :alt: The How learners sign in section with Picture password selected, and its icon style and Show icon names options.
 
 To give the learners their pictures, :ref:`print the picture passwords of a class <print_picture_passwords>`, or let the coaches :ref:`view and print them <coach_view_passwords>` from the coach dashboard.
 

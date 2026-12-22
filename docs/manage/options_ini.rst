@@ -51,6 +51,23 @@ To enable the autodiscovery of the port where Kolibri is running, set the key ``
    HTTP_PORT = None 
 
 
+.. _session_length_ini:
+
+Set how long users stay signed in
+*********************************
+
+By default, a Kolibri session lasts 20 minutes (1200 seconds), and then the user is signed out and has to sign in again. To change the length of the session, add the section ``[Deployment]``, and the key ``AUTO_LOGOUT_TIME`` with the number of seconds of your choice, to the ``options.ini`` file.
+
+.. code-block:: ini
+
+   [Deployment]
+   AUTO_LOGOUT_TIME = 3600
+   # Sessions last 3600 seconds (one hour)
+
+Use the value ``0`` if you do not want sessions to expire.
+
+.. note:: Closing the browser does not sign a user out: the session continues until it expires. On computers that several people share, remind learners to sign out when they finish.
+
 .. _profile_requests_ini:
 
 

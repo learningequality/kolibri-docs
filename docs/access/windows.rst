@@ -7,7 +7,8 @@ To start **Kolibri** on Windows, double-click the Kolibri desktop shortcut, or s
 
 When you see the notification *Kolibri is ready* with the message *Kolibri is running*, Kolibri opens in its own app window. If something goes wrong, you will see the notification *Kolibri is experiencing an error* with the location of the logs.
 
-.. TODO(screenshot): the Kolibri app window on Windows.
+.. figure:: /img/other-libraries.png
+   :alt: The Kolibri app window on Windows, showing the Library page of the Learn app.
 
 
 .. _win_app_window:
@@ -30,7 +31,8 @@ Kolibri taskbar options
 
 While it is running, **Kolibri** displays an icon in the Windows taskbar (usually at bottom right, near the clock). Click the icon to open the Kolibri app window, or right click it to see the taskbar options.
 
-.. TODO(screenshot): the new Kolibri taskbar options menu (the old figure is not valid anymore).
+.. figure:: /img/windows-taskbar-menu.png
+   :alt: The Kolibri taskbar menu with the options Open Kolibri App, Open Kolibri App after sign in, Run Kolibri service on Windows startup, and Close.
 
 * **Open Kolibri App** opens the app window, or brings it to the front if it is already open. It is disabled until Kolibri is ready.
 * **Open Kolibri App after sign in** is a setting for your Windows user. When it is checked, the Kolibri app window opens every time you sign in to Windows. Uncheck it if you prefer to open the app manually. Kolibri shows a notification when the setting changes.

@@ -80,8 +80,8 @@ If the computer where Kolibri is running has an Internet connection with the suf
 
      Select which public channel on Kolibri Studio you want to import resources from.
     
-   * Channels from which you have already imported some or all resources onto your device will have the |onDevice| (on device) icon. 
-   * Private channels have the |unlistedchannel| (unlisted channel) icon.
+   * Channels from which you have already imported some or all resources onto your device will have the |onDevice| on device icon. 
+   * Private channels have the |unlistedchannel| unlisted channel icon.
 
 
 2. Click :guilabel:`SELECT RESOURCES` for the desired channel, and wait for Kolibri to load the channel information and the folders.
@@ -129,7 +129,7 @@ Import with token
 #. Click :guilabel:`CONTINUE` to unlock the channel, or :guilabel:`CANCEL` to exit.
 #. Proceed to select and import channel folders and resources as for the public channels.
 
-   Unlisted or private channels in the list are indicated with the |unlistedchannel| (unlisted channel) icon.
+   Unlisted or private channels in the list are indicated with the |unlistedchannel| unlisted channel icon.
 
    .. warning:: Unlisted channel **must be published** on Studio before the token can be used to import it.
 
@@ -280,8 +280,8 @@ To change the order in which channels are presented to learners on the **Learn >
 #. Click the :guilabel:`OPTIONS` button and select the **Edit channel order** option.
 #. In the **Edit channel order** page you can either:
 
-   * Grab the |dragHorizontal| (drag) button to reorder channels with the mouse (drag and drop).
-   * Use the |chevronUp| (up) and |chevronDown| (down) buttons to reorder by keyboard navigation.  
+   * Grab the |dragHorizontal| drag button to reorder channels with the mouse (drag and drop).
+   * Use the |chevronUp| up and |chevronDown| down buttons to reorder by keyboard navigation.  
 
    You will see a confirmation notification at the bottom every time you change the order of the channels.
 

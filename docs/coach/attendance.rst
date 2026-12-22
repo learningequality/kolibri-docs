@@ -10,7 +10,8 @@ You can record which learners are present in your class, session by session, and
 
 Once the option is activated, the **Attendance** block is displayed on the |dashboard| **Class home** tab of every class in the facility.
 
-.. TODO(screenshot): Attendance block on the Class home tab, with some recent sessions.
+.. figure:: /img/attendance-class-home.png
+  :alt: The Attendance block of the Class home tab, with the most recent attendance sessions and the number of present and absent learners.
 
 
 .. _mark_attendance:
@@ -27,7 +28,8 @@ To take the attendance of your class, follow these steps.
 #. To mark all the learners as present at once, use the **Mark all learners present** switch, and click :guilabel:`CONFIRM` in the **Mark all (number) learners as present?** window.
 #. Click :guilabel:`SAVE`. Kolibri opens the :ref:`Attendance history <attendance_history>` page and a notification tells you that the attendance was saved.
 
-.. TODO(screenshot): Mark attendance page.
+.. figure:: /img/mark-attendance.png
+  :alt: The Mark attendance page, with a switch next to each learner name and the number of present and absent learners at the bottom.
 
 To leave the page without saving, click :guilabel:`CANCEL`, or the X button at the left end of the top bar. If you made changes, Kolibri asks **Are you sure you want to leave this page?** and warns you that you will lose any unsaved edits. Click :guilabel:`CONFIRM` to leave, or :guilabel:`CANCEL` to continue marking the attendance.
 
@@ -47,7 +49,8 @@ To review the attendance of the class, follow these steps.
 
 You can also click the :guilabel:`MARK ATTENDANCE` button on this page to take the attendance of the class, or the *Back to class* link to return to the **Class home** tab.
 
-.. TODO(screenshot): Attendance history page with the date range menu.
+.. figure:: /img/attendance-history.png
+  :alt: The Attendance history page, with the Date range menu open and the list of sessions.
 
 
 .. _edit_attendance:
@@ -64,7 +67,8 @@ You can correct the attendance of a session that you already saved.
 
 Learners that were enrolled in the class when the attendance was taken, and have been removed from it since, are listed as *(Previously enrolled)*. Their attendance is displayed, but their switches are disabled, so it cannot be changed.
 
-.. TODO(screenshot): Edit attendance page.
+.. figure:: /img/edit-attendance.png
+  :alt: The Edit attendance page of a previous session.
 
 .. note::
   Attendance records are facility data, so they are :ref:`synced <sync_facility>` with the other devices linked to the facility.

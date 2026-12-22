@@ -60,7 +60,8 @@ If the facility uses :ref:`picture passwords <picture_passwords>`, you will see 
 
 If a learner forgets the pictures, check them here.
 
-.. TODO(screenshot): All passwords page in the coach dashboard.
+.. figure:: /img/coach-all-passwords.png
+  :alt: The All passwords page of the coach dashboard.
 
 
 Attendance
@@ -128,7 +129,7 @@ However, coach can decide to include any of these resources in :ref:`lessons <ma
 
   Setting the visibility of resources in Kolibri Studio.
 
-Coach resources and channels that contain them are marked with the |coachContent| (coach resource) icon in Kolibri.
+Coach resources and channels that contain them are marked with the |coachContent| coach resource icon in Kolibri.
 
 .. figure:: /img/coach-resource.png
   :alt: Indicators of the number of available coach support resources for all the channels are visible on the Kolibri Learn page, inside each channel card.
