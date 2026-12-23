@@ -159,7 +159,7 @@ Locate Kolibri log files
 
 When you report a problem with Kolibri, we may ask you to send us Kolibri **log** files to help us find out why is it not working or crashing.
 
-Open the ``.kolibri/`` folder inside the :ref:`Home <home>` folder of the Kolibri server and locate the ``logs/`` folder. You will be able to find these two files:
+Open the :ref:`Home <home>` folder of the Kolibri server and locate the ``logs/`` folder. You will be able to find these two files:
 
 * ``kolibri.txt``
 * ``debug.txt``
@@ -177,14 +177,14 @@ Location of the Kolibri **Home** folder on different operating systems:
 +---------------------------+-----------------------------------------+
 | **Operating system**      | **Location**                            |
 +===========================+=========================================+
-| Windows                   | ``C:/Users/<your_username>/.kolibri/``  |
+| Windows                   | ``C:/ProgramData/kolibri/``             |
 +---------------------------+-----------------------------------------+
 | macOS                     | ``HD/Users/<your_username>/.kolibri/``  |
 +---------------------------+-----------------------------------------+
 | Linux                     | ``/home/<your_username>/.kolibri/``     |
 +---------------------------+-----------------------------------------+
 
-.. warning:: On Linux and MacOS systems you will need to activate the *Show Hidden Files* option in your file browser, in order to view the ``.kolibri`` folder.
+.. warning:: On Linux and MacOS systems you will need to activate the *Show Hidden Files* option in your file browser, in order to view the ``.kolibri`` folder. On Windows, the ``ProgramData`` folder is hidden: in File Explorer, open the **View** menu and select **Show > Hidden items**.
 
 
 .. _ips:

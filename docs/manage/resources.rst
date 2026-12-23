@@ -326,7 +326,7 @@ To export only a selection of channel resources on a local drive, follow these s
 #. Select the local drive (destination for the export) where you wish to export Kolibri resources, and click :guilabel:`CONTINUE`.
 #. You will see the export progress in the **Task manager** page. Once the export is finished, safely disconnect the drive according to the recommended procedure for your operating system, and proceed to import channels on other devices.
 
-.. note:: The above procedures copy the channel databases and resources from the ``content`` folder located inside the ``.kolibri`` folder on your device's hard disk, and place them in the ``KOLIBRI_DATA`` folder on the selected local drive. This structure is recognized by the **Import from local drive** command.
+.. note:: The above procedures copy the channel databases and resources from the ``content`` folder located inside the Kolibri :ref:`Home <home>` folder on your device's hard disk, and place them in the ``KOLIBRI_DATA`` folder on the selected local drive. This structure is recognized by the **Import from local drive** command.
 
 .. figure:: /img/kolibri-data-osx.png
   :alt: structure of the local drive folders with exported resources channels
