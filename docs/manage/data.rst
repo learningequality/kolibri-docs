@@ -208,4 +208,4 @@ To set up a regular syncing schedule, follow these steps.
 
 You can configure your device to sync regularly with more than one device. To add a scheduled sync with another device, click the :guilabel:`ADD DEVICE` button and repeat the above steps.
 
-If you need to edit the frequency or the time of previously configured sync, click the :guilabel:`EDIT` button and adjust the values. 
+If you need to edit the frequency or the time of previously configured sync, click the :guilabel:`EDIT` button and adjust the values.

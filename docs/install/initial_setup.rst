@@ -68,7 +68,7 @@ Group learning
      Select Group learning for use of Kolibri in group learning environments.    
    
 
-#. **Select the name for the device**. Choose a meaningful and recognizable name because it will help you identify it during syncing and importing processes later on. If many devices are connected to your local network at the same time, the device where the Kolibri server is running must be easily recognizable for users on other devices who need to sync with it.
+#. **Select the name for the device**. Choose a meaningful and recognizable name because it will help you identify it during syncing and importing processes later on. If many devices are connected to your local network at the same time, the device where the Kolibri server is running must be easily recognizable for users on other devices who need to sync with it. As you type, Kolibri shows under the field the address where the device will be reachable in your local network, for example ``http://schoolserver1.local:8080`` (the name in lowercase and without spaces). You can change the name later in the :ref:`Device info <device_info>`.
 
    .. figure:: /img/device-name.png
       :alt:  
@@ -257,12 +257,12 @@ Create a new account for an existing facility
 
 #. Any device that has Kolibri running in the local network should appear in the **Select device** window. 
 
-    Select the device and click the :guilabel:`Continue` button.
+   Select the device and click the :guilabel:`Continue` button.
 
-    .. warning:: **Firewalls** may impede your ability to see other devices in your local network or add them as source. If you are unable to see other devices, make sure to:
+   .. warning:: **Firewalls** may impede your ability to see other devices in your local network or add them as source. If you are unable to see other devices, make sure to:
 
-    * disable the firewalls on all the devices that you need to sync
-    * restart Kolibri for broadcast to take effect
+   * disable the firewalls on all the devices that you need to sync
+   * restart Kolibri for broadcast to take effect
 
 #. **Select facility**. If there are several facilities on the device, select the one you want to associate the learner account with. 
 

@@ -54,7 +54,7 @@ Rename group
 
 To rename group, follow these steps.
 
-#. Click the **Options** button next to the group in the list, or the |optionsHorizontal| (options) button inside the group page, and select **Rename group**.
+#. Click the **Options** button next to the group in the list, or the |optionsHorizontal| options button inside the group page, and select **Rename group**.
 #. Input the new name for the group in the confirmation window.
 #. Click the :guilabel:`SAVE` button to proceed, or :guilabel:`CANCEL` to exit without renaming the group.
 
@@ -64,5 +64,5 @@ Delete group
 
 To delete a group, follow these steps.
 
-#. Click the **Options** button next to the group in the list and select **Delete**, or click the |optionsHorizontal| (options) button inside the group page and select **Delete group**.
+#. Click the **Options** button next to the group in the list and select **Delete**, or click the |optionsHorizontal| options button inside the group page and select **Delete group**.
 #. Click the :guilabel:`DELETE` button in the confirmation window to proceed, or :guilabel:`CANCEL` to exit without deleting the group.

@@ -20,7 +20,7 @@ Kolibri can serve high quality education materials from several publicly availab
    manage/index
    manage/advanced
    coach/index
-   learn
+   learn/index
    faq
    glossary
    contact
