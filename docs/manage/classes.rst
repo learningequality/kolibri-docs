@@ -36,12 +36,13 @@ Copy class
 
 You can create a copy of an existing class, with its learners and coaches, for example to start a new school year or a new program.
 
-#. Click the |optionsVertical| (options) button of the class in the list, or the :guilabel:`OPTIONS` button on the class page, and select **Copy class**.
+#. Click the |optionsVertical| options button of the class in the list, or the :guilabel:`OPTIONS` button on the class page, and select **Copy class**.
 #. In the **Copy class** window, the **Class name** field is pre-filled with *Copy of* and the name of the original class. Keep it or write a different name for the new class: it must be different from the names of the existing classes.
 #. Select **Copy all learners** to enroll in the new class the same learners as in the original class (selected by default), and **Copy all coaches** to assign the same coaches. The checkboxes show the number of learners and coaches of the original class.
 #. Click :guilabel:`MAKE A COPY`. A notification tells you that the class was copied successfully.
 
-.. TODO(screenshot): Copy class window.
+.. figure:: /img/copy-class-window.png
+  :alt: The Copy class window, with the class name field and the Copy all learners and Copy all coaches checkboxes.
 
 
 Delete class
@@ -49,7 +50,7 @@ Delete class
 
 To delete class, follow these steps.
 
-#. Click the |optionsVertical| (options) button of the chosen class in the list, or the :guilabel:`OPTIONS` button on the class page, and select **Delete class**.
+#. Click the |optionsVertical| options button of the chosen class in the list, or the :guilabel:`OPTIONS` button on the class page, and select **Delete class**.
 #. Click :guilabel:`DELETE` in the confirmation window to proceed, or :guilabel:`CANCEL` to exit without deleting the class.
 
 .. note::
@@ -126,6 +127,25 @@ Rename class
 
 To edit class name, follow these steps.
 
-#. Click the |optionsVertical| (options) button of the class in the list, or the :guilabel:`OPTIONS` button on the class page, and select **Rename class**.
+#. Click the |optionsVertical| options button of the class in the list, or the :guilabel:`OPTIONS` button on the class page, and select **Rename class**.
 #. Write the new name in the **Class name** field.
 #. Click :guilabel:`SAVE` to confirm the edited information, or :guilabel:`CANCEL` to exit without saving.
+
+
+.. _print_picture_passwords:
+
+Print picture passwords
+***********************
+
+If the facility uses :ref:`picture passwords <picture_passwords>`, you can view and print the passwords of all the learners in a class, to give them to the learners.
+
+#. Open the class page and click the :guilabel:`OPTIONS` button, then select **Print picture passwords**. This option is not available in the options button of the class in the list, and it is not shown if the facility does not use picture passwords.
+#. The **All passwords** page lists the **Name**, **Username** and **Password** (3 pictures) of each learner. Click the column headings to sort the list by name or username.
+#. Click :guilabel:`PRINT PASSWORDS`. In the **Print passwords** window, choose **Print with images** (default) or **Print with text only**, and check the preview, with the name, username and the 3 numbered pictures of each learner.
+#. Click :guilabel:`CONTINUE` to open the print window of your browser, or :guilabel:`CANCEL` to exit. Each learner's name, username and password are printed on a separate card.
+
+.. figure:: /img/all-passwords.png
+  :alt: The All passwords page, with the name, username and the 3 pictures of each learner.
+
+.. figure:: /img/print-passwords-window.png
+  :alt: The Print passwords window, with the print options and the preview of a learner card.

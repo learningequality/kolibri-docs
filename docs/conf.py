@@ -16,7 +16,7 @@ from sphinx.builders.html import StandaloneHTMLBuilder
 # FOR! DO NOT LET THEM BE TARGETTED AT MORE THAN ONE MINOR SERIES!
 # I.E.: 0.1.x -- important to add 'dev' suffix for docs targetting development
 # series.
-DISPLAY_VERSION = "0.19"
+DISPLAY_VERSION = "0.20"
 
 
 # If extensions (or modules to document with autodoc) are in another directory,
@@ -165,11 +165,14 @@ rst_prolog = """
 
 .. |br| replace:: :raw-html:`<br /><br />`
 .. |nbrs| replace:: :raw-html:`&nbsp;`
-.. |version| replace:: 0.19
-.. |version-b| replace:: :raw-html:`<strong>0.19</strong>`
+.. |version| replace:: DISPLAY_VERSION_PLACEHOLDER
+.. |version-b| replace:: :raw-html:`<strong>DISPLAY_VERSION_PLACEHOLDER</strong>`
 
 
 """
+# The |version| and |version-b| substitutions always follow DISPLAY_VERSION.
+rst_prolog = rst_prolog.replace("DISPLAY_VERSION_PLACEHOLDER", DISPLAY_VERSION)
+
 with open("./rstIconReplacements.txt") as f:
     replacements = f.read()
     rst_prolog += "\n" + replacements

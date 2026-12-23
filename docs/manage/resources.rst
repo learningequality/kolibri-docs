@@ -16,11 +16,11 @@ Kolibri **Channel** is a collection of educational resources (video, audio, docu
 
 .. _id_token:
 
-Each Kolibri channel has its own **token** in `Kolibri Studio <https://studio.learningequality.org/accounts/login/>`__. You can freely view and browse resources to import from the **public** channels in Kolibri, but in order to :ref:`import resources from private or unlisted channels <import_with_token>`, you will need the **channel token from the resources curator who assembled it**.
+Each Kolibri channel has its own **token** in `Kolibri Studio <https://studio.learningequality.org/accounts/login/>`__. You can freely view and browse resources to import from the **public** channels in Kolibri, but in order to :ref:`import resources from private or unlisted channels <import_with_token>`, you will need the **channel token from the resources curator who assembled it**. You also use a channel token to import a channel from the `Community Library <https://kolibri-studio.readthedocs.io/en/latest/community_library.html>`__, a collection of channels created and shared by members of the Kolibri community, which is available in Kolibri Studio. Copy the token from the channel details in Kolibri Studio, and enter it as described in :ref:`import with token <import_with_token>`. You need Kolibri version 0.19.4 or higher to import channels from the Community Library.
 
 .. note:: The term **Channel ID** was valid for Kolibri versions up to 0.6, while from the Kolibri version 0.7 onward, we started using exclusively the term **token** to uniquely designate each channel.
 
-.. warning:: When you :ref:`use the Terminal or command prompt <import_command_line>` to import channels in Kolibri from the command line, you still must use the **32 digit channel ID**, as the command will not work with the token. Make sure to receive the correct channel ID from the person who curated the channel you need to import, or refer to `Kolibri Studio user guide <https://kolibri-studio.readthedocs.io/en/latest/share_channels.html>`__ how to find it in Studio user interface, if you have channel editor access.
+.. note:: When you :ref:`use the Terminal or command prompt <import_command_line>` to import channels in Kolibri from the command line, the first command (``importchannel network``) accepts either the **32 digit channel ID** or the **token**. The second command, that downloads the resources, and the commands that import from a local drive, still require the **32 digit channel ID**. Make sure to receive the correct channel ID from the person who curated the channel you need to import, or refer to `Kolibri Studio user guide <https://kolibri-studio.readthedocs.io/en/latest/share_channels.html>`__ how to find it in Studio user interface, if you have channel editor access.
 
 Kolibri task manager
 --------------------
@@ -80,11 +80,11 @@ If the computer where Kolibri is running has an Internet connection with the suf
 
      Select which public channel on Kolibri Studio you want to import resources from.
     
-   * Channels from which you have already imported some or all resources onto your device will have the |onDevice| (on device) icon. 
-   * Private channels have the |unlistedchannel| (unlisted channel) icon.
+   * Channels from which you have already imported some or all resources onto your device will have the |onDevice| on device icon. 
+   * Private channels have the |unlistedchannel| unlisted channel icon.
 
 
-2. Click :guilabel:`SELECT RESOURCES` for the desired channel, and wait for Kolibri to load the channel information and the topic tree.
+2. Click :guilabel:`SELECT RESOURCES` for the desired channel, and wait for Kolibri to load the channel information and the folders.
 
    .. warning:: This could take some time for big channels. Please be patient, as Kolibri needs to retrieve a lot of information to display.
 
@@ -94,7 +94,7 @@ If the computer where Kolibri is running has an Internet connection with the suf
    .. figure:: /img/select-content.png
      :alt: 
 
-#. Click the topics links to browse through the channel resources. Use the *Select all* checkbox to import all the resources in the channel, or select only certain topics or resources. As you keep selecting, you will see the total number and size of *resources selected* at the bottom of the page.
+#. Click the folder links to browse through the channel resources. Use the *Select all* checkbox to import all the resources in the channel, or select only certain folders or resources. As you keep selecting, you will see the total number and size of *resources selected* at the bottom of the page.
 
 #. Click the :guilabel:`IMPORT` button once you finish selecting all the desired resources.
 
@@ -120,18 +120,20 @@ To import entire channels instead of a selected resources, follow these steps.
 Import with token
 """""""""""""""""
 
-#. If you need to import resources from a **private/unlisted** channel, click on **Import with token** button above the channel list.  
-#. Enter the **channel token** received from the channel curator on Kolibri Studio.
+#. If you need to import resources from a **private/unlisted** channel, or from a channel in the Community Library, click the :guilabel:`IMPORT WITH TOKEN` button above the channel list.
+#. In the **Enter channel token** window, enter the **channel token** received from the channel curator on Kolibri Studio, or the token you copied from the channel details in the Community Library.
 
    .. figure:: /img/enter-token.png
      :alt: Use the text input field to enter channel token in order to import from an unlisted channel
 
 #. Click :guilabel:`CONTINUE` to unlock the channel, or :guilabel:`CANCEL` to exit.
-#. Proceed to select and import channel topics and resources as for the public channels.
+#. Proceed to select and import channel folders and resources as for the public channels.
 
-   Unlisted or private channels in the list are indicated with the |unlistedchannel| (unlisted channel) icon.
+   Unlisted or private channels in the list are indicated with the |unlistedchannel| unlisted channel icon.
 
    .. warning:: Unlisted channel **must be published** on Studio before the token can be used to import it.
+
+   .. HOLD(E01-draft-channels): Kolibri 0.20 can import a DRAFT (unpublished) version of a channel with its token, and tracks the channel version. Draft channels and channel versions are not yet visible to all Studio users (Studio docs: commented out in publish_channel.rst). When they are released, rewrite the warning above, and link the Studio section on draft channels.
 
 Import more resources
 """""""""""""""""""""
@@ -183,7 +185,7 @@ Follow these steps to import from a local network.
 
 
 #. Click :guilabel:`ADD` to save this address to your device settings. If you later decide to delete it, use the link *Forget*.
-#. Click :guilabel:`CONTINUE` and follow the same steps for selecting topics and resources as for the :ref:`import from Kolibri Studio <import_studio>`.
+#. Click :guilabel:`CONTINUE` and follow the same steps for selecting folders and resources as for the :ref:`import from Kolibri Studio <import_studio>`.
 
 .. warning:: 
   
@@ -215,7 +217,7 @@ If the computer where Kolibri server is running does not have access to Internet
 #. Choose option for *Attached drive or memory card*, and click :guilabel:`CONTINUE`.
 #. Kolibri will automatically detect and display the drive(s) with available Kolibri resources files.
 #. Select the drive where the desired channel is stored, and click :guilabel:`CONTINUE`.
-#. Click :guilabel:`SELECT` for the desired channel, and follow the same steps for selecting topics and resources as for the :ref:`import from Kolibri Studio <import_studio>`.
+#. Click :guilabel:`SELECT` for the desired channel, and follow the same steps for selecting folders and resources as for the :ref:`import from Kolibri Studio <import_studio>`.
 
    .. figure:: /img/import-local-drive2.png
      :alt: Importing resources from a local drive presents the same interface options as importing from Kolibri Studio.
@@ -253,7 +255,7 @@ To update a channel to its latest version and import new resources into Kolibri,
 
    .. warning:: Use caution when updating channels that have been used to make **currently-active** :ref:`lessons <manage_lessons>` and :ref:`quizzes <manage_quizzes>`. The structure and location of some resources inside the channel may have changed in the updated version, which can cause lessons and quizzes to not load correctly. 
 
-#. After the channel has been updated to the newest version, you will see the page with the list of all the topics that contain new resources. Proceed to select what you want to import, or check **Select all** to import everything at once.
+#. After the channel has been updated to the newest version, you will see the page with the list of all the folders that contain new resources. Proceed to select what you want to import, or check **Select all** to import everything at once.
 
    Review the number and disk size of selected resources at the bottom and click the :guilabel:`IMPORT` button.
 
@@ -278,8 +280,8 @@ To change the order in which channels are presented to learners on the **Learn >
 #. Click the :guilabel:`OPTIONS` button and select the **Edit channel order** option.
 #. In the **Edit channel order** page you can either:
 
-   * Grab the |dragHorizontal| (drag) button to reorder channels with the mouse (drag and drop).
-   * Use the |chevronUp| (up) and |chevronDown| (down) buttons to reorder by keyboard navigation.  
+   * Grab the |dragHorizontal| drag button to reorder channels with the mouse (drag and drop).
+   * Use the |chevronUp| up and |chevronDown| down buttons to reorder by keyboard navigation.  
 
    You will see a confirmation notification at the bottom every time you change the order of the channels.
 
@@ -318,13 +320,13 @@ Export selected resources from a channel
 
 To export only a selection of channel resources on a local drive, follow these steps.
 
-#. Click the :guilabel:`MANAGE` button for the channel from which you want to export resources, and wait for Kolibri to display the channel information and the topic tree.
-#. Follow the same steps for selecting topics and resources in the topic tree as for the import procedure. As you keep selecting, you will see the total number and size of *resources selected* at the bottom of the page.
+#. Click the :guilabel:`MANAGE` button for the channel from which you want to export resources, and wait for Kolibri to display the channel information and the folders.
+#. Follow the same steps for selecting folders and resources as for the import procedure. As you keep selecting, you will see the total number and size of *resources selected* at the bottom of the page.
 #. Click the :guilabel:`EXPORT` button once you finish selecting, or :guilabel:`CANCEL` to exit.
 #. Select the local drive (destination for the export) where you wish to export Kolibri resources, and click :guilabel:`CONTINUE`.
 #. You will see the export progress in the **Task manager** page. Once the export is finished, safely disconnect the drive according to the recommended procedure for your operating system, and proceed to import channels on other devices.
 
-.. note:: The above procedures copy the channel databases and resources from the ``content`` folder located inside the ``.kolibri`` folder on your device's hard disk, and place them in the ``KOLIBRI_DATA`` folder on the selected local drive. This structure is recognized by the **Import from local drive** command.
+.. note:: The above procedures copy the channel databases and resources from the ``content`` folder located inside the Kolibri :ref:`Home <home>` folder on your device's hard disk, and place them in the ``KOLIBRI_DATA`` folder on the selected local drive. This structure is recognized by the **Import from local drive** command.
 
 .. figure:: /img/kolibri-data-osx.png
   :alt: structure of the local drive folders with exported resources channels
@@ -352,9 +354,9 @@ Delete selected resources from a channel
 
 To delete only a selection of channel resources from your device, follow these steps.
 
-#. Click the :guilabel:`MANAGE` button for the channel from which you want to delete resources, and wait for Kolibri to display the channel information and the topic tree.
-#. Follow the same steps for selecting topics and resources in the topic tree as for the import procedure. As you keep selecting, you will see the total number and size of *resources selected* at the bottom of the page.
+#. Click the :guilabel:`MANAGE` button for the channel from which you want to delete resources, and wait for Kolibri to display the channel information and the folders.
+#. Follow the same steps for selecting folders and resources as for the import procedure. As you keep selecting, you will see the total number and size of *resources selected* at the bottom of the page.
 #. Click the :guilabel:`DELETE` button once you finish selecting, or :guilabel:`CANCEL` to exit without deleting the channel.
 
 #. If you are certain you want to proceed, click the :guilabel:`DELETE` button again in the **Delete channel** confirmation window.
-#. You will see the delete progress in the **Task manager** page. Once the delete task is completed, the selected resources will not be present in the topic tree of the channel.
+#. You will see the delete progress in the **Task manager** page. Once the delete task is completed, the selected resources will not be present in the folders of the channel.

@@ -26,7 +26,7 @@ To create a new |quiz| quiz, click the :guilabel:`NEW QUIZ` button. If there are
    * If you select the second option, click the *Select* link (or *Change*, if you have already made a selection) to open the **Select groups and individual learners** side panel.
    * Check the groups, **All ungrouped learners**, and the individual learners to whom you wish to assign the quiz, and click :guilabel:`SAVE`.
 
-#. Select the *Section order*: **Randomized** (each learner sees a different section order) or **Fixed** (each learner sees the same section order; default). When the order is **Fixed**, click the *Edit - Section order* link to change the order of the sections with the |dragHorizontal| (drag) button, or with the |chevronUp| (up) and |chevronDown| (down) buttons if you navigate by keyboard.
+#. Select the *Section order*: **Randomized** (each learner sees a different section order) or **Fixed** (each learner sees the same section order; default). When the order is **Fixed**, click the *Edit - Section order* link to change the order of the sections with the |dragHorizontal| drag button, or with the |chevronUp| up and |chevronDown| down buttons if you navigate by keyboard.
 #. Quiz can have one or more sections, displayed as tabs. Click the :guilabel:`+ ADD SECTION` button to add more sections to the quiz. |br|
 #. Click the :guilabel:`+ ADD QUESTIONS` button to select and add questions from exercise resources in the library. A side panel opens.
 #. Adjust the number of questions you want the quiz to contain. You can use the arrow field value modifiers with the mouse, or :guilabel:`-` and :guilabel:`+` buttons if you are using the keyboard.
@@ -37,12 +37,12 @@ To create a new |quiz| quiz, click the :guilabel:`NEW QUIZ` button. If there are
    * If there are fewer questions available on your device than the maximum number you can add, a warning tells you how many there are in total. Ask your administrator to add more resources to the device.
 
 #. Click the :guilabel:`CONTINUE` button.
-#. Select a channel from the library, navigate through the topic tree and activate checkboxes of the exercises you want Kolibri to add questions from, to include in the quiz. If you have :ref:`bookmarked <learn_bookmarks>` exercises, you will also see a **Bookmarks** card.
+#. Select a channel from the library, navigate through the folders and activate checkboxes of the exercises you want Kolibri to add questions from, to include in the quiz. If you have :ref:`bookmarked <learn_bookmarks>` exercises, you will also see a **Bookmarks** card.
 
    * At the top of the panel you can see how many resources (or questions, if you chose them manually) you can select. Use the :guilabel:`SETTINGS` button to go back and change the number of questions or the selection mode.
    * At the bottom of the page you can see the link **(number) resources selected** that allows you to review and change the selected resources.
 
-#. Click the :guilabel:`SEARCH` button to look for topics and exercises about a specific subject, or to narrow down the list. Combine any of the available options:
+#. Click the :guilabel:`SEARCH` button to look for folders and exercises about a specific subject, or to narrow down the list. Combine any of the available options:
 
    * **Keywords**: type a word or a combination of words.
    * **Category**: select a category, for example a school subject, and then one of its subcategories, if available.
@@ -55,10 +55,10 @@ To create a new |quiz| quiz, click the :guilabel:`NEW QUIZ` button. If there are
 #. There are several features to help you work with questions:
 
    * Click on the question title to expand and review the full content of the question, and click the title again to collapse it back.
-   * Use the |collapseAll| (collapse all) and |expandAll| (expand all) buttons to open and close the full content of all questions in the section.
-   * Use the **Select all** checkbox, or the checkboxes next to the questions, to select them. Then use the |autoReplace| (auto-replace) or |refresh| (replace) buttons to replace the selected questions with other questions from the same resources you selected in the steps above. Each question also has its own auto-replace and replace buttons.
+   * Use the |collapseAll| collapse all and |expandAll| expand all buttons to open and close the full content of all questions in the section.
+   * Use the **Select all** checkbox, or the checkboxes next to the questions, to select them. Then use the |autoReplace| auto-replace or |refresh| replace buttons to replace the selected questions with other questions from the same resources you selected in the steps above. Each question also has its own auto-replace and replace buttons.
    * Select and remove |trash| questions from the section.
-   * Reorder the questions in the section by using the |dragHorizontal| (drag) button with the mouse (drag and drop), or with |chevronUp| (up) and |chevronDown| (down) buttons if you navigate by keyboard.
+   * Reorder the questions in the section by using the |dragHorizontal| drag button with the mouse (drag and drop), or with |chevronUp| up and |chevronDown| down buttons if you navigate by keyboard.
 
 #. Use the :guilabel:`OPTIONS` button to access the |edit| **Edit section**, |delete| **Delete section**, and |plus| **Add more questions** features.
 
@@ -66,9 +66,14 @@ To create a new |quiz| quiz, click the :guilabel:`NEW QUIZ` button. If there are
 
 #. Click :guilabel:`SAVE` button to save the current state and continue adding or reordering questions, or the :guilabel:`SAVE AND CLOSE` button, to finish editing the quiz (you will see a confirmation notification at the bottom). Both buttons are disabled until the quiz has at least one question.
 
-.. TODO(screenshot): Create new quiz page with the report visibility, recipients and section order controls.
+.. figure:: /img/create-new-quiz.png
+  :alt: The Create new quiz page, with the title, report visibility, recipients and section order controls.
 
-.. TODO(screenshot): side panel with the settings for the number of questions, and the resource selection view.
+.. figure:: /img/quiz-questions-settings.png
+  :alt: The side panel with the settings for the number of questions of a section.
+
+.. figure:: /img/quiz-select-resources.png
+  :alt: The side panel to select the channels and resources to add questions from.
 
 .. _select_practice_quiz:
 
@@ -82,7 +87,8 @@ Practice quizzes are ready-made quizzes that you can import into a class, withou
 #. Click the :guilabel:`SELECT QUIZ` button. Kolibri adds all the questions of the practice quiz to the new quiz, and creates additional sections when needed, as a section can contain up to 25 questions.
 #. Fill in the quiz title (it is not pre-filled), select the report visibility and the recipients as described above, and save the quiz.
 
-.. TODO(screenshot): side panel listing the practice quizzes.
+.. figure:: /img/practice-quizzes-panel.png
+   :alt: The Select a practice quiz side panel, showing the path Kolibri QA Channel, Exercises, Practice quizzes, Chapter 2, Unit 1, a list of two practice quizzes with a radio button each, and the Select quiz button.
 
 
 
@@ -120,7 +126,7 @@ Change quiz recipients
 Newly created quizzes are by default visible to entire class. To change quiz *Recipients*, that is select groups or individual learners instead of the whole class, follow these steps.
 
 #. Click to open a quiz from the list in the **Quizzes** tab.
-#. Click the |optionsHorizontal| (options) button and select **Edit** (or **Edit details**, if the quiz has already been started) option.
+#. Click the |optionsHorizontal| options button and select **Edit** (or **Edit details**, if the quiz has already been started) option.
 #. Under the *Recipients* heading, select **Entire class**, or **Groups and individual learners**. If you select the second option, click the *Select* link (or *Change*, if you have already made a selection) to open the **Select groups and individual learners** side panel, check the groups, **All ungrouped learners**, and the individual learners to whom you wish to assign the quiz, and click :guilabel:`SAVE`.
 #. Click :guilabel:`SAVE` button to save the current state and continue editing, or the :guilabel:`SAVE AND CLOSE` button, to finish editing the quiz (you will see a confirmation notification at the bottom). 
 
@@ -133,7 +139,7 @@ Copy quiz
 To copy a quiz to a different group or another class, follow these steps.
 
 #. Click to open a quiz from the list in the **Quizzes** tab.
-#. Click the |optionsHorizontal| (options) button and select **Copy quiz** option.
+#. Click the |optionsHorizontal| options button and select **Copy quiz** option.
 #. Select the class to which you wish to copy the quiz to and click :guilabel:`CONTINUE`.
 #. Select the entire class, groups or inidividual learners to whom you wish to assign the quiz under the *Assign quiz to* heading.
 #. Click :guilabel:`COPY` to confirm, or :guilabel:`CANCEL` to exit without change.
@@ -146,7 +152,7 @@ Rename quiz
 To rename quiz, follow these steps.
 
 #. Click to open a quiz from the list in the **Quizzes** tab.
-#. Click the |optionsHorizontal| (options) button and select **Edit** (or **Edit details**, if the quiz has already been started) option.
+#. Click the |optionsHorizontal| options button and select **Edit** (or **Edit details**, if the quiz has already been started) option.
 #. Change the quiz title.
 #. Click :guilabel:`SAVE` button to save the current state and continue editing, or the :guilabel:`SAVE AND CLOSE` button, to finish editing the quiz (you will see a confirmation notification at the bottom). 
 
@@ -156,7 +162,7 @@ Delete quiz
 To delete quiz, follow these steps.
 
 #. Click to open a quiz from the list in the **Quizzes** tab.
-#. Click the |optionsHorizontal| (options) button and select **Delete** option.
+#. Click the |optionsHorizontal| options button and select **Delete** option.
 #. Click :guilabel:`DELETE` in the confirmation window to proceed, or :guilabel:`CANCEL` to exit without deleting the quiz.
 
 .. warning::
@@ -196,8 +202,10 @@ Use the **Status** and **Recipients** filters above the table to find specific q
 Print and export coach reports
 """"""""""""""""""""""""""""""
 
-Whenever you see the |print| (print) and |download| (download) buttons, you will be able to print the report on paper, save in a PDF format, or export as a CSV file, for further analysis or to share with others. Follow these steps.
+Whenever you see the |print| print and |download| download buttons, you will be able to print the report on paper, save in a PDF format, or export as a CSV file, for further analysis or to share with others. Follow these steps.
 
-#. Click the |print| (print) button for the report you want to print or save as PDF file on your local drive. You will either have to select your paper printer device, or the *Save as PDF* option in the print dialog.
+#. Click the |print| print button for the report you want to print or save as PDF file on your local drive. You will either have to select your paper printer device, or the *Save as PDF* option in the print dialog.
     
-#. Click the |download| (download) button for the report you want to export as CSV file on your local drive.
+#. Click the |download| download button for the report you want to export as CSV file on your local drive.
+
+When you print a list, the menus and buttons are left out. In the **Lessons**, **Quizzes** and **Learners** lists and in the attendance history, the printed page shows the filters that you selected (for example **Status**, **Recipients** or **Date range**) at the top.

@@ -34,6 +34,7 @@ Coaches can:
   - Create/Edit/Delete *Lessons* and assign them to users (in the *Lessons* tab)
   - Create/Edit/Delete *Quizzes* and assign them to users (in the *Quizzes* tab)
   - Create/Edit/Delete *Groups* in *Classes* and add users to them (in the *Groups* tab)
+  - Mark the attendance of the learners in the classes (in the *Class home* tab), if this is allowed in the facility settings
 
 .. note:: *Facility coaches* have access to all classes, *class coaches* only to ones they are assigned to    
 
@@ -54,6 +55,7 @@ Admins can:
   - Create/Edit/Delete *Groups* in *Classes* and add users to them
   - Create/Edit/Delete *Quizzes* and assign them to users
   - Create/Edit/Delete *Lessons* and assign them to users
+  - Mark the attendance of the learners in the classes (in the *Class home* tab), if this is allowed in the facility settings
 
 * Access the *Facility* dashboard to:
 
@@ -79,6 +81,7 @@ Super admin users can:
   - Create/Edit/Delete *Groups* in *Classes* and add users to them
   - Create/Edit/Delete *Quizzes* and assign them to users
   - Create/Edit/Delete *Lessons* and assign them to users
+  - Mark the attendance of the learners in the classes (in the *Class home* tab), if this is allowed in the facility settings
 
 * Access the *Facility* dashboard to:
 

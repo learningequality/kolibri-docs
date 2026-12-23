@@ -3,12 +3,14 @@
 Working with Kolibri from the command line
 ##########################################
 
-* In Windows you need to open the command prompt, for example by using the :guilabel:`WIN` + :guilabel:`R` shortcut, and then typing ``cmd``.
+* In Windows you need to open the command prompt, for example by using the :guilabel:`WIN` + :guilabel:`R` shortcut, and then typing ``cmd``. The Kolibri installer adds the ``kolibri`` command to the Windows ``PATH``, so if you installed Kolibri while the command prompt was open, close it and open a new one.
 
   .. figure:: /img/cmd.exe.png
     :alt: 
 
-* On macOS open Spotlight and type ``Terminal``. You may also need to prefix the commands with ``python -m``, for example ``python -m kolibri start``.
+* On macOS open Spotlight and type ``Terminal``. If you installed the Kolibri app, run the commands by the full path of the ``kolibri`` command inside the app, for example ``/Applications/Kolibri.app/Contents/MacOS/kolibri manage help``. If you installed Kolibri with ``pip``, you may also need to prefix the commands with ``python -m``, for example ``python -m kolibri start``.
+
+.. TODO(verify): the macOS app command path comes from the Kolibri source (PR 16434) and has not been tested on a Mac.
 
 * If you are running Kolibri with the ``.pex`` file, make sure to substitute the ``kolibri`` in below commands **with the exact name of the file you downloaded** preceded by ``./``. For example, to start Kolibri from the downloaded file ``kolibri-v0.14.pex``, type ``./kolibri-v0.14.pex start``.
 
@@ -18,10 +20,15 @@ Working with Kolibri from the command line
 If you see errors in the prompt/terminal output while running the commands below, ask for help at our `Community Forums <https://community.learningequality.org/>`_, or `file an issue on GitHub <https://github.com/learningequality/kolibri/issues/new>`_.
 
 
+.. _command_line_start_stop:
+
 Start/Stop Kolibri
 ******************
 
 In case you need to troubleshoot potential problems while running Kolibri, you may try to start it manually from the command line.
+
+.. note::
+  In the Kolibri apps for Windows and macOS, the ``kolibri start``, ``kolibri stop``, ``kolibri restart`` and ``kolibri services`` commands are not available: if you run them, Kolibri shows a message to use the Kolibri app instead. Start and stop Kolibri from the Kolibri app (see :ref:`access`). All the ``kolibri manage`` commands below work in the apps, and use the same data as the app.
 
 .. code-block:: bash
 
@@ -54,7 +61,7 @@ For example (``Channel ID`` without angle brackets ``<...>``):
   kolibri manage importchannel network a9b25ac9814742c883ce1b0579448337
   kolibri manage importcontent network a9b25ac9814742c883ce1b0579448337
 
-.. warning:: When you import channels from the command line, you still must use the **32 digit channel ID**, as the :ref:`command will not work with the token <id_token>`. Make sure to receive the correct channel ID from the person who curated the unlisted channel you need to import, or refer to `Kolibri Studio user guide <https://kolibri-studio.readthedocs.io/en/latest/share_channels.html#make-channels-available-for-import-into-kolibri>`_ how to find it in Studio user interface, if you have channel editor access.
+.. note:: The ``importchannel network`` command accepts either the **32 digit channel ID** or the :ref:`channel token <id_token>`, for example the token of a channel from the Community Library. The ``importcontent`` commands, and the commands that import from a local drive, still require the **32 digit channel ID**. Make sure to receive the correct channel ID from the person who curated the unlisted channel you need to import, or refer to `Kolibri Studio user guide <https://kolibri-studio.readthedocs.io/en/latest/share_channels.html#make-channels-available-for-import-into-kolibri>`_ how to find it in Studio user interface, if you have channel editor access.
 
 Import channels from local drive
 ********************************
@@ -305,7 +312,7 @@ Kolibri channels may occupy a considerable amount of hard disk space over time. 
 
 To move the folders with Kolibri channels to another location, follow these steps.
 
-1. Stop Kolibri.
+1. Stop Kolibri. In the Kolibri apps for Windows and macOS, use the Kolibri app instead of the command (see the note in :ref:`command_line_start_stop`).
 
    .. code-block:: bash
 
@@ -335,15 +342,15 @@ To move the folders with Kolibri channels to another location, follow these step
 
 3. Restart Kolibri.
 
-This command will move the 2 subfolders ``databases`` and ``storage``, from their default location inside the ``.kolibri/content`` folder in your device's home directory, to a new location you specified in the command.
+This command will move the 2 subfolders ``databases`` and ``storage``, from their default location inside the ``content`` folder of the Kolibri home folder (``.kolibri/content`` in your user's home folder, or ``C:\ProgramData\kolibri\content`` in the Kolibri app for Windows), to a new location you specified in the command.
 
 
 Change the location of ALL Kolibri files
 ****************************************
 
-If you want to change the directory where all of Kolibri's runtime files are located, together with the imported channels, you need to change the environment variable called ``KOLIBRI_HOME`` to the path of your choice.
+If you want to change the directory where all of Kolibri's runtime files are located, together with the imported channels, you need to change the environment variable called ``KOLIBRI_HOME`` to the path of your choice. The steps below are for Linux and macOS; on Windows, Kolibri keeps its files in the ``C:\ProgramData\kolibri`` folder.
 
-If the variable is left unset, by default, Kolibri's runtime files and channels will be placed in your user’s home folder, under the ``.kolibri`` subfolder. 
+If the variable is left unset, by default, Kolibri's runtime files and channels will be placed in your user’s home folder, under the ``.kolibri`` subfolder. In the Kolibri app for Windows, the default location is the ``C:\ProgramData\kolibri`` folder, shared by all the users of the computer. The ``ProgramData`` folder is hidden: in File Explorer, open the **View** menu and select **Show > Hidden items** to see it.
 
 .. note::
   Adjusting this environment variable behaves differently than the ``movedirectory`` command above:
@@ -364,26 +371,4 @@ There are many ways to set an environment variable either temporarily or permane
 
 When you start the server again, all your files should be seamlessly detected at that location.
 
-To change the environment variable ``KOLIBRI_HOME`` on **Windows**, follow these steps.
-
-#. Stop the server.
-#. Move the ``.kolibri`` folder to the new location.
-#. Run the following in Command Prompt:
-
-   .. code-block:: bash
-
-     setx KOLIBRI_HOME "/path/to/new/home"
-
-Restart the server, and your files should be seamlessly detected at the new location.
-
-
-Alternatively, you can follow these steps in the GUI.
-
-#. Go to **Computer > Advanced System Settings** and press the :guilabel:`Environment Variables` button.
-#. Under **User Variables for...** press the :guilabel:`New...` button.
-#. Input ``KOLIBRI_HOME`` in the **Variable name** field, and your new path in the **Variable value** field, and press :guilabel:`OK` on both open windows.
-
-   .. figure:: /img/env-vars.png
-     :alt: 
-
-#. Restart Kolibri.
+.. HOLD(windows-kolibri-home): how to change the Kolibri home folder on Windows (the app and its service use C:\ProgramData\kolibri) is still to be clarified with the developers; the old setx / User Variables steps and the env-vars.png figure were removed.

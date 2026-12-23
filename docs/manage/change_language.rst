@@ -5,7 +5,7 @@ Change language
 
 To change language in which the **Kolibri** user interface is displayed, follow these steps:
 
-#. Open the sidebar menu |menu| in the upper left corner.
+#. Open the sidebar with the |menu| menu button in the upper left corner.
 #. Select the |language| **Change language** option.
 #. Choose the desired language.
 #. Click :guilabel:`CONFIRM` and Kolibri will be displayed in the selected language.
