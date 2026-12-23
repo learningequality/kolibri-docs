@@ -1,13 +1,13 @@
-Home and Library
-################
+Learn Home and Library
+######################
 
 .. _learn_home:
 
 
-Home
-====
+Learn Home
+==========
 
-Each time you sign in to **Kolibri**, the first thing you will see is the |learn| **Home** page with the list of all the |classes| classes you are enrolled to. 
+Each time you sign in to **Kolibri**, the first thing you will see is the |learn| **Learn Home** page with the list of all the |classes| classes you are enrolled to. 
 
 .. .. figure:: /img/learn-classes.png
   :alt: 

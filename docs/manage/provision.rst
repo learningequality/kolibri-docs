@@ -34,7 +34,6 @@ Provision the main server
 
 #. Install Kolibri on the main server by following the steps for your :ref:`chosen platform <install>`. On Windows, **uncheck** the option **Run Kolibri automatically when the computer starts** in the installer, so you can stop Kolibri from the taskbar menu without having to stop the Windows service.
 
-   .. TODO(verify): confirm on a Windows VM that, without this option, **Close** in the taskbar menu stops Kolibri and the data folder can be replaced.
 #. Proceed with the :ref:`setup_initial` of the facility on the main server.
 #. :ref:`Import the desired channels <import_studio>` to preload it on the main server.
 
@@ -99,11 +98,6 @@ Copy the channels to other server devices
    #. After the installation you must **stop Kolibri** on the destination device, before you proceed to copy the channels.
 
       * On Windows you need to right-click the Kolibri icon in the Windows taskbar (usually at bottom right, near the clock), and select **Close**.
-
-        .. figure:: /img/windows-taskbar-menu.png
-          :alt: When you right-click the Kolibri taskbar icon, you can see the taskbar options, including Close.
-
-          Stop Kolibri from the taskbar options.
 
       * On Linux you need to run ``kolibri stop`` or ``sudo service kolibri stop`` (if you installed Kolibri to run as the system service).
 

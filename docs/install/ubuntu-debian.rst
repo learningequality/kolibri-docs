@@ -14,7 +14,7 @@ Debian 11 ("Bullseye"), Ubuntu 20.04+ and up - anything that's *not* end-of-life
 Install from PPA repository
 ---------------------------
 
-**In Debian 12 and Ubuntu 22.04** use the following commands in `Terminal <https://help.ubuntu.com/community/UsingTheTerminal>`_ to add the PPA and install Kolibri:
+**In Debian 12 and Ubuntu 22.04** use the following commands in `Terminal <https://ubuntu.com/os/docs/latest/tutorial/learn-the-command-line/the-linux-command-line-for-beginners/>`_ to add the PPA and install Kolibri:
 
 .. code-block:: bash
 
