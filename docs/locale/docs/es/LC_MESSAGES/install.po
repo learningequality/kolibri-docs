@@ -1,476 +1,2798 @@
+# Spanish (Spain) translation of the Kolibri user documentation.
+# Copyright (C) 2023, Learning Equality
+# This file is distributed under the same license as the Kolibri package.
+# Radina Matic <i18nteam@learningequality.org>, 2026.
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: kolibri-docs\n"
+"Project-Id-Version: Kolibri 0.20\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2018-08-22 10:11-0700\n"
-"PO-Revision-Date: 2018-09-13 10:33\n"
-"Last-Translator: learningequality <accounts@learningequality.org>\n"
-"Language-Team: Spanish\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
-"Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.6.0\n"
-"Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: crowdin.com\n"
-"X-Crowdin-Project: kolibri-docs\n"
-"X-Crowdin-Language: es-ES\n"
-"X-Crowdin-File: /release-v0.10.x/install.po\n"
+"POT-Creation-Date: 2026-12-23 13:56-0800\n"
+"PO-Revision-Date: 2026-12-24 22:40+0000\n"
+"Last-Translator: Radina Matic <i18nteam@learningequality.org>\n"
 "Language: es_ES\n"
+"Language-Team: es_ES <i18nteam@learningequality.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.12.1\n"
 
-#: ../../install.rst:4
-msgid "Install Kolibri"
-msgstr "Instalar Kolibri"
+#: ../../install/android.rst:5
+msgid "Android"
+msgstr "Android"
 
-#: ../../install.rst:6
-msgid "See the `Kolibri changelog here <https://learningequality.org/r/kolibri-changes>`_ to review specific changes in each version of Kolibri. Documentation for `previous Kolibri versions are available here <https://readthedocs.org/projects/kolibri/>`_."
-msgstr "Ver el historial de cambios de `Kolibri <https://learningequality.org/r/kolibri-changes>`_. Documentación de `otras versiones está disponible aquí <https://readthedocs.org/projects/kolibri/>`_."
+#: ../../install/android.rst:7
+msgid ""
+"Kolibri Android App runs as a standalone (it does not require a browser) "
+"on phone and tablet mobile devices. Keep the following in mind:"
+msgstr ""
+"La aplicación Kolibri para Android funciona de forma independiente (no "
+"requiere un navegador) en teléfonos y tabletas. Ten en cuenta lo siguiente:"
 
-#: ../../install/_system_requirements.rst:4
-msgid "Hardware requirements"
-msgstr "Requerimientos de hardware"
+#: ../../install/android.rst:9
+msgid ""
+"When installed and set up in :term:`On my own` modality, Kolibri will "
+"have the same coach and admin features as Kolibri installed on desktop "
+"and laptop devices."
+msgstr ""
+"Cuando se instala y se configura en la modalidad :term:`Por mi cuenta <On my"
+" own>`, Kolibri tendrá las mismas funciones para tutores y administradores "
+"como Kolibri instalado en ordenadores de sobremesa y portátiles."
 
-#: ../../install/_system_requirements.rst:6
-msgid "To install **Kolibri** on a device that will act as a server, check the hardware requirements first, and then follow the procedure for the operating system on your device."
-msgstr "Para instalar **Kolibri**, es recomendable primero comprobar los requisitos del sistema y luego seguir con el procedimiento para el sistema operativo de tu dispositivo."
+#: ../../install/android.rst:10
+msgid ""
+"When installed and set up as :term:`Learn-only device`, Kolibri will only"
+" have the features for learners."
+msgstr ""
+"Cuando se instala y se configura como :term:`dispositivo estudiante <Learn-"
+"only device>`, Kolibri solo tendrá las funciones para estudiantes."
 
-#: ../../install/_system_requirements.rst:8
-msgid "Below you will find general recommendations regarding hardware requirements to run Kolibri. To read more detailed information and find out examples of hardware setups that have been implemented by our users, download the full `Kolibri Hardware Guide <https://learningequality.org/r/hardware-guide>`_ and examples of `Hardware Configurations for Kolibri <https://learningequality.org/r/hardware>`_ (PDF documents)."
-msgstr "Abajo encontrarás las recomendaciones generales respecto los requerimientos de hardware. Para saber más detalles y encontrar ejemplos de configuraciones de hardware implementado por otros usuarios y colaboradores, descarga la completa `Guia de Hardware de Kolibri <https://learningequality.org/r/hardware-guide>`_ y los ejemplos de `Configuraciones de Hardware de Kolibri <https://learningequality.org/r/hardware>`_ (documentos PDF)."
-
-#: ../../install/_system_requirements.rst:11
-msgid "Servers"
-msgstr "Servidores"
-
-#: ../../install/_system_requirements.rst:13
-msgid "Minimum hardware requirements to run Kolibri as a server:"
-msgstr "Minimum hardware requirements to run Kolibri as a server:"
-
-#: ../../install/_system_requirements.rst:15
-msgid "500 MB RAM (1 GB recommended)"
-msgstr "500 MB RAM (1 GB recomendado)"
-
-#: ../../install/_system_requirements.rst:16
-msgid "500 MHz CPU (1 GHz recommended)"
-msgstr "500 MHz CPU (1 GHz recomendado)"
-
-#: ../../install/_system_requirements.rst:17
-msgid "Hard drive space depends on the size of the content channels you intend to import from `Kolibri Studio <https://studio.learningequality.org/>`_ or a local storage device."
-msgstr "Hard drive space depends on the size of the content channels you intend to import from `Kolibri Studio <https://studio.learningequality.org/>`_ or a local storage device."
-
-#: ../../install/_system_requirements.rst:19
-msgid "If you have a facility with less than 30 computers, a device as simple as a `Raspberry Pi <https://www.raspberrypi.org/>`_ is known to work fine as a server."
-msgstr "Si el aula tiene menos de 30 computadoras, un dispositivo tan simple como `Raspberry Pi <https://www.raspberrypi.org/>`_ se puede usar como el servidor."
-
-#: ../../install/_system_requirements.rst:25
-msgid "Clients"
-msgstr "Clientes"
-
-#: ../../install/_system_requirements.rst:27
-msgid "Very old desktops and very low-power computers can be used as client devices to access Kolibri. For instance, some implementations are known to use first-gen Raspberry Pi as desktop computers."
-msgstr "Ordenadores de sobremesa antiguos o de muy bajas prestaciones pueden utilizarse como clientes de Kolibri. Por ejemplo, algunas implementaciones utilizan dispositivos Raspberry Pi de primera generación como ordenadores de sobremesa."
-
-#: ../../install/_system_requirements.rst:29
-msgid "It is always a good idea to do a practical test, but when you want to implement Kolibri, usually it's not necessary to scale your hardware. The main requirement is that your system needs a video card and driver that can play the videos."
-msgstr "Siempre es una buena idea hacer una prueba práctica, pero para implementar Kolibri, generalmente no es necesario actualizar el hardware. La principal preocupación es que el sistema tenga una tarjeta de vídeo y controladores que pueden reproducir los vídeos."
-
-#: ../../install/_windows.rst:4
-msgid "Windows"
-msgstr "Windows"
-
-#: ../../install/_linux.rst:7 ../../install/_osx.rst:7 ../../install/_rpi.rst:7
-#: ../../install/_windows.rst:7
+#: ../../install/android.rst:13 ../../install/macos.rst:7
+#: ../../install/ubuntu-debian.rst:7 ../../install/windows.rst:7
 msgid "Compatibility"
 msgstr "Compatibilidad"
 
-#: ../../install/_windows.rst:9
-msgid "Supported: Windows 7, 8.1 and 10, with IE 11+, Chrome or Firefox"
-msgstr "Soportado: Windows 7, 8.1 y 10, con IE 11+, Chrome y Firefox"
+#: ../../install/android.rst:15
+msgid "Android version 8.0 and higher."
+msgstr "Android versión 8.0 o superior."
 
-#: ../../install/_windows.rst:10
-msgid "**Not supported:** Windows XP cannot be used to install Kolibri server, but could potentially work as a client device if the browsers are `as up-to-date as possible <https://support.mozilla.org/en-US/questions/1173904>`_."
-msgstr "**No soportado:** Windows XP no se puede usar para instalar Kolibri como servidor, pero potencialmente podría usarse como dispositivo cliente si los navegadores `están actualizados a las últimas versiones disponibles <https://support.mozilla.org/en-US/questions/1173904>`_."
+#: ../../install/android.rst:19
+msgid "Storage requirements"
+msgstr "Requisitos de almacenamiento"
 
-#: ../../install/_osx.rst:15 ../../install/_rpi.rst:12
-#: ../../install/_windows.rst:14
+#: ../../install/android.rst:21
+msgid "App only: approximately 200MB"
+msgstr "Solo la aplicación: aproximadamente 200 MB"
+
+#: ../../install/android.rst:23
+msgid "Content:"
+msgstr "Contenido:"
+
+#: ../../install/android.rst:25
+msgid ""
+"Kolibri app will most probably occupy more storage when set up in the "
+":term:`On my own` modality that allows :ref:`direct import of channels "
+"and resources from Kolibri Studio <import_studio>`. Video resources will "
+"in general occupy much more storage space and take longer to import "
+"compared to exercises and resources in HTML format."
+msgstr ""
+"Lo más probable es que la aplicación Kolibri ocupe más espacio de "
+"almacenamiento cuando se configura en la modalidad :term:`Por mi cuenta <On "
+"my own>`, que permite la :ref:`importación directa de canales y recursos "
+"desde Kolibri Studio <import_studio>`. En general, los recursos de vídeo "
+"ocupan mucho más espacio y tardan más en importarse que los ejercicios y los"
+" recursos en formato HTML."
+
+#: ../../install/android.rst:26
+msgid ""
+"Kolibri app on a :term:`Learn-only device` cannot import resources from "
+"Studio, but learners can browse and download single resources from "
+"libraries on other Kolibris in the local network."
+msgstr ""
+"La aplicación Kolibri en un :term:`dispositivo estudiante <Learn-only "
+"device>` no puede importar recursos desde Studio, pero los estudiantes "
+"pueden explorar y descargar recursos de las bibliotecas de otros "
+"dispositivos Kolibri en la red local."
+
+#: ../../install/android.rst:28
+msgid ""
+"Check the **Settings > Storage** on your Android device to see how much "
+"internal space you have available for download globally, and configure "
+"the :ref:`maximum storage space you want to set aside for Kolibri "
+"resources <storage>`."
+msgstr ""
+"Consulta **Ajustes > Almacenamiento** en tu dispositivo Android para ver "
+"cuánto espacio interno tienes disponible para descargas en total, y "
+"configura el :ref:`espacio máximo de almacenamiento que quieres reservar "
+"para los recursos de Kolibri <storage>`."
+
+#: ../../install/android.rst:32 ../../install/macos.rst:13
+#: ../../install/windows.rst:14
 msgid "Install"
 msgstr "Instalar"
 
-#: ../../install/_windows.rst:16
-msgid "Download the Kolibri `Windows installer <https://learningequality.org/r/kolibri-windows-setup-latest>`_."
-msgstr "Descargar el `instalador de Kolibri para Windows <https://learningequality.org/r/kolibri-windows-setup-latest>`_."
+#: ../../install/android.rst:34
+msgid "Download Kolibri Android App from Google Play Store."
+msgstr "Descarga la aplicación Kolibri para Android desde Google Play Store."
 
-#: ../../install/_windows.rst:17 ../../install/_windows.rst:48
-msgid "Double-click the downloaded ``.exe`` file."
-msgstr "Hacer doble clic al archivo ``.exe`` descargado."
+#: ../../install/android.rst:35
+msgid "Follow the installation steps on your Android device."
+msgstr "Sigue los pasos de instalación en tu dispositivo Android."
 
-#: ../../install/_windows.rst:18
-msgid "Select the language for the installation."
-msgstr "Seleccionar el idioma a utilizar durante la instalación."
+#: ../../install/android.rst:36
+msgid ""
+"Open Kolibri. **The first time you start Kolibri it may take some time to"
+" set up, so please be patient**."
+msgstr ""
+"Abre Kolibri. **La primera vez que inicies Kolibri puede tardar un poco en "
+"configurarse, así que ten paciencia**."
 
-#: ../../install/_windows.rst:19
-msgid "Python 3 installer is included, confirm the installation or the upgrade to proceed."
-msgstr "El instalador de Python 3 está incluido, acepta la instalación o la actualización para continuar."
+#: ../../install/android.rst:37
+msgid ""
+"Proceed with the setting up your Kolibri app for either :ref:`on my own "
+"<learn_only_device>` or :ref:`learn-only <learn_only_device>` modality of"
+" use."
+msgstr ""
+"Continúa con la configuración de la aplicación Kolibri, ya sea para el uso "
+":ref:`por mi cuenta <learn_only_device>` o como :ref:`dispositivo estudiante"
+" <learn_only_device>`."
 
-#: ../../install/_windows.rst:20
-msgid "Follow the rest of the instructions in the Kolibri installation setup wizard."
-msgstr "Seguir el resto de las instrucciones en el asistente de instalación de Kolibri."
-
-#: ../../install/_windows.rst:21
-msgid "Once the installation finishes, Kolibri will auto-start and open in the default browser on your computer at http://127.0.0.1:8080. This may take a moment, so please be patient."
-msgstr "Una vez que la instalación finalice, Kolibri se iniciará automáticamente y se abrirá en el navegador predeterminado en http://127.0.0.1:8080. Esto puede tardar un momento, por favor seas paciente."
-
-#: ../../install/_windows.rst:22
-msgid "Proceed with the :ref:`setup_initial` of your facility."
-msgstr "Proceder con la :ref:`configuración inicial <setup_initial>` de la instalación."
-
-#: ../../install/_windows.rst:25
-msgid "Windows firewall will prompt you to allow the Python process needed to run Kolibri. Click **Allow access** to accept and proceed."
-msgstr "Es probable que se abra el Firewall de Windows para pedir permisos del proceso de Python necesario para ejecutar Kolibri. Clicar **Permitir acceso** para aceptar y continuar."
-
-#: ../../install/_windows.rst:30
-msgid "Allow the Python process needed to run Kolibri."
-msgstr "Permitir el proceso de Python necesario para ejecutar Kolibri."
-
-#: ../../install/_linux.rst:52 ../../install/_osx.rst:40
-#: ../../install/_rpi.rst:53 ../../install/_windows.rst:34
+#: ../../install/android.rst:41 ../../install/macos.rst:29
+#: ../../install/ubuntu-debian.rst:61 ../../install/ubuntu-debian.rst:100
+#: ../../install/windows.rst:39
 msgid "Uninstall"
 msgstr "Desinstalar"
 
-#: ../../install/_windows.rst:36
-msgid "Open the Windows Control Panel."
-msgstr "Abrir el Panel de Control de Windows."
+#: ../../install/android.rst:43
+msgid "Go to **Settings > Apps** on your Android device."
+msgstr "Ve a **Ajustes > Aplicaciones** en tu dispositivo Android."
 
-#: ../../install/_windows.rst:37
-msgid "Select **Programs and Features** option."
-msgstr "Seleccionar la opción **Programas y características**."
+#: ../../install/android.rst:44
+msgid "Tap the Kolibri app icon from the list."
+msgstr "Toca el icono de la aplicación Kolibri en la lista."
 
-#: ../../install/_windows.rst:38
-msgid "Select Kolibri from the list of programs."
-msgstr "Seleccionar Kolibri en la lista de programas."
+#: ../../install/android.rst:45
+msgid "Tap the **Uninstall** button."
+msgstr "Toca el botón **Desinstalar**."
 
-#: ../../install/_windows.rst:39
-msgid "Click the button **Uninstall/Change** and follow the instructions."
-msgstr "Clicar el botón **Desinstalar** y seguir las instrucciones."
-
-#: ../../install/_linux.rst:59 ../../install/_osx.rst:46
-#: ../../install/_rpi.rst:59 ../../install/_windows.rst:43
+#: ../../install/android.rst:49 ../../install/macos.rst:37
+#: ../../install/ubuntu-debian.rst:67 ../../install/ubuntu-debian.rst:109
+#: ../../install/windows.rst:50
 msgid "Upgrade"
 msgstr "Actualizar"
 
-#: ../../install/_osx.rst:48 ../../install/_windows.rst:45
-msgid "To upgrade Kolibri, follow these steps."
-msgstr "Para actualizar Kolibri, seguir estos pasos."
+#: ../../install/android.rst:51 ../../install/macos.rst:39
+#: ../../install/ubuntu-debian.rst:69 ../../install/windows.rst:52
+msgid "We recommend making sure Kolibri is not running before upgrading."
+msgstr ""
+"Te recomendamos comprobar que Kolibri no se esté ejecutando antes de "
+"actualizar."
 
-#: ../../install/_windows.rst:47
-msgid "Download the new version of Kolibri `Windows installer <https://learningequality.org/r/kolibri-windows-setup-latest>`_."
-msgstr "Descargar la nueva versión del `instalador de Kolibri para Windows <https://learningequality.org/r/kolibri-windows-setup-latest>`_."
+#: ../../install/android.rst:53
+msgid ""
+"If you have the automatic updates enabled on your Android device, you "
+"will get the standard notification that the new version is available as "
+"for all other apps you have installed."
+msgstr ""
+"Si tienes activadas las actualizaciones automáticas en tu dispositivo "
+"Android, recibirás la notificación habitual de que hay una nueva versión "
+"disponible, igual que con el resto de las aplicaciones que tienes "
+"instaladas."
 
-#: ../../install/_windows.rst:49
-msgid "Follow the instructions in the installation wizard window."
-msgstr "Seguir las instrucciones en la ventana del asistente de instalación."
+#: ../../install/index.rst:4
+msgid "Install Kolibri"
+msgstr "Instalar Kolibri"
 
-#: ../../install/_windows.rst:50
-msgid "Once the installation of the upgrade is finished, Kolibri will auto-start and open in the default browser on your computer."
-msgstr "Una vez terminada la instalación de la actualización, Kolibri se Iniciará automáticamente y se abrirá en el navegador predeterminado de tu ordenador."
+#: ../../install/index.rst:6
+msgid ""
+"See the `Kolibri changelog here <https://learningequality.org/r/kolibri-"
+"changes>`_ to review specific changes in each version of Kolibri. "
+"Documentation for `previous Kolibri versions are available here "
+"<https://readthedocs.org/projects/kolibri/>`_."
+msgstr ""
+"Consulta el `registro de cambios de Kolibri aquí "
+"<https://learningequality.org/r/kolibri-changes>`_ para ver los cambios "
+"concretos de cada versión de Kolibri. La documentación de las `versiones "
+"anteriores de Kolibri está disponible aquí "
+"<https://readthedocs.org/projects/kolibri/>`_."
 
-#: ../../install/_osx.rst:52 ../../install/_windows.rst:51
-msgid "Go explore the new and improved Kolibri features!"
-msgstr "¡Ve y explora las nuevas y mejoradas características de Kolibri!"
+#: ../../install/index.rst:8
+msgid ""
+"We recommend you review the :doc:`/glossary` that will help you "
+"understand the terminology used in this guide, and make it easier for you"
+" to set up Kolibri in your implementation."
+msgstr ""
+"Te recomendamos que revises el :doc:`/glossary`, que te ayudará a entender "
+"la terminología utilizada en esta guía y facilitará la configuración de "
+"Kolibri en tu implementación."
 
-#: ../../install/_linux.rst:4
-msgid "Debian/Ubuntu"
-msgstr "Debian/Ubuntu"
+#: ../../install/index.rst:11
+msgid "Learn about whether Kolibri will run on your server and client devices:"
+msgstr ""
+"Averigua si Kolibri funcionará en tus dispositivos servidor y cliente:"
 
-#: ../../install/_linux.rst:9
-msgid "Debian/Ubuntu 14.04, 16.04 and up - anything that's *not* end-of-life"
-msgstr "Debian/Ubuntu: 14.04, 16.04 y más recientes - cualquiera que *no* esté discontinuado"
+#: ../../install/index.rst:18
+msgid ""
+"Choose the method of installation according to the operating system of "
+"your devices:"
+msgstr ""
+"Elige el método de instalación según el sistema operativo de tus "
+"dispositivos:"
 
-#: ../../install/_linux.rst:14
-msgid "Install from PPA repository"
-msgstr "Instalar desde el repositorio PPA"
+#: ../../install/index.rst:30
+msgid "After the installation, proceed to set up your facility:"
+msgstr ""
+"Después de la instalación, continúa con la configuración de tu centro "
+"educativo:"
 
-#: ../../install/_linux.rst:16
-msgid "Use the following commands in `Terminal <https://help.ubuntu.com/community/UsingTheTerminal>`_ to add the PPA and install Kolibri:"
-msgstr "Usar los siguientes comandos en el `Terminal <https://help.ubuntu.com/community/UsingTheTerminal>`_ para agregar el PPA e instalar Kolibri:"
-
-#: ../../install/_linux.rst:29
-msgid "Install from a .deb file"
-msgstr "Instalar desde archivo .deb"
-
-#: ../../install/_linux.rst:31
-msgid "The advantages of downloading a ``.deb`` file is the portability: you can copy the file from device to device and install Kolibri without internet access."
-msgstr "Las ventajas de descargar un archivo ``.deb`` es la portabilidad: puede copiar el archivo de un dispositivo a otro e instalar Kolibri sin acceso a Internet."
-
-#: ../../install/_linux.rst:33
-msgid "Download the latest Kolibri `.deb installer <https://learningequality.org/r/kolibri-deb-latest>`_, or have it copied to your local drive."
-msgstr "Descargar el instalador Kolibri `.deb <https://learningequality.org/r/kolibri-deb-latest>` _ más reciente, u obtén una copia en el disco local."
-
-#: ../../install/_linux.rst:34
-msgid "Run this command from the location where you downloaded the ``DEB`` file:"
-msgstr "Ejecutar este comando desde la ubicación del archivo ``DEB``:"
-
-#: ../../install/_linux.rst:40
-msgid "Wait for the installation to finish and run this command to start Kolibri:"
-msgstr "Esperar para que la instalación termine y ejecutar este comando para iniciar Kolibri:"
-
-#: ../../install/_linux.rst:46
-msgid "If you choose to install Kolibri as a system service, you will not need to start it manually."
-msgstr "Si escoges instalar Kolibri como un servicio del sistema, no necesitarás iniciarlo manualmente."
-
-#: ../../install/_linux.rst:48 ../../install/_osx.rst:36
-#: ../../install/_rpi.rst:29
-msgid "When the command finishes, open the default browser at http://127.0.0.1:8080 and proceed with the :ref:`setup_initial` of your facility."
-msgstr "Cuando termina de comando, abrir el navegador por defecto en http://127.0.0.1:8080 y continuar con la :ref:`configuración inicial <setup_initial>` de la instalación."
-
-#: ../../install/_linux.rst:54
-msgid "Open **Software** on Ubuntu and locate the Kolibri. Press **Remove**."
-msgstr "Abrir **Software** en Ubuntu y buscar Kolibri. Pulsar el botón **Desinstalar**."
-
-#: ../../install/_linux.rst:55
-msgid "Or from the command line: ``sudo apt-get remove kolibri``."
-msgstr "O desde la línea de comando: ``sudo apt-get remove kolibri``."
-
-#: ../../install/_linux.rst:61 ../../install/_rpi.rst:61
-msgid "When you use the PPA installation method, upgrades to newer versions will be automatic, provided there is internet access available."
-msgstr "Cuando utilizas el método de instalación de PPA, las actualizaciones a las versiones más recientes serán automáticas, siempre que haya acceso a Internet disponible."
-
-#: ../../install/_linux.rst:63
-msgid "To upgrade Kolibri on a Debian device without internet access, bring the updated ``.deb`` file and follow the same steps as in :ref:`lin_deb`."
-msgstr "Para actualizar Kolibri en un dispositivo Debian sin acceso a Internet, obtén el archivo ``.deb`` actualizado y sigue los mismos pasos que en :ref:`lin_deb`."
-
-#: ../../install/_linux.rst:69
-msgid "Changing the owner of Kolibri system service"
-msgstr "Cambiar el propietario del servicio del sistema Kolibri"
-
-#: ../../install/_linux.rst:71
-msgid "The *system service* is the script that runs Kolibri in the background when your system boots on Debian-based distributions."
-msgstr "El *servicio del sistema* es el script que ejecuta Kolibri en segundo plano al arranque del sistema en las distribuciones basadas en Debian."
-
-#: ../../install/_linux.rst:73
-msgid "You may need to change the system service to run with the permissions of a different user account. Prior to v0.10, ``kolibri`` user account was the owner of the system service, while from v0.10 and later, desktop user's account is preferred, in order for Kolibri to access the local USB storage."
-msgstr "Es posible que necesites cambiar el servicio del sistema para ejecutarlo con los permisos de una cuenta de usuario diferente. Antes de la v0.10, la cuenta de usuario ``kolibri`` era propietaria del servicio del sistema, mientras que a partir de la v0.10 y posterior, se prefiere la cuenta del usuario de escritorio habitual, para que Kolibri pueda acceder al almacenamiento USB local."
-
-#: ../../install/_linux.rst:75
-msgid "To change the system service owner, you need to change the configuration of the system service: move the ``.kolibri`` data folder (containing channels, databases etc.), and assign owner permissions to the new user. Follow these steps."
-msgstr "Para cambiar el propietario del servicio del sistema, tienes que cambiar la configuración del servicio del sistema: mueve la carpeta de datos ``.kolibri`` (que contiene canales, bases de datos, etc.) y asigna los permisos de propietario al nuevo usuario. Sigue estos pasos."
-
-#: ../../install/_linux.rst:90
-msgid "Replace the ``$USER`` in commands above with the name of the user you wish to be the new Kolibri system service owner."
-msgstr "Reemplazar el ``$USER`` en los comandos anteriores con el nombre del usuario que deseas que sea el nuevo propietario del servicio del sistema Kolibri."
-
-#: ../../install/_rpi.rst:4
-msgid "Raspbian"
-msgstr "Raspbian"
-
-#: ../../install/_rpi.rst:9
-msgid "Kolibri works well on Debian-based distributions for `Raspberry Pi <https://www.raspberrypi.org/>`_, such as Raspbian, and has been tested on RPi 3 models."
-msgstr "Kolibri funciona bien en las distribuciones basadas en Debian para `Raspberry Pi <https://www.raspberrypi.org/>`_, como Raspbian, y se ha probado en modelos RPi 3."
-
-#: ../../install/_rpi.rst:14
-msgid "Running ``add-apt-repository`` as shown in the PPA instructions does not work. Instead, run::"
-msgstr "Puede que ejecutar ``add-apt-repository`` como se muestra en las instrucciones PPA no va a funcionar. Para corregirlo, ejecuta::"
-
-#: ../../install/_rpi.rst:22
-msgid "Kolibri does not start after installation. This is because ``python3-cffi`` is outdated on Raspbian. Upgrade it like this::"
-msgstr "Kolibri no se inicia después de la instalación. Esto es porque ``python3-cffi`` está desactualizado en Raspbian. Actualizarlo así::"
-
-#: ../../install/_rpi.rst:32
-msgid "The following issues are quite common on a Raspberry Pi:"
-msgstr "Los siguientes problemas son bastante comunes en Raspberry Pi:"
-
-#: ../../install/_rpi.rst:34
-msgid "The time isn't set properly and you will have errors downloading software. For instance, SSL certificates for online sources will fail to validate. Ensure that you have the right timezone in ``/etc/timezone`` and that the clock is set properly by running ``sudo ntpd -gq``."
-msgstr "La hora no está configurada correctamente y tendrá errores al descargar el software. Por ejemplo, los certificados SSL para fuentes en línea no se podrán validar. Asegurarse tener la zona horaria correcta en ``/etc/timezone`` y que el reloj esté configurado correctamente ejecutando ``sudo ntpd -gq``."
-
-#: ../../install/_rpi.rst:36
-msgid "You run out of storage space. If you have a USB source for additional storage, do something like this::"
-msgstr "Te quedas sin espacio de almacenamiento. Si tienes una fuente USB para almacenamiento adicional, puedes hacer esto::"
-
-#: ../../install/_rpi.rst:49
-msgid "Loading channels can take a **long time** on a Raspberry Pi. When generating channel contents for Khan Academy, the step indicated as \"Generating channel listing. This could take a few minutes…\" could mean ~30 minutes. The device's computation power is the bottleneck. You might get logged out while waiting, but this is harmless and the process will continue. Sit tight!"
-msgstr "La carga de canales puede demorar **mucho tiempo** en una Raspberry Pi. Al generar contenido de canales para Khan Academy, el paso indicado como \"Generando la lista de canales. Esto podría tomar unos minutos...\" podría significar ~ 30 minutos. La potencia de cálculo del dispositivo es el cuello de botella. Es posible que te desconectes mientras esperas, pero esto el proceso continuará. ¡Ten paciencia!"
-
-#: ../../install/_rpi.rst:55
-msgid "From the command line: ``sudo apt-get remove kolibri``."
-msgstr "Desde la línea de comando: ``sudo apt-get remove kolibri``."
-
-#: ../../install/_osx.rst:4
-msgid "Other Linux & MacOS"
-msgstr "Otros Linux y MacOS"
-
-#: ../../install/_osx.rst:9
-msgid "MacOS: 10.6+, all browsers supported"
-msgstr "MacOS: 10.6+, todos los navegadores"
-
-#: ../../install/_osx.rst:10
-msgid "Linux: Any system with Python 2.7, all browsers supported"
-msgstr "Linux: cualquier sistema con Python 2.7, todos los navegadores compatibles"
-
-#: ../../install/_osx.rst:17
-msgid "To install Kolibri on Linux distributions other than Debian, as well as on MacOS, you can use :ref:`generic installation <pip-installation>` with ``pip install`` command, or follow these steps to run Kolibri with the ``PEX`` package."
-msgstr "Para instalar Kolibri en distribuciones de Linux que no sean Debian, así como en MacOS, puedes usar la :ref:`instalación genérica <pip-installation>` con el comando ``pip install``, o sigue estos pasos para ejecutar Kolibri con el paquete ``PEX``."
-
-#: ../../install/_osx.rst:19
-msgid "Download the `Kolibri PEX installer <https://learningequality.org/r/kolibri-pex-latest>`_."
-msgstr "Descargar el `instalador PEX de Kolibri <https://learningequality.org/r/kolibri-pex-latest>`_."
-
-#: ../../install/_osx.rst:20
-msgid "Make sure to **open the Terminal where you downloaded** the ``PEX`` file. For example, if you saved it in the *Downloads* folder, type this when you open the Terminal, and press Enter:"
-msgstr "Asegúrate de **abrir el Terminal allí donde está descargado** el archivo ``PEX``. Por ejemplo, si está guardado en la carpeta *Descargas*, escribe el siguiente en el Terminal y pulsa Intro:"
-
-#: ../../install/_osx.rst:26
-msgid "Type the following commands next (press Enter after each one)."
-msgstr "Escribe los siguientes comandos y pulsa Intro después de cada uno."
-
-#: ../../install/_osx.rst:34
-msgid "Make sure to **substitute the** ``kolibri-installer-filename.pex`` **with the exact name of the file you downloaded** in both commands. For example, if the name of the downloaded file is ``kolibri-v0.10.0.pex``, type that instead of ``kolibri-installer-filename.pex``."
-msgstr "Asegúrate de **sustituir el** ``kolibri-instalador-filename.pex`` **con el nombre exacto del archivo que descargaste** en ambos comandos. Por ejemplo, si el nombre del archivo descargado es ``kolibri-v0.10.0.pex``, escribelo en lugar de ``kolibri-instalador-filename.pex``."
-
-#: ../../install/_osx.rst:42
-msgid "Delete the ``PEX`` file."
-msgstr "Eliminar el archivo ``PEX``."
-
-#: ../../install/_osx.rst:43
-msgid "Delete the ``./kolibri`` folder in your user's Home directory if you want to completely remove all the Kolibri files and content channels you imported."
-msgstr "Delete the ``./kolibri`` folder in your user's Home directory if you want to completely remove all the Kolibri files and content channels you imported."
-
-#: ../../install/_osx.rst:50
-msgid "Download the new version of `Kolibri PEX installer <https://learningequality.org/r/kolibri-pex-latest>`_."
-msgstr "Descargar la nueva versión del `instalador PEX de Kolibri <https://learningequality.org/r/kolibri-pex-latest>`_."
-
-#: ../../install/_osx.rst:51
-msgid "Start Kolibri as during the first install."
-msgstr "Iniciar Kolibri como durante la primera instalación."
-
-#: ../../install.rst:32
-msgid "Python pip package"
-msgstr "Paquete Python pip"
-
-#: ../../install.rst:34
-msgid "You can install Kolibri as a standard package from PyPi (works on Mac, Windows, and Linux) using this command::"
-msgstr "Puedes instalar Kolibri como un paquete estándar desde PyPi (funciona en Mac, Windows y Linux) utilizando este comando::"
-
-#: ../../install/_initial_setup.rst:5
-msgid "Initial Setup"
+#: ../../install/initial_setup.rst:4
+msgid "Initial setup"
 msgstr "Configuración inicial"
 
-#: ../../install/_initial_setup.rst:7
-msgid "To do the initial setup of your Kolibri facility after the installation, follow these steps."
-msgstr "Para hacer la configuración inicial de después de la instalación, seguir estos pasos."
+#: ../../install/initial_setup.rst:6
+msgid ""
+"We recommend you review the :doc:`/glossary` that will help you "
+"understand the terminology used in this guide, and make it easier for you"
+" to set up Kolibri for your implementation."
+msgstr ""
+"Te recomendamos que revises el :doc:`/glossary`, que te ayudará a entender "
+"la terminología utilizada en esta guía y facilitará la configuración de "
+"Kolibri en tu implementación."
 
-#: ../../install/_initial_setup.rst:10
-msgid "You need to do the initial setup only once, the first time you start Kolibri after the installation."
-msgstr "Hay que hacer la configuración inicial sólo una vez, es decir la primera vez que inicias Kolibri después de la instalación."
+#: ../../install/initial_setup.rst:8
+msgid ""
+"Setting up Kolibri will be different depending on your learning "
+"environment:"
+msgstr ""
+"La configuración de Kolibri será diferente según tu entorno de aprendizaje:"
 
-#: ../../install/_initial_setup.rst:12
-msgid "**Select the default language for Kolibri.**"
-msgstr "**Selecciona el idioma predeterminado para Kolibri.**"
+#: ../../install/initial_setup.rst:10
+msgid ""
+"If you plan to use Kolibri independently at home, or for supplemental "
+"learning outside any large facility like a school, use the :term:`On my "
+"own` option."
+msgstr ""
+"Si piensas usar Kolibri de forma independiente en casa, o como aprendizaje "
+"complementario fuera de un centro educativo grande como una escuela, usa la "
+"opción :term:`Por mi cuenta <On my own>`."
 
-#: ../../install/_initial_setup.rst:17
+#: ../../install/initial_setup.rst:11
+msgid ""
+"If you are installing Kolibri to be used within a formal facility like "
+"school, or in non-formal ones like libraries or community centers, use "
+"the :ref:`group_learning` option. In the steps that follow you will have "
+"the possibility to configure a :term:`full device <Device>` for a new "
+"Kolibri server, or to set up a :term:`learn-only device <Learn-only "
+"device>`."
+msgstr ""
+"Si vas a instalar Kolibri para usarlo en un centro educativo formal, como "
+"una escuela, o en centros no formales, como bibliotecas o centros "
+"comunitarios, usa la opción :ref:`Aprendizaje en grupo <group_learning>`. En"
+" los pasos siguientes podrás configurar un :term:`dispositivo completo "
+"<Device>` para un nuevo servidor Kolibri, o configurar un :term:`dispositivo"
+" estudiante <Learn-only device>`."
+
+#: ../../install/initial_setup.rst:14
+msgid ""
+"You will only need to do the initial setup once, when you first start "
+"Kolibri after the installation. You can change all the settings later."
+msgstr ""
+"Solo tendrás que hacer la configuración inicial una vez, cuando inicies "
+"Kolibri por primera vez después de la instalación. Más adelante podrás "
+"cambiar toda la configuración."
+
+#: ../../install/initial_setup.rst:20
+msgid "On my own"
+msgstr "Por mi cuenta"
+
+#: ../../install/initial_setup.rst:22
+msgid "To do the initial setup of Kolibri for use at home, follow these steps."
+msgstr ""
+"Para hacer la configuración inicial de Kolibri para uso en casa, sigue estos"
+" pasos."
+
+#: ../../install/initial_setup.rst:25
+msgid "**Select the On my own** setup option."
+msgstr "**Selecciona la opción de configuración Por mi cuenta**."
+
+#: ../../install/initial_setup.rst:30
+msgid "Select On my own for personal or home use of Kolibri."
+msgstr "Selecciona Por mi cuenta para el uso personal o doméstico de Kolibri."
+
+#: ../../install/initial_setup.rst:33
+msgid "**Select the default language** for Kolibri."
+msgstr "**Selecciona el idioma predeterminado** de Kolibri."
+
+#: ../../install/initial_setup.rst:38
 msgid "Select the default Kolibri language."
 msgstr "Selecciona el idioma predeterminado de Kolibri."
 
-#: ../../install/_initial_setup.rst:21
-msgid "The default language configured for content in your browser preferences might override the language you choose in this step. To ensure that Kolibri displays in the desired language, make sure to configure it as default in the browsers of all the devices that will be used to view Kolibri content."
-msgstr "El idioma predeterminado configurado en las preferencias de su navegador puede interferir con el idioma configurado en Kolibri. Para asegurarse que Kolibri se muestra en el idioma deseado, asegúrate de configurarlo de manera predeterminada en los navegadores de todos los dispositivos que se usarán para ver el contenido de Kolibri."
+#: ../../install/initial_setup.rst:41
+msgid ""
+"The default language configured for content in your browser preferences "
+"might override the language you choose in this step. To ensure that "
+"Kolibri displays in the desired language, make sure to configure it as "
+"default in the browsers of all the devices that will be used to view "
+"Kolibri content."
+msgstr ""
+"El idioma predeterminado configurado para los contenidos en las preferencias"
+" de tu navegador puede anular el idioma que elijas en este paso. Para "
+"asegurarte de que Kolibri se muestra en el idioma que quieres, configúralo "
+"como predeterminado en los navegadores de todos los dispositivos que se "
+"usarán para ver el contenido de Kolibri."
 
-#: ../../install/_initial_setup.rst:24
-msgid "**Name your Facility.** A \"Facility\" is the location where you are installing Kolibri, such as a school or a training center."
-msgstr "**Selecciona el nombre de tu Centro educativo**. Centro educativo es la ubicación donde se instalará Kolibri - puede ser una escuela, centro de formación o sencillamente el nombre de tu familia."
+#: ../../install/initial_setup.rst:43
+msgid ""
+"**Create a super admin account.** This user will be a **super admin**, "
+"able to manage all the content and all other Kolibri users on this "
+"device."
+msgstr ""
+"**Crea una cuenta de super administrador.** Esta cuenta será de **super "
+"administrador** y permitirá gestionar todo el contenido y a todos los demás "
+"usuarios de Kolibri en este dispositivo."
 
-#: ../../install/_initial_setup.rst:29
-msgid "Select the name for the facility where Kolibri is running."
-msgstr "Selecciona el nombre de tu instalación de Kolibri."
+#: ../../install/initial_setup.rst:46 ../../install/initial_setup.rst:139
+msgid "**Make sure to save these super admin credentials in a safe place!**"
+msgstr ""
+"**¡Asegúrate de guardar estas credenciales de super administrador en un "
+"lugar seguro!**"
 
-#: ../../install/_initial_setup.rst:32
-msgid "**Choose a Facility setup.** Click the link *More information about these settings* for more details about user permissions for each setup type."
-msgstr "**Elegir una configuración del centro educativo**. Haz clic en el enlace *Más información sobre estas opciones* para obtener más detalles sobre los permisos de usuario para cada tipo de configuración."
+#: ../../install/initial_setup.rst:48 ../../install/initial_setup.rst:141
+#: ../../install/initial_setup.rst:210
+msgid ""
+"Device super admin credentials cannot be retrieved when lost, and you "
+"will have to manually create another super admin account to manage your "
+"device."
+msgstr ""
+"Las credenciales de super administrador del dispositivo no se pueden "
+"recuperar si se pierden, y tendrás que crear manualmente otra cuenta de "
+"super administrador para gestionar tu dispositivo."
 
-#: ../../install/_initial_setup.rst:35
-msgid "Facility type"
-msgstr "Tipo del Centro educativo"
+#: ../../install/initial_setup.rst:56
+msgid ""
+"Once you finish the initial setup, proceed to :ref:`import some learning "
+"resources <manage_resources_ref>`, and :ref:`create users "
+"<manage_users_ref>` if more people at your home are going to be using "
+"Kolibri. Make sure to check how to :ref:`configure other devices "
+"<access_LAN>` (computers, tablets or smartphones) in the home network to "
+"access Kolibri."
+msgstr ""
+"Cuando termines la configuración inicial, continúa con :ref:`importar "
+"algunos recursos de aprendizaje <manage_resources_ref>` y :ref:`crear "
+"usuarios <manage_users_ref>` si más personas de tu casa van a usar Kolibri. "
+"Consulta también cómo :ref:`configurar otros dispositivos <access_LAN>` "
+"(ordenadores, tabletas o teléfonos) de la red doméstica para que accedan a "
+"Kolibri."
 
-#: ../../install/_initial_setup.rst:35
-msgid "Users"
-msgstr "Usuarios"
+#: ../../install/initial_setup.rst:61
+msgid "Group learning"
+msgstr "Aprendizaje en grupo"
 
-#: ../../install/_initial_setup.rst
-msgid "**Self-managed**"
-msgstr "**Auto-gestionado**"
+#: ../../install/initial_setup.rst:63
+msgid ""
+"**Select the Group learning** option, recommended for schools, "
+"educational programs and organizations, or other group learning settings."
+msgstr ""
+"**Selecciona la opción Aprendizaje en grupo**, recomendada para escuelas, "
+"programas educativos y organizaciones, u otros entornos de aprendizaje en "
+"grupo."
 
-#: ../../install/_initial_setup.rst
-msgid "For parent-child learning, homeschooling"
-msgstr "Entre aprendizaje informal en familia, escolarización doméstica"
+#: ../../install/initial_setup.rst:68
+msgid "Select Group learning for use of Kolibri in group learning environments."
+msgstr ""
+"Selecciona Aprendizaje en grupo para usar Kolibri en entornos de aprendizaje"
+" en grupo."
 
-#: ../../install/_initial_setup.rst
-msgid "or supplementary individual learning."
-msgstr "o aprendizaje individual complementario."
+#: ../../install/initial_setup.rst:71
+msgid ""
+"**Select the name for the device**. Choose a meaningful and recognizable "
+"name because it will help you identify it during syncing and importing "
+"processes later on. If many devices are connected to your local network "
+"at the same time, the device where the Kolibri server is running must be "
+"easily recognizable for users on other devices who need to sync with it. "
+"As you type, Kolibri shows under the field the address where the device "
+"will be reachable in your local network, for example "
+"``http://schoolserver1.local:8080`` (the name in lowercase and without "
+"spaces). You can change the name later in the :ref:`Device info "
+"<device_info>`."
+msgstr ""
+"**Elige el nombre del dispositivo**. Elige un nombre significativo y "
+"reconocible, porque te ayudará a identificarlo más adelante en los procesos "
+"de sincronización e importación. Si hay muchos dispositivos conectados a tu "
+"red local al mismo tiempo, el dispositivo donde se ejecuta el servidor "
+"Kolibri debe ser fácilmente reconocible para las personas que usan otros "
+"dispositivos y necesitan sincronizarse con él. Mientras escribes, Kolibri "
+"muestra debajo del campo la dirección en la que el dispositivo será "
+"accesible en tu red local, por ejemplo ``http://schoolserver1.local:8080`` "
+"(el nombre en minúsculas y sin espacios). Puedes cambiar el nombre más "
+"adelante en :ref:`Información del dispositivo <device_info>`."
 
-#: ../../install/_initial_setup.rst:37 ../../install/_initial_setup.rst:45
-msgid "Guests can create their own accounts."
-msgstr "Invitados pueden crear sus propias cuentas."
+#: ../../install/initial_setup.rst:76
+msgid "Select a meaningful name for the device."
+msgstr "Elige un nombre significativo para el dispositivo."
 
-#: ../../install/_initial_setup.rst:38 ../../install/_initial_setup.rst:46
-msgid "Users can edit their account information."
-msgstr "Los usuarios pueden editar la información de sus cuentas."
+#: ../../install/initial_setup.rst:79
+msgid ""
+"**Select device type**. If you want to set up a :term:`full device "
+"<Device>` you can create a new facility, or import one from another "
+"device in your local network. To import only one or more learner "
+"accounts, select the :ref:`learn-only device <learn_only_device>`."
+msgstr ""
+"**Selecciona el tipo de dispositivo**. Si quieres configurar un "
+":term:`dispositivo completo <Device>`, puedes crear un centro educativo "
+"nuevo o importar uno desde otro dispositivo de tu red local. Para importar "
+"solo una o varias cuentas de estudiante, selecciona el :ref:`dispositivo "
+"estudiante <learn_only_device>`."
 
-#: ../../install/_initial_setup.rst
-msgid "**Admin managed**"
-msgstr "**Gestionado por Administrador**"
+#: ../../install/initial_setup.rst:84
+msgid "Select the how do you want to set up your device."
+msgstr "Selecciona cómo quieres configurar tu dispositivo."
 
-#: ../../install/_initial_setup.rst
-msgid "For schools and other formal learning contexts."
-msgstr "Para las escuelas y otros contextos de aprendizaje formal."
+#: ../../install/initial_setup.rst:87
+msgid "Full device"
+msgstr "Dispositivo completo"
 
-#: ../../install/_initial_setup.rst:41
-msgid "Admins must create all user accounts."
-msgstr "Administradores tienen que crear todas las cuentas de usuario."
+#: ../../install/initial_setup.rst:90
+msgid "Create a new learning facility"
+msgstr "Crear nuevo centro educativo"
 
-#: ../../install/_initial_setup.rst:42
-msgid "Users can sign in without password."
-msgstr "Los usuarios pueden iniciar sesión sin contraseña."
+#: ../../install/initial_setup.rst:92
+msgid "Select the **Create a new learning facility** option."
+msgstr "Selecciona la opción **Crear nuevo centro educativo**."
 
-#: ../../install/_initial_setup.rst:43
-msgid "Users cannot edit their account information."
-msgstr "Los usuarios no pueden editar la información de sus cuentas."
+#: ../../install/initial_setup.rst:97
+msgid ""
+"**Type of facility**. When you create a new learning facility you can "
+"choose between **Non-formal** (libraries, orphanages, correctional "
+"facilities, youth centers, computer labs and similar), or a **Formal** "
+"type of learning facility (schools and other formal learning contexts)."
+msgstr ""
+"**Tipo de centro educativo**. Al crear un nuevo centro educativo puedes "
+"elegir entre el tipo **Informal** (bibliotecas, orfanatos, centros "
+"penitenciarios, centros juveniles, aulas de ordenadores y similares) o el "
+"tipo **Formal** (escuelas y otros contextos de aprendizaje formal)."
 
-#: ../../install/_initial_setup.rst
-msgid "**Informal and personal use**"
-msgstr "**Uso personal o informal**"
+#: ../../install/initial_setup.rst
+msgid "Step 1 of 5."
+msgstr "Paso 1 de 5."
 
-#: ../../install/_initial_setup.rst
-msgid "For libraries, orphanages, correctional"
-msgstr "Para bibliotecas, orfanatos, correccionales,"
+#: ../../install/initial_setup.rst:102
+msgid ""
+"Select what type of learning environment is your learning facility and "
+"give it a name."
+msgstr ""
+"Selecciona el tipo de entorno de aprendizaje de tu centro educativo y ponle "
+"un nombre."
 
-#: ../../install/_initial_setup.rst
-msgid "facilities, youth centers, computer labs,"
-msgstr "centros juveniles, aulas de ordenadores"
+#: ../../install/initial_setup.rst:104
+msgid "Enable **Guest access**."
+msgstr "Activa el **Acceso de invitados**."
 
-#: ../../install/_initial_setup.rst
-msgid "and other non-formal learning contexts."
-msgstr "y otros contextos de aprendizaje no formal."
+#: ../../install/initial_setup.rst
+msgid "Step 2 of 5."
+msgstr "Paso 2 de 5."
 
-#: ../../install/_initial_setup.rst:54
-msgid "Choose a Facility setup."
-msgstr "Elegir una configuración del centro educativo."
+#: ../../install/initial_setup.rst:109
+msgid ""
+"Select if guests can access Kolibri content without the need to create an"
+" account."
+msgstr ""
+"Selecciona si los invitados pueden acceder al contenido de Kolibri sin "
+"necesidad de crear una cuenta."
 
-#: ../../install/_initial_setup.rst:59
-msgid "View the Facility setup details."
-msgstr "Detalles de configuración del centro."
+#: ../../install/initial_setup.rst:112
+msgid "**User account creation**."
+msgstr "**Creación de cuentas de usuario**."
 
-#: ../../install/_initial_setup.rst:62
-msgid "**Create your Admin account.** This Admin user will be a **Superuser** able to manage all the device content, and all the rest of the facility users and their permissions."
-msgstr "**Crear la cuenta de administración**. Este administrador será un **Superusuario** capaz de administrar todo el contenido en el dispositivo, los usuarios de la instalación y sus permisos."
+#: ../../install/initial_setup.rst
+msgid "Step 3 of 5."
+msgstr "Paso 3 de 5."
 
-#: ../../install/_initial_setup.rst:67
-msgid "Select the username and password for the facility Superuser."
-msgstr "Selecciona el nombre de usuario y contraseña para Superusuario."
+#: ../../install/initial_setup.rst:117
+msgid ""
+"Select if anyone can create a user account for themselves, or if user "
+"accounts must be created by Kolibri admins."
+msgstr ""
+"Selecciona si cualquier persona puede crear su propia cuenta de usuario o si"
+" las cuentas deben crearlas los administradores de Kolibri."
 
-#: ../../install/_initial_setup.rst:71
-msgid "Make sure to save these superuser credentials in a safe place!"
-msgstr "¡Asegúrate de guardar estas credenciales de superusuario en un lugar seguro!"
+#: ../../install/initial_setup.rst:120
+msgid ""
+"**Enable passwords for learners**. Simplified sign-in, without the "
+"password requirement, allows easier access for younger learners."
+msgstr ""
+"**Activa las contraseñas para los estudiantes**. El inicio de sesión "
+"simplificado, sin requisito de contraseña, facilita el acceso de los "
+"estudiantes más jóvenes."
 
-#: ../../install/_initial_setup.rst:74
-msgid "Once you finish the initial setup, proceed to :ref:`import some content <manage_content_ref>`, and :ref:`create users <manage_users_ref>` (if you chose the Admin-managed facility setup). Make sure to check how to :ref:`configure other computers <access_LAN>` in the network to access Kolibri."
-msgstr "Una vez termine la configuración inicial, proceder a :ref:`importar contenido <manage_content_ref>` y :ref:`crear usuarios <manage_users_ref>` (si has elegido la configuración de instalación administrada por el administrador). Asegúrate de :ref:`configurar otros equipos <access_LAN>` en la red a conectarse a Kolibri."
+#: ../../install/initial_setup.rst:128
+msgid ""
+"**Responsibilities of the administrator**. When you are setting up a "
+"Kolibri facility you need to take into consideration the relevant privacy"
+" laws and regulations. As **super admin**, you or someone you delegate "
+"will be responsible for protecting and managing the user accounts and "
+"personal information stored on the device. Review the data usage and "
+"privacy statement before finishing the facility setup."
+msgstr ""
+"**Responsabilidades del administrador**. Al configurar un centro educativo "
+"en Kolibri debes tener en cuenta las leyes y normativas de privacidad "
+"aplicables. Como **super administrador**, la responsabilidad de proteger y "
+"gestionar las cuentas de usuario y la información personal almacenadas en el"
+" dispositivo recaerá en ti o en la persona en quien delegues. Revisa la "
+"declaración de uso de datos y privacidad antes de finalizar la configuración"
+" del centro educativo."
+
+#: ../../install/initial_setup.rst
+msgid "Step 5 of 5."
+msgstr "Paso 5 de 5."
+
+#: ../../install/initial_setup.rst:133 ../../install/initial_setup.rst:218
+msgid ""
+"Review the super admin responsibilities regarding the data usage and "
+"privacy."
+msgstr ""
+"Revisa las responsabilidades del super administrador en materia de uso de "
+"datos y privacidad."
+
+#: ../../install/initial_setup.rst:136
+msgid ""
+"**Create super admin account**. This admin user will be a **super "
+"admin**, able to manage not only the content, but also all users and  "
+"permissions in this facility."
+msgstr ""
+"**Crea la cuenta de super administrador**. Esta cuenta de administrador será"
+" de **super administrador** y permitirá gestionar no solo el contenido, sino"
+" también todos los usuarios y permisos de este centro educativo."
+
+#: ../../install/initial_setup.rst:147
+msgid "Select the username and password for the facility super admin."
+msgstr ""
+"Elige el nombre de usuario y la contraseña del super administrador del "
+"centro educativo."
+
+#: ../../install/initial_setup.rst:150
+msgid ""
+"Once you finish the initial setup, proceed to :ref:`import some learning "
+"resources <manage_resources_ref>`, and :ref:`create users "
+"<manage_users_ref>` (if you chose the Admin-managed facility setup)."
+msgstr ""
+"Cuando termines la configuración inicial, continúa con :ref:`importar "
+"algunos recursos de aprendizaje <manage_resources_ref>` y :ref:`crear "
+"usuarios <manage_users_ref>` (si has elegido la configuración de centro "
+"educativo gestionado por administradores)."
+
+#: ../../install/initial_setup.rst:152
+msgid ""
+"If you are using the **server-client** setup (where learners are "
+"accessing their accounts on Kolibri server through a browser), remember "
+"to :ref:`configure learner devices <access_LAN>` to access Kolibri in the"
+" local network."
+msgstr ""
+"Si usas la configuración **servidor-cliente** (en la que los estudiantes "
+"acceden a sus cuentas del servidor de Kolibri mediante un navegador), "
+"recuerda :ref:`configurar los dispositivos de los estudiantes <access_LAN>` "
+"para que accedan a Kolibri en la red local."
+
+#: ../../install/initial_setup.rst:154
+msgid ""
+"If all the learners in your facility have their own :term:`learn-only "
+"devices <Learn-only device>`, they will have the **device auto-"
+"discovery** and **automated syncing** configured by default."
+msgstr ""
+"Si todos los estudiantes de tu centro educativo tienen su propio "
+":term:`dispositivo estudiante <Learn-only device>`, tendrán configurados por"
+" defecto el **descubrimiento automático de dispositivos** y la "
+"**sincronización automática**."
+
+#: ../../install/initial_setup.rst:162
+msgid "Import facility"
+msgstr "Importar centro educativo"
+
+#: ../../install/initial_setup.rst:164
+msgid ""
+"If you are part of a wider learning environment, where several learning "
+"facilities like schools or community centers are managed by one central "
+"organization, or you need to sync the learner progress data from your "
+"facility with another device where Kolibri is running, you can choose to "
+"import a facility that is already set up on that device."
+msgstr ""
+"Si formas parte de un entorno de aprendizaje más amplio, donde una "
+"organización central gestiona varios centros educativos, como escuelas o "
+"centros comunitarios, o si necesitas sincronizar los datos de progreso de "
+"los estudiantes de tu centro con otro dispositivo donde se ejecuta Kolibri, "
+"puedes importar un centro educativo que ya esté configurado en ese "
+"dispositivo."
+
+#: ../../install/initial_setup.rst:166
+msgid "Select the **Import all data from an existing learning facility** option."
+msgstr ""
+"Selecciona la opción **Importar todos los datos de un centro educativo "
+"existente**."
+
+#: ../../install/initial_setup.rst:171
+msgid ""
+"Any device that has Kolibri running in the local network should appear in"
+" the **Select device** window. Read more on how set up a local network in"
+" the `Kolibri Hardware Guide <https://learningequality.org/r/hardware-"
+"guide>`_."
+msgstr ""
+"Cualquier dispositivo que tenga Kolibri en ejecución en la red local debería"
+" aparecer en la ventana **Seleccionar dispositivo**. Encontrarás más "
+"información sobre cómo configurar una red local en la `Guía de hardware de "
+"Kolibri <https://learningequality.org/r/hardware-guide>`_."
+
+#: ../../install/initial_setup.rst:173 ../../install/initial_setup.rst:260
+#: ../../install/initial_setup.rst:283
+msgid "Select the device and click the :guilabel:`Continue` button."
+msgstr ""
+"Selecciona el dispositivo y haz clic en el botón :guilabel:`Continuar`."
+
+#: ../../install/initial_setup.rst:178
+msgid "Select the device from which to import the facility."
+msgstr "Selecciona el dispositivo desde el que importar el centro educativo."
+
+#: ../../install/initial_setup.rst:181
+msgid ""
+"If you do not see the address of the device listed, but you know the IP "
+"address, you can add it manually. Click the *Add new address* link, and "
+"fill in the required information."
+msgstr ""
+"Si no ves en la lista la dirección del dispositivo, pero conoces su "
+"dirección IP, puedes añadirla manualmente. Haz clic en el enlace *Añadir "
+"nueva dirección* y rellena la información solicitada."
+
+#: ../../install/initial_setup.rst:183 ../../install/initial_setup.rst:262
+#: ../../install/initial_setup.rst:285
+msgid ""
+"**Firewalls** may impede your ability to see other devices in your local "
+"network or add them as source. If you are unable to see other devices, "
+"make sure to:"
+msgstr ""
+"Los **cortafuegos** pueden impedir que veas otros dispositivos de tu red "
+"local o que los añadas como origen. Si no puedes ver otros dispositivos, "
+"asegúrate de:"
+
+#: ../../install/initial_setup.rst:185 ../../install/initial_setup.rst:264
+#: ../../install/initial_setup.rst:287
+msgid "disable the firewalls on all the devices that you need to sync"
+msgstr ""
+"desactivar los cortafuegos en todos los dispositivos que necesites "
+"sincronizar"
+
+#: ../../install/initial_setup.rst:186 ../../install/initial_setup.rst:265
+#: ../../install/initial_setup.rst:288
+msgid "restart Kolibri for broadcast to take effect"
+msgstr "reiniciar Kolibri para que la difusión surta efecto"
+
+#: ../../install/initial_setup.rst:188
+msgid ""
+"**Select facility**. If there are several facilities on the device, "
+"select the one you want to import."
+msgstr ""
+"**Selecciona el centro educativo**. Si hay varios centros educativos en el "
+"dispositivo, selecciona el que quieres importar."
+
+#: ../../install/initial_setup.rst:193
+msgid "Select the facility you want to import."
+msgstr "Selecciona el centro educativo que quieres importar."
+
+#: ../../install/initial_setup.rst:195
+msgid ""
+"Provide the credentials (username and password) for either the **facility"
+" admin** of the facility you want to import, or for the **super admin** "
+"of the device you are importing from."
+msgstr ""
+"Introduce las credenciales (nombre de usuario y contraseña) del "
+"**administrador del centro educativo** que quieres importar, o del **super "
+"administrador** del dispositivo desde el que vas a importar."
+
+#: ../../install/initial_setup.rst:200
+msgid "Provide admin credentials for the facility you want to import."
+msgstr ""
+"Introduce las credenciales de administrador del centro educativo que quieres"
+" importar."
+
+#: ../../install/initial_setup.rst:203
+msgid ""
+"**Create a super admin account**. The account you create in this step "
+"will be a **super admin for your device**, and be able to manage all the "
+"device content, all the facility users, and their permissions."
+msgstr ""
+"**Crea una cuenta de super administrador**. La cuenta que crees en este paso"
+" será **super administrador de tu dispositivo** y permitirá gestionar todo "
+"el contenido del dispositivo, todos los usuarios del centro educativo y sus "
+"permisos."
+
+#: ../../install/initial_setup.rst:205
+msgid ""
+"You can choose to create a new super admin account or to use the "
+"credentials of the super admin of the device from where you imported the "
+"facility."
+msgstr ""
+"Puedes crear una nueva cuenta de super administrador o usar las credenciales"
+" del super administrador del dispositivo desde el que has importado el "
+"centro educativo."
+
+#: ../../install/initial_setup.rst:208
+msgid "**Make sure to save the super admin credentials in a safe place!**"
+msgstr ""
+"**¡Asegúrate de guardar las credenciales de super administrador en un lugar "
+"seguro!**"
+
+#: ../../install/initial_setup.rst:213
+msgid ""
+"**Responsibilities of the administrator**. When you are setting up a "
+"Kolibri facility, especially in formal environments like schools, you "
+"need to take into consideration the relevant privacy laws and "
+"regulations. As **super admin**, you or someone you delegate, will be "
+"responsible for protecting and managing the user accounts and personal "
+"information stored on the device. Review the data usage and privacy "
+"statement before finishing the facility setup."
+msgstr ""
+"**Responsabilidades del administrador**. Al configurar un centro educativo "
+"en Kolibri, especialmente en entornos formales como las escuelas, debes "
+"tener en cuenta las leyes y normativas de privacidad aplicables. Como "
+"**super administrador**, la responsabilidad de proteger y gestionar las "
+"cuentas de usuario y la información personal almacenadas en el dispositivo "
+"recaerá en ti o en la persona en quien delegues. Revisa la declaración de "
+"uso de datos y privacidad antes de finalizar la configuración del centro "
+"educativo."
+
+#: ../../install/initial_setup.rst:220
+msgid ""
+"Wait for the facility data to load on your device. It may take some time,"
+" so please be patient. When you see the confirmation that the process is "
+"completed click the :guilabel:`Continue` button."
+msgstr ""
+"Espera a que los datos del centro educativo se carguen en tu dispositivo. "
+"Puede tardar un poco, así que ten paciencia. Cuando veas la confirmación de "
+"que el proceso ha finalizado, haz clic en el botón :guilabel:`Continuar`."
+
+#: ../../install/initial_setup.rst:228
+msgid "Learn-only device"
+msgstr "Dispositivo estudiante"
+
+#: ../../install/initial_setup.rst:230
+msgid ""
+"The user accounts on learn-only devices are always part of a learning "
+"facility on another Kolibri device (usually managed by their coaches or "
+"facility admins), and have the automated syncing configured by default so"
+" all learner interactions with the resources are synced with the facility"
+" on server device where coaches can oversee their progress."
+msgstr ""
+"Las cuentas de usuario de los dispositivos estudiante siempre forman parte "
+"de un centro educativo de otro dispositivo Kolibri (normalmente gestionado "
+"por sus tutores o por los administradores del centro) y tienen configurada "
+"por defecto la sincronización automática, de modo que todas las "
+"interacciones de los estudiantes con los recursos se sincronizan con el "
+"centro educativo del dispositivo servidor, donde los tutores pueden "
+"supervisar su progreso."
+
+#: ../../install/initial_setup.rst:232
+msgid "When setting up a :term:`learn-only device <Learn-only device>`, you can:"
+msgstr ""
+"Al configurar un :term:`dispositivo estudiante <Learn-only device>`, puedes:"
+
+#: ../../install/initial_setup.rst:234
+msgid "Create a completely new account on the facility on server device."
+msgstr ""
+"Crear una cuenta completamente nueva en el centro educativo del dispositivo "
+"servidor."
+
+#: ../../install/initial_setup.rst:235
+msgid ""
+"If you previously had an account on the server's facility (when you used "
+"Kolibri at school or a community center) but now you have a personal "
+"device (tablet or a phone), you can import your original account from the"
+" facility on server device to this new personal device."
+msgstr ""
+"Si antes tenías una cuenta en el centro educativo del servidor (cuando "
+"usabas Kolibri en la escuela o en un centro comunitario), pero ahora tienes "
+"un dispositivo personal (una tableta o un teléfono), puedes importar tu "
+"cuenta original del centro educativo del dispositivo servidor a este nuevo "
+"dispositivo personal."
+
+#: ../../install/initial_setup.rst:238
+msgid ""
+"**Learn-only devices only have enabled the features for learners "
+"(classes, lessons, quizzes, library, and bookmarks)**."
+msgstr ""
+"**Los dispositivos estudiante solo tienen activadas las funciones para "
+"estudiantes (clases, lecciones, pruebas, biblioteca y favoritos)**."
+
+#: ../../install/initial_setup.rst:240
+msgid ""
+"Keep also in mind that if you have a coach or admin user account on the "
+"main facility, and you want to import it on a learn-only device, you will"
+" only have access to the learner features on this new device, and not the"
+" coach and admin permissions you used to have on the main facility the "
+"account is imported from."
+msgstr ""
+"Ten en cuenta también que, si tienes una cuenta de tutor o de administrador "
+"en el centro educativo principal y la importas a un dispositivo estudiante, "
+"solo tendrás acceso a las funciones de estudiante en este nuevo dispositivo,"
+" y no a los permisos de tutor y de administrador que tenías en el centro "
+"educativo principal desde el que se importa la cuenta."
+
+#: ../../install/initial_setup.rst:243
+msgid ""
+"After the setup, a super admin can import more users to the learn-only "
+"device, or remove them, from the **Users** tab in the **Device** page. "
+"Read more about :ref:`how to manage the users on a learn-only device "
+"<lod_users>`."
+msgstr ""
+"Después de la configuración, un super administrador puede importar más "
+"usuarios al dispositivo estudiante, o borrarlos, desde la pestaña "
+"**Usuarios** de la página **Dispositivo**. Más información sobre :ref:`cómo "
+"gestionar los usuarios de un dispositivo estudiante <lod_users>`."
+
+#: ../../install/initial_setup.rst:245
+msgid ""
+"Select the **Learn-only device** option and click the "
+":guilabel:`Continue` button."
+msgstr ""
+"Selecciona la opción **Dispositivo estudiante** y haz clic en el botón "
+":guilabel:`Continuar`."
+
+#: ../../install/initial_setup.rst:251
+msgid "Create a new account for an existing facility"
+msgstr "Crear una cuenta nueva en un centro educativo existente"
+
+#: ../../install/initial_setup.rst:253
+msgid ""
+"Select the **Create a new user account for an existing facility** option "
+"in the **Select a facility setup for this learn-only device** step."
+msgstr ""
+"Selecciona la opción **Crear una nueva cuenta de usuario para un centro "
+"educativo existente** en el paso **Seleccionar la configuración del "
+"dispositivo estudiante**."
+
+#: ../../install/initial_setup.rst:258 ../../install/initial_setup.rst:281
+msgid ""
+"Any device that has Kolibri running in the local network should appear in"
+" the **Select device** window."
+msgstr ""
+"Cualquier dispositivo que tenga Kolibri en ejecución en la red local debería"
+" aparecer en la ventana **Seleccionar dispositivo**."
+
+#: ../../install/initial_setup.rst:267
+msgid ""
+"**Select facility**. If there are several facilities on the device, "
+"select the one you want to associate the learner account with."
+msgstr ""
+"**Selecciona el centro educativo**. Si hay varios centros educativos en el "
+"dispositivo, selecciona aquel al que quieres asociar la cuenta de "
+"estudiante."
+
+#: ../../install/initial_setup.rst:269
+msgid ""
+"**Create learner accounts**. Enter the username and password for the "
+"learner account you want to create."
+msgstr ""
+"**Crea cuentas de estudiante**. Introduce el nombre de usuario y la "
+"contraseña de la cuenta de estudiante que quieres crear."
+
+#: ../../install/initial_setup.rst:271
+msgid ""
+"When you see the confirmation that the process is completed, you can "
+"choose to create another learner account on the same device. Otherwise, "
+"click the :guilabel:`Finish` button."
+msgstr ""
+"Cuando veas la confirmación de que el proceso ha finalizado, puedes crear "
+"otra cuenta de estudiante en el mismo dispositivo. Si no, haz clic en el "
+"botón :guilabel:`Finalizar`."
+
+#: ../../install/initial_setup.rst:273
+msgid ""
+"Once you finish the initial setup, you will see the :ref:`library` page, "
+"where you can navigate the libraries of other Kolibris in the local "
+"network, and even download some resources form them to keep in the "
+"library of your own device."
+msgstr ""
+"Cuando termines la configuración inicial, verás la página :ref:`library`, "
+"donde puedes explorar las bibliotecas de otros Kolibris de la red local e "
+"incluso descargar algunos recursos para tenerlos en la biblioteca de tu "
+"propio dispositivo."
+
+#: ../../install/initial_setup.rst:277
+msgid "Import one or more accounts from an existing facility"
+msgstr "Importar una o más cuentas de un centro educativo existente"
+
+#: ../../install/initial_setup.rst:279
+msgid ""
+"Select the **Import one or more user accounts from an existing facility**"
+" option in the **Select a facility setup for this learn-only device** "
+"step."
+msgstr ""
+"Selecciona la opción **Importar una o más cuentas de usuario de un centro "
+"educativo existente** en el paso **Seleccionar la configuración del "
+"dispositivo estudiante**."
+
+#: ../../install/initial_setup.rst:290
+msgid ""
+"**Select facility**. If there are several facilities on the device, "
+"select the one you want to import the learner account from."
+msgstr ""
+"**Selecciona el centro educativo**. Si hay varios centros educativos en el "
+"dispositivo, selecciona aquel del que quieres importar la cuenta de "
+"estudiante."
+
+#: ../../install/initial_setup.rst:292
+msgid ""
+"**Import individual learner accounts**. Enter the username and password "
+"of the learner you want to import to your device."
+msgstr ""
+"**Importa cuentas de estudiante individuales**. Introduce el nombre de "
+"usuario y la contraseña del estudiante que quieres importar a tu "
+"dispositivo."
+
+#: ../../install/initial_setup.rst:297
+msgid ""
+"Wait for the learner data to load on your device. It may take some time, "
+"so please be patient. When you see the confirmation that the process is "
+"completed, you can choose to create another learner account on the same "
+"device. Otherwise, click the :guilabel:`Finish` button."
+msgstr ""
+"Espera a que los datos del estudiante se carguen en tu dispositivo. Puede "
+"tardar un poco, así que ten paciencia. Cuando veas la confirmación de que el"
+" proceso ha finalizado, puedes crear otra cuenta de estudiante en el mismo "
+"dispositivo. Si no, haz clic en el botón :guilabel:`Finalizar`."
+
+#: ../../install/initial_setup.rst:299
+msgid ""
+"Once you finish the initial setup, you will see the :ref:`learn_home` "
+"page with the classes you have been enrolled in the main facility, and "
+"their respective assignements. If the account you just imported to your "
+"learn-only device was not enrolled in any classes on the main facility, "
+"you will see the :ref:`library` page, where you can navigate the "
+"libraries of other Kolibris in the local network, and even download some "
+"resources from them to keep in the library of your own device."
+msgstr ""
+"Cuando termines la configuración inicial, verás la página :ref:`learn_home` "
+"con las clases en las que se te ha inscrito en el centro educativo principal"
+" y sus respectivas tareas. Si la cuenta que acabas de importar a tu "
+"dispositivo estudiante no estaba inscrita en ninguna clase del centro "
+"principal, verás la página :ref:`library`, donde puedes explorar las "
+"bibliotecas de otros Kolibris de la red local e incluso descargar algunos "
+"recursos para tenerlos en la biblioteca de tu propio dispositivo."
+
+#: ../../install/macos.rst:4
+msgid "MacOS"
+msgstr "MacOS"
+
+#: ../../install/macos.rst:9
+msgid "Kolibri macOS app has been tested on Catalina (10.15) macOS release."
+msgstr ""
+"La aplicación Kolibri para macOS se ha probado en la versión Catalina "
+"(10.15) de macOS."
+
+#: ../../install/macos.rst:17
+msgid "Download the ``.dmg`` installer for Kolibri **version** |version-b|."
+msgstr "Descarga el instalador ``.dmg`` de Kolibri, **versión** |version-b|."
+
+#: ../../install/macos.rst:18 ../../install/macos.rst:42
+msgid "Double-click the downloaded ``.dmg`` file."
+msgstr "Haz doble clic en el fichero ``.dmg`` descargado."
+
+#: ../../install/macos.rst:19
+msgid ""
+"Drag the Kolibri logo inside the **Applications** folder, and wait for "
+"the installation to finish."
+msgstr ""
+"Arrastra el logotipo de Kolibri a la carpeta **Aplicaciones** y espera a que"
+" termine la instalación."
+
+#: ../../install/macos.rst:24
+msgid ""
+"Open the Kolibri app using the icon in your **Applications** folder or "
+"Launchpad."
+msgstr ""
+"Abre la aplicación Kolibri con el icono de tu carpeta **Aplicaciones** o del"
+" Launchpad."
+
+#: ../../install/macos.rst:25
+msgid "Proceed with the :ref:`setup_initial` of Kolibri."
+msgstr "Continúa con la :ref:`setup_initial` de Kolibri."
+
+#: ../../install/macos.rst:31
+msgid "Delete the Kolibri app icon from the **Applications** folder."
+msgstr ""
+"Elimina el icono de la aplicación Kolibri de la carpeta **Aplicaciones**."
+
+#: ../../install/macos.rst:33
+msgid ""
+"To remove all the user data and the downloaded channels, delete the "
+"``.kolibri`` folder (go to **Device > Info** to find the exact location "
+"of the folder on your system). If you install Kolibri again, you will "
+"have to go through the :ref:`Initial Setup <setup_initial>` steps from "
+"the beginning."
+msgstr ""
+"Para eliminar todos los datos de usuario y los canales descargados, borra la"
+" carpeta ``.kolibri`` (ve a **Dispositivo > Información** para encontrar la "
+"ubicación exacta de la carpeta en tu sistema). Si vuelves a instalar "
+"Kolibri, tendrás que repetir desde el principio los pasos de la "
+":ref:`configuración inicial <setup_initial>`."
+
+#: ../../install/macos.rst:41
+msgid ""
+"Download the new version of the `.dmg installer "
+"<https://learningequality.org/download/>`_."
+msgstr ""
+"Descarga la nueva versión del `instalador .dmg "
+"<https://learningequality.org/download/>`_."
+
+#: ../../install/macos.rst:43
+msgid ""
+"Drag the Kolibri logo inside the **Applications** folder, and wait for "
+"the upgrade to finish."
+msgstr ""
+"Arrastra el logotipo de Kolibri a la carpeta **Aplicaciones** y espera a que"
+" termine la actualización."
+
+#: ../../install/macos.rst:44
+msgid "Start the Kolibri app from the **Launchpad**."
+msgstr "Inicia la aplicación Kolibri desde el **Launchpad**."
+
+#: ../../install/macos.rst:45 ../../install/windows.rst:60
+msgid "Go explore the new and improved Kolibri features."
+msgstr "Explora las funciones nuevas y mejoradas de Kolibri."
+
+#: ../../install/python.rst:4
+msgid "Python"
+msgstr "Python"
+
+#: ../../install/python.rst:9
+msgid "Python package"
+msgstr "Paquete de Python"
+
+#: ../../install/python.rst:11
+msgid ""
+"You can install Kolibri as a standard package from PyPi (works on Mac, "
+"Windows, and Linux) using this command:"
+msgstr ""
+"Puedes instalar Kolibri como paquete estándar desde PyPi (funciona en Mac, "
+"Windows y Linux) con este comando:"
+
+#: ../../install/python.rst:13
+msgid "Install for your current user."
+msgstr "Instalar para tu usuario actual."
+
+#: ../../install/python.rst:19
+msgid "Install system-wide (for all users)."
+msgstr "Instalar para todo el sistema (todos los usuarios)."
+
+#: ../../install/python.rst:25
+msgid ""
+"After Kolibri has been installed from PyPi, a new ``kolibri`` command "
+"should be available in your Terminal application."
+msgstr ""
+"Después de instalar Kolibri desde PyPi, debería estar disponible un nuevo "
+"comando ``kolibri`` en tu aplicación Terminal."
+
+#: ../../install/python.rst:31
+msgid "Python EXecutable"
+msgstr "Ejecutable de Python (PEX)"
+
+#: ../../install/python.rst:33
+msgid ""
+"On MacOS and Linux, follow these steps to run Kolibri with the ``PEX`` "
+"package."
+msgstr ""
+"En MacOS y Linux, sigue estos pasos para ejecutar Kolibri con el paquete "
+"``PEX``."
+
+#: ../../install/python.rst:35
+msgid ""
+"Download the `PEX installer <https://learningequality.org/download/>`_ "
+"for Kolibri **version** |version-b|."
+msgstr ""
+"Descarga el `instalador PEX <https://learningequality.org/download/>`_ de "
+"Kolibri, **versión** |version-b|."
+
+#: ../../install/python.rst:36
+msgid ""
+"Make sure to **open the Terminal where you downloaded** the ``PEX`` file."
+" For example, if you saved it in the *Downloads* folder, type this when "
+"you open the Terminal, and press Enter:"
+msgstr ""
+"Asegúrate de **abrir el Terminal en la carpeta donde has descargado** el "
+"fichero ``PEX``. Por ejemplo, si lo has guardado en la carpeta *Descargas*, "
+"escribe esto al abrir el Terminal y pulsa Intro:"
+
+#: ../../install/python.rst:42
+msgid "Type the following commands next (press Enter after each one)."
+msgstr ""
+"A continuación, escribe los siguientes comandos (pulsa Intro después de cada"
+" uno)."
+
+#: ../../install/python.rst:50
+msgid ""
+"Make sure to **substitute the** ``kolibri-installer-filename.pex`` **with"
+" the exact name of the file you downloaded** in both commands. For "
+"example, if the name of the downloaded file is ``kolibri-v0.16.0.pex``, "
+"type that instead of ``kolibri-installer-filename.pex``."
+msgstr ""
+"Asegúrate de **sustituir** ``kolibri-installer-filename.pex`` **por el "
+"nombre exacto del fichero que has descargado** en ambos comandos. Por "
+"ejemplo, si el fichero descargado se llama ``kolibri-v0.16.0.pex``, escribe "
+"ese nombre en lugar de ``kolibri-installer-filename.pex``."
+
+#: ../../install/python.rst:52 ../../install/ubuntu-debian.rst:96
+msgid ""
+"When the command finishes, open the default browser at "
+"http://127.0.0.1:8080 and proceed with the :ref:`setup_initial` of your "
+"facility."
+msgstr ""
+"Cuando el comando termine, abre el navegador predeterminado en "
+"http://127.0.0.1:8080 y continúa con la :ref:`setup_initial` de tu centro "
+"educativo."
+
+#: ../../install/python.rst:54
+msgid ""
+"Remember that **PEX** package allows you to run Kolibri on your system "
+"**only while the process is active in the Terminal window**. If that "
+"process is stopped (by either pressing :guilabel:`Ctrl` + :guilabel:`C`, "
+"closing the Terminal, or restarting your system), you will need to repeat"
+" the above steps to start Kolibri again. User accounts, classes and "
+"groups you create, as well as the channels you download, will be "
+"available every time you restart Kolibri."
+msgstr ""
+"Recuerda que el paquete **PEX** te permite ejecutar Kolibri en tu sistema "
+"**solo mientras el proceso esté activo en la ventana del Terminal**. Si ese "
+"proceso se detiene (por pulsar :guilabel:`Ctrl` + :guilabel:`C`, cerrar el "
+"Terminal o reiniciar el sistema), tendrás que repetir los pasos anteriores "
+"para volver a iniciar Kolibri. Las cuentas de usuario, las clases y los "
+"grupos que crees, así como los canales que descargues, estarán disponibles "
+"cada vez que reinicies Kolibri."
+
+#: ../../install/python.rst:58
+msgid "Uninstall PEX"
+msgstr "Desinstalar PEX"
+
+#: ../../install/python.rst:60
+msgid "Delete the ``PEX`` file."
+msgstr "Elimina el fichero ``PEX``."
+
+#: ../../install/python.rst:61
+msgid ""
+"Delete the ``~/.kolibri`` folder in your user's Home directory if you "
+"want to completely remove all the Kolibri files and channels you "
+"imported."
+msgstr ""
+"Elimina la carpeta ``~/.kolibri`` del directorio personal de tu usuario si "
+"quieres borrar por completo todos los ficheros de Kolibri y los canales que "
+"has importado."
+
+#: ../../install/python.rst:64
+msgid "Upgrade PEX"
+msgstr "Actualizar PEX"
+
+#: ../../install/python.rst:66 ../../install/windows.rst:54
+msgid "To upgrade Kolibri, follow these steps."
+msgstr "Para actualizar Kolibri, sigue estos pasos."
+
+#: ../../install/python.rst:68
+msgid ""
+"Download the new version of `Kolibri PEX installer "
+"<https://learningequality.org/download/>`_."
+msgstr ""
+"Descarga la nueva versión del `instalador PEX de Kolibri "
+"<https://learningequality.org/download/>`_."
+
+#: ../../install/python.rst:69
+msgid "Start Kolibri as during the first install."
+msgstr "Inicia Kolibri como en la primera instalación."
+
+#: ../../install/python.rst:70
+msgid "Go explore the new and improved Kolibri features!"
+msgstr "¡Explora las funciones nuevas y mejoradas de Kolibri!"
+
+#: ../../install/raspberry_pi.rst:5
+msgid "Raspberry Pi"
+msgstr "Raspberry Pi"
+
+#: ../../install/raspberry_pi.rst:7
+msgid ""
+"Kolibri is tested to work on Raspberry Pi Models **3, 3+, 4, 5 and Zero "
+"W**."
+msgstr ""
+"Se ha comprobado que Kolibri funciona en los modelos de Raspberry Pi **3, "
+"3+, 4, 5 y Zero W**."
+
+#: ../../install/raspberry_pi.rst:9
+msgid ""
+"Kolibri may also run on Raspberry Pi Model 2, but the platform has not "
+"been tested on that model, and it does not have on-board WiFi."
+msgstr ""
+"Kolibri también puede funcionar en el modelo 2 de Raspberry Pi, pero la "
+"plataforma no se ha probado en ese modelo, y este no tiene WiFi integrado."
+
+#: ../../install/raspberry_pi.rst:13
+msgid "Disk image"
+msgstr "Imagen de disco"
+
+#: ../../install/raspberry_pi.rst:15
+msgid ""
+"If you are starting a new Raspberry Pi installation and want to get set "
+"up as quickly as possible, you can download our custom OS image and flash"
+" it to your SD card. Once flashed, you can configure your Pi as usual."
+msgstr ""
+"Si vas a empezar una instalación nueva de Raspberry Pi y quieres "
+"configurarla lo más rápido posible, puedes descargar nuestra imagen de "
+"sistema operativo personalizada y grabarla en tu tarjeta SD. Una vez "
+"grabada, puedes configurar tu Pi como de costumbre."
+
+#: ../../install/raspberry_pi.rst:17
+msgid ""
+"Our image provides an out-of-the-box Kolibri experience pre-configurated "
+"with a WiFi hotspot and networking. No additional installation steps are "
+"needed once the SD card is inserted and the Pi is booted."
+msgstr ""
+"Nuestra imagen ofrece una experiencia de Kolibri lista para usar, "
+"preconfigurada con un punto de acceso WiFi y la red. No hacen falta más "
+"pasos de instalación una vez insertada la tarjeta SD y arrancada la Pi."
+
+#: ../../install/raspberry_pi.rst:19
+msgid "To use:"
+msgstr "Para usarla:"
+
+#: ../../install/raspberry_pi.rst:21
+msgid ""
+"Download the `Raspberry Pi ZIP file "
+"<https://learningequality.org/download/>`_ for Kolibri **version** "
+"|version-b|, or have it copied to your local drive."
+msgstr ""
+"Descarga el `fichero ZIP de Raspberry Pi "
+"<https://learningequality.org/download/>`_ de Kolibri, **versión** "
+"|version-b|, o cópialo en tu unidad local."
+
+#: ../../install/raspberry_pi.rst:22
+msgid ""
+"Use any of the methods explained in the `official Raspberry Pi user guide"
+" <https://www.raspberrypi.com/documentation/computers/getting-"
+"started.html>`_ to write the image to a SD card."
+msgstr ""
+"Usa cualquiera de los métodos que se explican en la `guía de usuario oficial"
+" de Raspberry Pi "
+"<https://www.raspberrypi.com/documentation/computers/getting-started.html>`_"
+" para grabar la imagen en una tarjeta SD."
+
+#: ../../install/raspberry_pi.rst:23
+msgid "Insert the SD card in the Raspberry Pi."
+msgstr "Inserta la tarjeta SD en la Raspberry Pi."
+
+#: ../../install/raspberry_pi.rst:24
+msgid ""
+"Power on the Raspberry Pi and wait. The process takes less than 5 minutes"
+" in a model 4, but in other models can take longer. You may observe some "
+"``Failure`` messages during this process, which is normal."
+msgstr ""
+"Enciende la Raspberry Pi y espera. El proceso tarda menos de 5 minutos en un"
+" modelo 4, pero en otros modelos puede tardar más. Es posible que veas "
+"algunos mensajes ``Failure`` durante este proceso, lo cual es normal."
+
+#: ../../install/raspberry_pi.rst:26
+msgid ""
+"After installing the image, an ssh server is installed with the user "
+"``pi`` and the password ``kolibrifly``. You should immediately change the"
+" password to ensure that your server is secure."
+msgstr ""
+"Después de instalar la imagen, se instala un servidor ssh con el usuario "
+"``pi`` y la contraseña ``kolibrifly``. Debes cambiar la contraseña de "
+"inmediato para garantizar la seguridad de tu servidor."
+
+#: ../../install/raspberry_pi.rst:28
+msgid ""
+"After following the above steps the Raspberry Pi will provide a WiFi "
+"network named under the ssid ``kolibri`` without any password. The "
+"Kolibri server will be accessible at the URL ``http://10.10.10.10``."
+msgstr ""
+"Después de seguir los pasos anteriores, la Raspberry Pi ofrecerá una red "
+"WiFi con el ssid ``kolibri`` sin contraseña. El servidor Kolibri será "
+"accesible en la URL ``http://10.10.10.10``."
+
+#: ../../install/raspberry_pi.rst:30
+msgid ""
+"By default the server does not have Internet access. To import resources "
+"to Kolibri, either connect a USB drive with exported channels, or connect"
+" the Pi to an internet-connected router using the ethernet cable."
+msgstr ""
+"Por defecto, el servidor no tiene acceso a internet. Para importar recursos "
+"a Kolibri, conecta una unidad USB con canales exportados o conecta la Pi a "
+"un router con acceso a internet mediante un cable ethernet."
+
+#: ../../install/raspberry_pi.rst:33
+msgid ""
+"The installed system contains a full RPi image, with all the software "
+"included in the ``Lite`` version from "
+"https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-"
+"os-32-bit. After login use ``sudo raspi-config`` to customize the "
+"environment, including localization, timezone, etc. if desired."
+msgstr ""
+"El sistema instalado contiene una imagen completa de RPi, con todo el "
+"software incluido en la versión ``Lite`` de "
+"https://www.raspberrypi.org/software/operating-systems/#raspberry-pi-"
+"os-32-bit. Después de iniciar sesión, usa ``sudo raspi-config`` para "
+"personalizar el entorno, incluidos el idioma, la zona horaria, etc., si "
+"quieres."
+
+#: ../../install/raspberry_pi.rst:36
+msgid ""
+"When an ethernet cable with Internet access is connected to the "
+"Raspberry, it will have internet connectivity but won't provide this "
+"connectivity to the devices that are connected to its ``kolibri`` ssid. "
+"These devices will only be able to use the browser with the Kolibri "
+"application at the URL ``http://10.10.10.10``."
+msgstr ""
+"Cuando se conecta a la Raspberry un cable ethernet con acceso a internet, la"
+" Raspberry tendrá conexión a internet, pero no la compartirá con los "
+"dispositivos conectados a su ssid ``kolibri``. Estos dispositivos solo "
+"podrán usar el navegador con la aplicación Kolibri en la URL "
+"``http://10.10.10.10``."
+
+#: ../../install/raspberry_pi.rst:40
+msgid "Debian package"
+msgstr "Paquete Debian"
+
+#: ../../install/raspberry_pi.rst:42
+msgid ""
+"If you already have a running Raspberry Pi set up or if you prefer to set"
+" up manually from an official Pi image, we recommend installing the "
+":ref:`Kolibri Server Debian package <kolibri_server_package>`, which "
+"includes important optimizations such as static content caching and "
+"optimized CPU usage."
+msgstr ""
+"Si ya tienes una Raspberry Pi en funcionamiento, o si prefieres configurarla"
+" manualmente a partir de una imagen oficial de Pi, te recomendamos instalar "
+"el :ref:`paquete Debian de Kolibri Server <kolibri_server_package>`, que "
+"incluye optimizaciones importantes, como la caché de contenido estático y un"
+" uso optimizado de la CPU."
+
+#: ../../install/raspberry_pi.rst:44
+msgid ""
+"Manual configuration of networking and WiFi on the Pi are outside the "
+"scope of these instructions."
+msgstr ""
+"La configuración manual de la red y del WiFi en la Pi queda fuera del "
+"alcance de estas instrucciones."
+
+#: ../../install/system_requirements.rst:4
+msgid "Hardware requirements"
+msgstr "Requisitos de hardware"
+
+#: ../../install/system_requirements.rst:6
+msgid ""
+"To install Kolibri on a device that will act as a :term:`server "
+"<Server>`, check the hardware requirements first, and then follow the "
+"procedure for the operating system on your device."
+msgstr ""
+"Para instalar Kolibri en un dispositivo que actuará como :term:`servidor "
+"<Server>`, comprueba primero los requisitos de hardware y después sigue el "
+"procedimiento correspondiente al sistema operativo de tu dispositivo."
+
+#: ../../install/system_requirements.rst:8
+msgid ""
+"Below you will find general recommendations regarding hardware "
+"requirements to run Kolibri. To read more detailed information and find "
+"out examples of hardware setups that have been implemented by our users, "
+"download the full `Kolibri Hardware Guide <https://learningequality.org/r"
+"/hardware-guide>`_ and examples of `Hardware Configurations for Kolibri "
+"<https://learningequality.org/r/hardware>`_ (PDF documents)."
+msgstr ""
+"A continuación encontrarás recomendaciones generales sobre los requisitos de"
+" hardware para ejecutar Kolibri. Para obtener información más detallada y "
+"ejemplos de configuraciones de hardware que han implementado nuestros "
+"usuarios, descarga la `Guía de hardware de Kolibri "
+"<https://learningequality.org/r/hardware-guide>`_ completa y los ejemplos de"
+" `Configuraciones de hardware para Kolibri "
+"<https://learningequality.org/r/hardware>`_ (documentos PDF)."
+
+#: ../../install/system_requirements.rst:11
+msgid "Servers"
+msgstr "Servidores"
+
+#: ../../install/system_requirements.rst:13
+msgid "Minimum hardware requirements to run Kolibri as a :term:`server <Server>`:"
+msgstr ""
+"Requisitos mínimos de hardware para ejecutar Kolibri como :term:`servidor "
+"<Server>`:"
+
+#: ../../install/system_requirements.rst:15
+msgid "RAM: 1 GB recommended on Linux, 2GB or more on Windows devices"
+msgstr "RAM: se recomienda 1 GB en Linux y 2 GB o más en dispositivos Windows"
+
+#: ../../install/system_requirements.rst:16
+msgid "Intel Core 3 CPU with 1 GHz recommended"
+msgstr "Se recomienda una CPU Intel Core 3 de 1 GHz"
+
+#: ../../install/system_requirements.rst:17
+msgid ""
+"Hard drive space depends on the size of the channels you intend to import"
+" from `Kolibri Studio <https://studio.learningequality.org/>`_ or a local"
+" storage device."
+msgstr ""
+"El espacio en el disco duro depende del tamaño de los canales que quieras "
+"importar desde `Kolibri Studio <https://studio.learningequality.org/>`_ o "
+"desde un dispositivo de almacenamiento local."
+
+#: ../../install/system_requirements.rst:19
+msgid ""
+"If you have a facility with less than 30 computers, a device as simple as"
+" a `Raspberry Pi <https://www.raspberrypi.org/>`_ is known to work fine "
+"as a server."
+msgstr ""
+"Si tu centro educativo tiene menos de 30 ordenadores, sabemos de casos que "
+"un dispositivo tan sencillo como una `Raspberry Pi "
+"<https://www.raspberrypi.org/>`_ funciona bien como servidor."
+
+#: ../../install/system_requirements.rst:22
+msgid "Clients"
+msgstr "Clientes"
+
+#: ../../install/system_requirements.rst:24
+msgid ""
+"Very old desktops and very low-power computers can be used as "
+":term:`client <Client>` devices to access Kolibri. For instance, some "
+"implementations are known to use first-gen Raspberry Pi as desktop "
+"computers."
+msgstr ""
+"Se pueden usar ordenadores de sobremesa muy antiguos y ordenadores de muy "
+"bajo consumo como dispositivos :term:`cliente <Client>` para acceder a "
+"Kolibri. Por ejemplo, sabemos que algunas implementaciones usan Raspberry Pi"
+" de primera generación como ordenadores de sobremesa."
+
+#: ../../install/system_requirements.rst:26
+msgid ""
+"It is always a good idea to do a practical test, but when you want to "
+"implement Kolibri, usually it's not necessary to scale your hardware. The"
+" main requirement is that your system needs a video card and driver that "
+"can play the videos."
+msgstr ""
+"Siempre es buena idea hacer una prueba práctica, pero cuando quieres "
+"implementar Kolibri, normalmente no es necesario ampliar el hardware. El "
+"requisito principal es que el sistema tenga una tarjeta de vídeo y un "
+"controlador que puedan reproducir los vídeos."
+
+#: ../../install/system_requirements.rst:29
+msgid "Android app"
+msgstr "Aplicación Android"
+
+#: ../../install/system_requirements.rst:31
+msgid ""
+"Kolibri Android app has been tested on devices with the Android version 8"
+" and higher."
+msgstr ""
+"La aplicación Kolibri para Android se ha probado en dispositivos con la "
+"versión 8 de Android o superior."
+
+#: ../../install/system_requirements.rst:33
+msgid ""
+"If you are using the app in the :term:`On my own` modality, keep in mind "
+"that the storage occupied by Kolibri channels will depend on the amount "
+"and type of resources you decide to import."
+msgstr ""
+"Si usas la aplicación en la modalidad :term:`Por mi cuenta <On my own>`, ten"
+" en cuenta que el almacenamiento que ocupen los canales de Kolibri dependerá"
+" de la cantidad y el tipo de recursos que decidas importar."
+
+#: ../../install/ubuntu-debian.rst:4
+msgid "Debian/Ubuntu"
+msgstr "Debian/Ubuntu"
+
+#: ../../install/ubuntu-debian.rst:9
+msgid ""
+"Debian 11 (\"Bullseye\"), Ubuntu 20.04+ and up - anything that's *not* "
+"end-of-life. Ubuntu-based distributions have a number of flavors, for "
+"instance Xubuntu and Mint."
+msgstr ""
+"Debian 11 (\"Bullseye\"), Ubuntu 20.04 o posterior: cualquier versión que "
+"*no* haya llegado al final de su vida útil. Las distribuciones basadas en "
+"Ubuntu tienen varias variantes, por ejemplo Xubuntu y Mint."
+
+#: ../../install/ubuntu-debian.rst:15
+msgid "Install from PPA repository"
+msgstr "Instalar desde el repositorio PPA"
+
+#: ../../install/ubuntu-debian.rst:17
+msgid ""
+"**In Debian 12 and Ubuntu 22.04** use the following commands in `Terminal"
+" <https://ubuntu.com/os/docs/latest/tutorial/learn-the-command-line/the-"
+"linux-command-line-for-beginners/>`_ to add the PPA and install Kolibri:"
+msgstr ""
+"**En Debian 12 y Ubuntu 22.04**, usa los siguientes comandos en el `Terminal"
+" <https://ubuntu.com/os/docs/latest/tutorial/learn-the-command-line/the-"
+"linux-command-line-for-beginners/>`_ para añadir el PPA e instalar Kolibri:"
+
+#: ../../install/ubuntu-debian.rst:30
+msgid ""
+"**In Ubuntu-based distributions prior to 22.04**, use the following "
+"commands:"
+msgstr ""
+"**En distribuciones basadas en Ubuntu anteriores a la 22.04**, usa los "
+"siguientes comandos:"
+
+#: ../../install/ubuntu-debian.rst:38
+msgid "**In Debian-based distributions prior to 12**, use the following commands:"
+msgstr ""
+"**En distribuciones basadas en Debian anteriores a la 12**, usa los "
+"siguientes comandos:"
+
+#: ../../install/ubuntu-debian.rst:49 ../../install/ubuntu-debian.rst:190
+msgid ""
+"Debian 13 (aka Trixie) has started enforcing certain constraints on PPA "
+"keys that Launchpad is not conforming to yet, and as a result we had to "
+"make a separate PPA for Debian 13 and upwards for now. Folow these steps:"
+msgstr ""
+"Debian 13 (conocido como Trixie) ha empezado a aplicar ciertas restricciones"
+" sobre las claves de los PPA que Launchpad todavía no cumple, por lo que, de"
+" momento, hemos tenido que crear un PPA independiente para Debian 13 y "
+"versiones posteriores. Sigue estos pasos:"
+
+#: ../../install/ubuntu-debian.rst:62
+msgid "From the command line: ``sudo apt-get remove kolibri``."
+msgstr "Desde la línea de comandos: ``sudo apt-get remove kolibri``."
+
+#: ../../install/ubuntu-debian.rst:64 ../../install/ubuntu-debian.rst:105
+msgid ""
+"To remove all the user data and the downloaded channels, delete the "
+"``~/.kolibri`` folder (go to **Device > Info** to find the exact location"
+" of the folder on your system). If you install Kolibri again, you will "
+"have to go through the :ref:`Initial Setup <setup_initial>` steps from "
+"the beginning."
+msgstr ""
+"Para eliminar todos los datos de usuario y los canales descargados, borra la"
+" carpeta ``~/.kolibri`` (ve a **Dispositivo > Información** para encontrar "
+"la ubicación exacta de la carpeta en tu sistema). Si vuelves a instalar "
+"Kolibri, tendrás que repetir desde el principio los pasos de la "
+":ref:`configuración inicial <setup_initial>`."
+
+#: ../../install/ubuntu-debian.rst:71 ../../install/ubuntu-debian.rst:111
+msgid ""
+"When you use the PPA installation method, upgrades to newer versions will"
+" be automatic, provided there is internet access available."
+msgstr ""
+"Si usas el método de instalación mediante PPA, las actualizaciones a "
+"versiones más recientes serán automáticas, siempre que haya acceso a "
+"internet."
+
+#: ../../install/ubuntu-debian.rst:77
+msgid "Install from a .deb file"
+msgstr "Instalar desde un fichero .deb"
+
+#: ../../install/ubuntu-debian.rst:79
+msgid ""
+"The advantages of downloading a ``.deb`` file is the portability: you can"
+" copy the file from device to device and install Kolibri without internet"
+" access."
+msgstr ""
+"La ventaja de descargar un fichero ``.deb`` es la portabilidad: puedes "
+"copiar el fichero de un dispositivo a otro e instalar Kolibri sin acceso a "
+"internet."
+
+#: ../../install/ubuntu-debian.rst:81
+msgid ""
+"Download the latest `.deb installer "
+"<https://learningequality.org/download/>`_ for Kolibri **version** "
+"|version-b|, or have it copied to your local drive."
+msgstr ""
+"Descarga el último `instalador .deb "
+"<https://learningequality.org/download/>`_ de Kolibri, **versión** "
+"|version-b|, o cópialo en tu unidad local."
+
+#: ../../install/ubuntu-debian.rst:82
+msgid "Run this command from the location where you downloaded the ``DEB`` file:"
+msgstr ""
+"Ejecuta este comando desde la ubicación donde has descargado el fichero "
+"``DEB``:"
+
+#: ../../install/ubuntu-debian.rst:88
+msgid "Wait for the installation to finish and run this command to start Kolibri:"
+msgstr ""
+"Espera a que termine la instalación y ejecuta este comando para iniciar "
+"Kolibri:"
+
+#: ../../install/ubuntu-debian.rst:94
+msgid ""
+"If you choose to install Kolibri as a system service, you will not need "
+"to start it manually."
+msgstr ""
+"Si decides instalar Kolibri como servicio del sistema, no tendrás que "
+"iniciarlo manualmente."
+
+#: ../../install/ubuntu-debian.rst:102
+msgid "Open **Software** on Ubuntu and locate the Kolibri. Press **Remove**."
+msgstr "Abre **Software** en Ubuntu y busca Kolibri. Pulsa **Desinstalar**."
+
+#: ../../install/ubuntu-debian.rst:103
+msgid "Or from the command line: ``sudo apt-get remove kolibri``."
+msgstr "O desde la línea de comandos: ``sudo apt-get remove kolibri``."
+
+#: ../../install/ubuntu-debian.rst:113
+msgid ""
+"To upgrade Kolibri on a Debian device without internet access, bring the "
+"updated ``.deb`` file and follow the same steps as in :ref:`lin_deb`."
+msgstr ""
+"Para actualizar Kolibri en un dispositivo Debian sin acceso a internet, "
+"lleva el fichero ``.deb`` actualizado y sigue los mismos pasos que en "
+":ref:`lin_deb`."
+
+#: ../../install/ubuntu-debian.rst:119
+msgid "Changing the owner of Kolibri system service"
+msgstr "Cambiar el propietario del servicio del sistema de Kolibri"
+
+#: ../../install/ubuntu-debian.rst:121
+msgid ""
+"The *system service* is the script that runs Kolibri in the background "
+"when your system boots on Debian-based distributions."
+msgstr ""
+"El *servicio del sistema* es el script que ejecuta Kolibri en segundo plano "
+"cuando se inicia el sistema en las distribuciones basadas en Debian."
+
+#: ../../install/ubuntu-debian.rst:123
+msgid ""
+"You may need to change the system service to run with the permissions of "
+"a different user account. Prior to v0.10, ``kolibri`` user account was "
+"the owner of the system service, while from v0.10 and later, desktop "
+"user's account is preferred, in order for Kolibri to access the local USB"
+" storage."
+msgstr ""
+"Puede que necesites cambiar el servicio del sistema para que se ejecute con "
+"los permisos de otra cuenta de usuario. Antes de la v0.10, la cuenta de "
+"usuario ``kolibri`` era la propietaria del servicio del sistema; a partir de"
+" la v0.10 se establece la cuenta del usuario de escritorio como propietaria,"
+" para que Kolibri pueda acceder al almacenamiento USB local."
+
+#: ../../install/ubuntu-debian.rst:125
+msgid ""
+"To change the system service owner, you need to change the configuration "
+"of the system service, move the ``.kolibri`` data folder (containing "
+"channels, databases etc.), and assign owner permissions to the new user. "
+"Follow these steps."
+msgstr ""
+"Para cambiar el propietario del servicio del sistema, tienes que cambiar la "
+"configuración del servicio, mover la carpeta de datos ``.kolibri`` (que "
+"contiene los canales, las bases de datos, etc.) y asignar permisos de "
+"propietario al nuevo usuario. Sigue estos pasos."
+
+#: ../../install/ubuntu-debian.rst:128
+msgid "Stop Kolibri."
+msgstr "Detén Kolibri."
+
+#: ../../install/ubuntu-debian.rst:135
+msgid "Move data to your desktop user."
+msgstr "Mueve los datos a tu usuario de escritorio."
+
+#: ../../install/ubuntu-debian.rst:142
+msgid "Change ownership."
+msgstr "Cambia la propiedad."
+
+#: ../../install/ubuntu-debian.rst:149
+msgid "Change the username configuration."
+msgstr "Cambia la configuración del nombre de usuario."
+
+#: ../../install/ubuntu-debian.rst:155
+msgid "Start Kolibri again."
+msgstr "Vuelve a iniciar Kolibri."
+
+#: ../../install/ubuntu-debian.rst:162
+msgid ""
+"Replace the ``$USER`` in commands above with the name of the user you "
+"wish to be the new Kolibri system service owner."
+msgstr ""
+"Sustituye ``$USER`` en los comandos anteriores por el nombre del usuario que"
+" quieres que sea el nuevo propietario del servicio del sistema de Kolibri."
+
+#: ../../install/ubuntu-debian.rst:167
+msgid "Higher performance with the ``kolibri-server`` package"
+msgstr "Mayor rendimiento con el paquete ``kolibri-server``"
+
+#: ../../install/ubuntu-debian.rst:169
+msgid ""
+"We have of a higher-performance wrapper around the ``kolibri`` package "
+"for Ubuntu and Debian systems called ``kolibri-server``."
+msgstr ""
+"Disponemos de una versión de mayor rendimiento para el paquete ``kolibri`` "
+"en sistemas Ubuntu y Debian, llamado ``kolibri-server``."
+
+#: ../../install/ubuntu-debian.rst:171
+msgid ""
+"``kolibri-server`` has some specific features like **static content "
+"cache** and **optimized usage of the CPU processing power** in multi core"
+" devices. For example, a *Raspberry Pi 3+* device has 4 CPU cores, and "
+"with ``kolibri-server`` it will likely be able to serve 2-3 times more "
+"client devices compared to base Kolibri. Find out more details in the "
+"`package repository <https://github.com/learningequality/kolibri-"
+"server>`_."
+msgstr ""
+"``kolibri-server`` tiene algunas funciones específicas, como el **caché de "
+"contenido estático** y el **uso optimizado de la capacidad de procesamiento "
+"de la CPU** en dispositivos multinúcleo. Por ejemplo, un dispositivo "
+"*Raspberry Pi 3+* tiene 4 núcleos de CPU y, con ``kolibri-server``, "
+"probablemente podrá dar servicio a 2-3 veces más dispositivos cliente que "
+"Kolibri base. Encontrarás más detalles en el `repositorio del paquete "
+"<https://github.com/learningequality/kolibri-server>`_."
+
+#: ../../install/ubuntu-debian.rst:173
+msgid ""
+"Keep in mind that the ``kolibri-server`` system performance will depend "
+"not only on server device features, but also on local WiFi access point "
+"characteristics."
+msgstr ""
+"Ten en cuenta que el rendimiento del sistema ``kolibri-server`` dependerá no"
+" solo de las características del dispositivo servidor, sino también de las "
+"del punto de acceso WiFi local."
+
+#: ../../install/ubuntu-debian.rst:176
+msgid "To install ``kolibri-server`` follow these steps."
+msgstr "Para instalar ``kolibri-server``, sigue estos pasos."
+
+#: ../../install/ubuntu-debian.rst:178
+msgid "Run these commands in the Terminal:"
+msgstr "Ejecuta estos comandos en el Terminal:"
+
+#: ../../install/ubuntu-debian.rst:186
+msgid ""
+"During the installation you will be offered the option to choose the port"
+" (8000, 80 or leave the default 8080)."
+msgstr ""
+"Durante la instalación se te ofrecerá la opción de elegir el puerto (8000, "
+"80 o dejar el 8080 predeterminado)."
+
+#: ../../install/ubuntu-debian.rst:188
+msgid "Restart the system."
+msgstr "Reinicia el sistema."
+
+#: ../../install/windows.rst:4
+msgid "Windows"
+msgstr "Windows"
+
+#: ../../install/windows.rst:9
+msgid "Supported: Windows 7, 8.1, 10 and 11, with Edge, Chrome or Firefox."
+msgstr "Compatibles: Windows 7, 8.1, 10 y 11, con Edge, Chrome o Firefox."
+
+#: ../../install/windows.rst:10
+msgid ""
+"**Not supported:** Windows XP cannot be used to install Kolibri server, "
+"but could potentially work as a client device if the browsers are `as up-"
+"to-date as possible <https://support.mozilla.org/en-"
+"US/questions/1173904>`_."
+msgstr ""
+"**No compatible:** Windows XP no se puede usar para instalar el servidor "
+"Kolibri, pero podría funcionar como dispositivo cliente si los navegadores "
+"están `lo más actualizados posible <https://support.mozilla.org/en-"
+"US/questions/1173904>`_."
+
+#: ../../install/windows.rst:16
+msgid ""
+"Download the `Windows installer "
+"<https://learningequality.org/download/>`_ for Kolibri **version** "
+"|version-b|."
+msgstr ""
+"Descarga el `instalador para Windows "
+"<https://learningequality.org/download/>`_ de Kolibri, **versión** "
+"|version-b|."
+
+#: ../../install/windows.rst:17
+msgid ""
+"Double-click the downloaded ``.exe`` file, and confirm the Windows "
+"permission prompt to run the installer as administrator."
+msgstr ""
+"Haz doble clic en el fichero ``.exe`` descargado y confirma el aviso de "
+"permisos de Windows para ejecutar el instalador como administrador."
+
+#: ../../install/windows.rst:18
+msgid "Select the language for the installation."
+msgstr "Selecciona el idioma de la instalación."
+
+#: ../../install/windows.rst:19
+msgid ""
+"Follow the instructions in the Kolibri installation setup wizard. In the "
+"**Installation Type** and **Additional icons** options you can choose:"
+msgstr ""
+"Sigue las instrucciones del asistente de instalación de Kolibri. En las "
+"opciones **Tipo de instalación** e **Iconos adicionales** puedes elegir:"
+
+#: ../../install/windows.rst:21
+msgid ""
+"**Run Kolibri automatically when the computer starts**, to install "
+"Kolibri as a service that starts with Windows, for all the users of the "
+"computer. You can change this later in the :ref:`Kolibri taskbar options "
+"<access_win>`."
+msgstr ""
+"**Ejecutar Kolibri automáticamente cuando el ordenador se inicie**, para "
+"instalar Kolibri como un servicio que se inicia con Windows, para todas las "
+"personas que usan el ordenador. Puedes cambiarlo más adelante en las "
+":ref:`opciones de Kolibri en la barra de tareas <access_win>`."
+
+#: ../../install/windows.rst:22
+msgid "**Create a desktop icon**."
+msgstr "**Crear icono en el escritorio**."
+
+#: ../../install/windows.rst:24
+msgid ""
+"Click :guilabel:`Install` and wait until the installation finishes. Keep "
+"the **Launch Kolibri** option checked on the last page of the wizard."
+msgstr ""
+"Haz clic en :guilabel:`Instalar` y espera a que termine la instalación. "
+"Mantén marcada la opción **Iniciar Kolibri** en la última página del "
+"asistente."
+
+#: ../../install/windows.rst:25
+msgid ""
+"Kolibri will start and open in its own app window. This may take a "
+"moment, so please be patient."
+msgstr ""
+"Kolibri se iniciará y se abrirá en su propia ventana de aplicación. Esto "
+"puede tardar un momento, así que ten paciencia."
+
+#: ../../install/windows.rst:26
+msgid "Proceed with the :ref:`setup_initial` of your facility."
+msgstr "Continúa con la :ref:`setup_initial` de tu centro educativo."
+
+#: ../../install/windows.rst:28
+msgid ""
+"Windows firewall may prompt you to allow Kolibri to run. Click **Allow "
+"access** to accept and proceed."
+msgstr ""
+"Es posible que el cortafuegos de Windows te pida permiso para que Kolibri se"
+" ejecute. Haz clic en **Permitir acceso** para aceptar y continuar."
+
+#: ../../install/windows.rst
+msgid ""
+"Windows security alert window that opens when Windows firewall needs your"
+" permission to allow the Kolibri app (kolibriapp.exe) to communicate on "
+"private networks."
+msgstr ""
+"Ventana de alerta de seguridad de Windows que se abre cuando el cortafuegos "
+"de Windows necesita tu permiso para que la aplicación Kolibri "
+"(kolibriapp.exe) se comunique en redes privadas."
+
+#: ../../install/windows.rst:33
+msgid "Allow the Kolibri app to communicate on private networks."
+msgstr "Permite que la aplicación Kolibri se comunique en redes privadas."
+
+#: ../../install/windows.rst:35
+msgid ""
+"If an older version of Kolibri is already installed on the computer, the "
+"installer will ask if you want to upgrade it. If you run the installer "
+"for the same version, it will ask if you want to repair the installation "
+"by reinstalling it."
+msgstr ""
+"Si ya hay una versión anterior de Kolibri instalada en el ordenador, el "
+"instalador preguntará si quieres actualizarla. Si ejecutas el instalador de "
+"la misma versión, preguntará si quieres reparar la instalación "
+"reinstalándola."
+
+#: ../../install/windows.rst:41
+msgid "Open the Windows Control Panel."
+msgstr "Abre el Panel de control de Windows."
+
+#: ../../install/windows.rst:42
+msgid "Select **Programs and Features** option."
+msgstr "Selecciona la opción **Programas y características**."
+
+#: ../../install/windows.rst:43
+msgid "Select Kolibri from the list of programs."
+msgstr "Selecciona Kolibri en la lista de programas."
+
+#: ../../install/windows.rst:44
+msgid "Click the button :guilabel:`Uninstall/Change` and follow the instructions."
+msgstr ""
+"Haz clic en el botón :guilabel:`Desinstalar o cambiar` y sigue las "
+"instrucciones."
+
+#: ../../install/windows.rst:46
+msgid ""
+"At the end of the uninstallation, Kolibri asks if you want to completely "
+"remove all the user data: downloaded content, user accounts and progress."
+" This cannot be undone. If you remove the data and install Kolibri again,"
+" you will have to go through the :ref:`Initial Setup <setup_initial>` "
+"steps from the beginning."
+msgstr ""
+"Al final de la desinstalación, Kolibri preguntará si quieres eliminar por "
+"completo todos los datos de usuario: contenido descargado, cuentas de "
+"usuario y progreso. Esta acción no se puede deshacer. Si eliminas los datos "
+"y vuelves a instalar Kolibri, tendrás que repetir desde el principio los "
+"pasos de la :ref:`configuración inicial <setup_initial>`."
+
+#: ../../install/windows.rst:56
+msgid ""
+"Download the new version of Kolibri `Windows installer "
+"<https://learningequality.org/download/>`_."
+msgstr ""
+"Descarga la nueva versión del `instalador para Windows "
+"<https://learningequality.org/download/>`_ de Kolibri."
+
+#: ../../install/windows.rst:57
+msgid "Double-click the downloaded ``.exe`` file."
+msgstr "Haz doble clic en el fichero ``.exe`` descargado."
+
+#: ../../install/windows.rst:58
+msgid "Follow the instructions in the installation wizard window."
+msgstr "Sigue las instrucciones de la ventana del asistente de instalación."
+
+#: ../../install/windows.rst:59
+msgid ""
+"Once the installation of the upgrade is finished, Kolibri will auto-start"
+" and open in its own app window."
+msgstr ""
+"Cuando termine la instalación de la actualización, Kolibri se iniciará "
+"automáticamente y se abrirá en su propia ventana de aplicación."
+
+#~ msgid ""
+#~ "Kolibri Android App runs as a "
+#~ "standalone app on phone and tablet "
+#~ "mobile devices. It has similar features"
+#~ " and functionalities as Kolibri installed"
+#~ " on desktop and laptop devices, but"
+#~ " you must keep in mind its "
+#~ "limitations, especially regarding the storage"
+#~ " capacity and the amount of channels"
+#~ " and resources you will be able "
+#~ "to import in your Android device."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You will need Internet access or a"
+#~ " data plan on your mobile device "
+#~ "to download Kolibri Android App and "
+#~ "import learning resources, but no "
+#~ "Internet or data is required thereafter"
+#~ " to use the Kolibri Android App."
+#~ msgstr ""
+
+#~ msgid "Android version 5.0 and higher."
+#~ msgstr ""
+
+#~ msgid "App: 60MB"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Storage occupied by Kolibri channels "
+#~ "will depend on the amount and type"
+#~ " of resources you decide to import."
+#~ " Video resources will in general "
+#~ "occupy much more storage space and "
+#~ "take longer to import compared to "
+#~ "exercises and resources in HTML format."
+#~ " Check the **Settings > Storage** on"
+#~ " your device to see how much "
+#~ "internal space you have available to "
+#~ "import on your device."
+#~ msgstr ""
+
+#~ msgid "Proceed with the :ref:`setting up your Kolibri app <setup_initial>`."
+#~ msgstr ""
+
+#~ msgid "Access Kolibri on Android"
+#~ msgstr ""
+
+#~ msgid "**TO-DO**"
+#~ msgstr ""
+
+#~ msgid "WhatsApp Integration"
+#~ msgstr ""
+
+#~ msgid "Challenges and limitations"
+#~ msgstr ""
+
+#~ msgid "Battery usage"
+#~ msgstr ""
+
+#~ msgid "Storage"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "When selecting resources to import to"
+#~ " your Android device keep in mind "
+#~ "2 things: * Available storage space. "
+#~ "Do frequent checks in Settings > "
+#~ "Storage on your device to see how"
+#~ " much internal space is available to"
+#~ " import. * Data consumption. If you"
+#~ " need to restrict the usage of "
+#~ "your mobile data plan, find an "
+#~ "Internet access point or a WiFi "
+#~ "network that you can use while "
+#~ "importing channels."
+#~ msgstr ""
+
+#~ msgid "App as a server"
+#~ msgstr ""
+
+#~ msgid "Limited support for background activity"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You cannot rely on Kolibri to stay"
+#~ " \"awake\" if you do not see it"
+#~ " on the screen.The safest way to "
+#~ "make sure that long running tasks "
+#~ "complete is to ensure that the "
+#~ "application stays open and the screen"
+#~ " stays on during use. For example,"
+#~ " you may have to disable **sleep**"
+#~ " settings when downloading large channels,"
+#~ " and keep the device connected to "
+#~ "power outlet."
+#~ msgstr ""
+
+#~ msgid "Access to SD card"
+#~ msgstr ""
+
+#~ msgid "Not available:"
+#~ msgstr ""
+
+#~ msgid "Downloading single resources"
+#~ msgstr ""
+
+#~ msgid "CSV import/export (users and data)"
+#~ msgstr ""
+
+#~ msgid "Choose your preferred method of installation:"
+#~ msgstr ""
+
+#~ msgid "Read our tutorials to learn about some advanced options:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "If you plan to use Kolibri at "
+#~ "home or for supplemental learning "
+#~ "outside any facility, use **Quick "
+#~ "start**"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "If you are installing Kolibri to "
+#~ "be used by many learners at formal"
+#~ " facilities like schools, or non-"
+#~ "formal like libraries or community "
+#~ "centers, use **Advanced setup**."
+#~ msgstr ""
+
+#~ msgid "Quick start"
+#~ msgstr ""
+
+#~ msgid "**Select the Quick start** setup option."
+#~ msgstr ""
+
+#~ msgid "Select Quick start for personal or home use of Kolibri."
+#~ msgstr ""
+
+#~ msgid "Select the username and password for the super admin."
+#~ msgstr ""
+
+#~ msgid "Advanced setup"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Here are definitions of concepts "
+#~ "necessary to understand the available "
+#~ "options in the *Advanced setup* of "
+#~ "Kolibri."
+#~ msgstr ""
+
+#~ msgid "Facility"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "A facility in Kolibri connects a "
+#~ "set of user accounts, classes, and "
+#~ "associated data such as assignments and"
+#~ " learner progress. The same facility "
+#~ "can be shared across multiple devices,"
+#~ " and there can also be multiple "
+#~ "facilities on a single device. A "
+#~ "facility could represent physical schools, "
+#~ "temporary learning hubs, organizations "
+#~ "distributing devices across multiple "
+#~ "locations, parent or family programs, "
+#~ "and other types of learning environments"
+#~ " featuring continuity between learners' "
+#~ "activities."
+#~ msgstr ""
+
+#~ msgid "Device"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The physical or virtual machine that "
+#~ "has the Kolibri server installed on "
+#~ "it. Kolibri server device will minimally"
+#~ " include a processor, storage, and "
+#~ "memory. It may also include a "
+#~ "screen, a network connection, a battery,"
+#~ " etc. Common examples of server "
+#~ "devices are: a desktop or laptop "
+#~ "computer; a rack-mounted server; a "
+#~ "Raspberry Pi; a virtual machine running"
+#~ " in the cloud."
+#~ msgstr ""
+
+#~ msgid "**Full device**"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "A device that is a fully-featured"
+#~ " Kolibri server and can be used "
+#~ "by admins, coaches and learners. A "
+#~ "full device enables access to all "
+#~ "learner, coach and admin features."
+#~ msgstr ""
+
+#~ msgid "**Learn-only device**"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Unlike a 'full device', a 'learn-"
+#~ "only device' will have available only"
+#~ " the features for learners. Coaches "
+#~ "and admins can sign in but will"
+#~ " only see the *Learn* page. Learn-"
+#~ "only devices also include automated data"
+#~ " syncing functionality."
+#~ msgstr ""
+
+#~ msgid "Sync"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Syncing is the process of synchronizing"
+#~ " facility data (learners, groups, classes,"
+#~ " learner progress, assignments) between "
+#~ "devices that have the same facility. "
+#~ "The facility is created once on a"
+#~ " full device, and subsequently imported "
+#~ "to other devices. Facility data can "
+#~ "afterwards be synced between devices as"
+#~ " long as they are on the same"
+#~ " local network."
+#~ msgstr ""
+
+#~ msgid "**Select the default language for Kolibri.**"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Select the Advanced setup** option, "
+#~ "recommended for schools, educational programs,"
+#~ " organizations, or other group learning "
+#~ "settings that will share Kolibri."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Select Advanced setup for use of "
+#~ "Kolibri in group learning environments."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Select the name of the device** "
+#~ "on which Kolibri server will be "
+#~ "running from. Choose a meaningful and"
+#~ " recognizable name because it will "
+#~ "help you identify it during syncing "
+#~ "and importing processes later on. If "
+#~ "many devices are connected to your "
+#~ "local network at the same time, "
+#~ "the device where the Kolibri server "
+#~ "is running must be easily recognizable"
+#~ " for users on other devices who "
+#~ "need to sync with it."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Select a facility setup for this "
+#~ "device**. If you want to set up"
+#~ " a full device, you can create "
+#~ "a new facility, or import it from"
+#~ " another device in your local "
+#~ "network. To import only one or "
+#~ "more learner accounts, select the "
+#~ "learn-only device."
+#~ msgstr ""
+
+#~ msgid "Select the how do you want to set up a facility for the device."
+#~ msgstr ""
+
+#~ msgid "Create a new facility"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Type of facility**. When you create"
+#~ " a new facility you can choose "
+#~ "between **Non-formal** (libraries, orphanages,"
+#~ " correctional facilities, youth centers, "
+#~ "computer labs and similar), or a "
+#~ "**Formal** type of facility (schools and"
+#~ " other formal learning contexts)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Select what type of learning environment"
+#~ " is your facility and give it a"
+#~ " name."
+#~ msgstr ""
+
+#~ msgid "**Guest access**."
+#~ msgstr ""
+
+#~ msgid "Select if learners must type in their passwords to sign in on Kolibri."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Responsibilities of the administrator**. "
+#~ "When you are setting up a Kolibri"
+#~ " facility you need to take into "
+#~ "consideration the relevant privacy laws "
+#~ "and regulations. As **super admin**, you"
+#~ " or someone you delegate, will be "
+#~ "responsible for protecting and managing "
+#~ "the user accounts and personal "
+#~ "information stored on the device. Review"
+#~ " the data usage and privacy statement"
+#~ " before finishing the facility setup."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Once you finish the initial setup, "
+#~ "proceed to :ref:`import some learning "
+#~ "resources <manage_resources_ref>`, and :ref:`create"
+#~ " users <manage_users_ref>` (if you chose"
+#~ " the Admin-managed facility setup). "
+#~ "Make sure to check how to "
+#~ ":ref:`configure other computers <access_LAN>` "
+#~ "in the network to access Kolibri."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Select the **Import all data from "
+#~ "an existing facility** option in the "
+#~ "**Select a facility setup for this "
+#~ "device** step."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Any device that has Kolibri running "
+#~ "in the local network should appear "
+#~ "in the **Select network address** "
+#~ "window. Read more on how set up"
+#~ " a local network in the `Kolibri "
+#~ "Hardware Guide <https://learningequality.org/r"
+#~ "/hardware-guide>`_."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Select the network address of the "
+#~ "device from which you want to "
+#~ "import a facility."
+#~ msgstr ""
+
+#~ msgid "Manually add the network address of the device."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**Select facility**. If there are "
+#~ "several facilities on the device, select"
+#~ " the one you want to import and"
+#~ " provide the administrative credentials."
+#~ msgstr ""
+
+#~ msgid "Select the facility you want to import and provide credentials."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You must have the credentials (username"
+#~ " and password) for either the "
+#~ "**facility admin** of the facility you"
+#~ " want to import, or for the "
+#~ "**super admin** of the device you "
+#~ "are importing from."
+#~ msgstr ""
+
+#~ msgid "Facility successfully imported onto your device."
+#~ msgstr ""
+
+#~ msgid "Select the super admin account."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Captions for the video are available "
+#~ "in English, French, Swahili, Arabic, "
+#~ "Hindi, Marathi and Brazilian Portuguese."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Select the **Import one or more "
+#~ "user accounts from an existing "
+#~ "facility** option in the **Select a "
+#~ "facility setup for this device** step."
+#~ msgstr ""
+
+#~ msgid "Provide credentials to import learner account."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Wait for the learner data to load"
+#~ " on your device. It may take "
+#~ "some time, so please be patient. "
+#~ "When you see the confirmation that "
+#~ "the process is completed, you can "
+#~ "choose to import another learner account"
+#~ " on the same device. Otherwise, click"
+#~ " the :guilabel:`Continue` button."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Once you finish the initial setup, "
+#~ "proceed to :ref:`import some learning "
+#~ "resources <manage_resources_ref>`."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "After you close the welcoming message,"
+#~ " you will be able to import "
+#~ "content from the same device from "
+#~ "which you just imported the facility."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You can use the same device from"
+#~ " which you imported the facility also"
+#~ " to import content."
+#~ msgstr ""
+
+#~ msgid "Download the .dmg installer for Kolibri **version** |version-b|."
+#~ msgstr ""
+
+#~ msgid "Provisioning many servers"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "This tutorial will help you to "
+#~ "prepare for the Kolibri implementation "
+#~ "where you need to install and "
+#~ "provision several Kolibri server devices "
+#~ "with the same channels."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Provisioning multiple servers with software"
+#~ " and channels is **going to take "
+#~ "some time** regardless of the chosen "
+#~ "procedure."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You will need an **active Internet "
+#~ "connection only to preload channels on"
+#~ " the first server device**. Provisioning"
+#~ " the rest of the servers can be"
+#~ " accomplished offline, or just within "
+#~ "the working local network."
+#~ msgstr ""
+
+#~ msgid "Required hardware"
+#~ msgstr ""
+
+#~ msgid "Laptops and/or other devices to host Kolibri servers."
+#~ msgstr ""
+
+#~ msgid "For provisioning you have the option to use:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Fast USB 3 external drive(s). USB "
+#~ "2 can work too, but we recommend"
+#~ " using more than one USB 3 "
+#~ "drives for fastest results."
+#~ msgstr ""
+
+#~ msgid "**OR**"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Working LAN (cabled is preferable to "
+#~ "wireless, and ideally via a router "
+#~ "that supports Gigabit ethernet)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Active Internet connection to download "
+#~ "the installer and preload channels on"
+#~ " the first (“main”) server."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "We recommend you install and preload "
+#~ "channels on one server (referring to "
+#~ "it as the *main* for the purpose"
+#~ " of this procedure), and then copy"
+#~ " the required folder structure to the"
+#~ " rest of the devices."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Copying the folders with channels from"
+#~ " the main server hard drive to "
+#~ "others via the USB 3 external "
+#~ "drive might be faster, but copying "
+#~ "via the cabled LAN connection may "
+#~ "be done in parallel (from main to"
+#~ " several others at the same time)."
+#~ " You can combine these two options"
+#~ " for the fastest results, if you "
+#~ "have access to both cabled LAN and"
+#~ " the USB external drives."
+#~ msgstr ""
+
+#~ msgid "Provision the main server"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Install Kolibri on the main server "
+#~ "by following the steps for your "
+#~ ":ref:`chosen platform <install>`."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Proceed with the :ref:`setup_initial` of "
+#~ "the facility on the main server."
+#~ msgstr ""
+
+#~ msgid ""
+#~ ":ref:`Import the desired channels "
+#~ "<import_studio>` to preload it on the"
+#~ " main server."
+#~ msgstr ""
+
+#~ msgid "Kolibri folder structure"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "At this point you have the main"
+#~ " server set-up and preloaded with "
+#~ "channels. Before you proceed to copy "
+#~ "the channels and the database to "
+#~ "the rest of the server devices, "
+#~ "let’s get familiar with the Kolibri "
+#~ "folder structure."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "On Windows, the main server database "
+#~ "and all the files related to the"
+#~ " channels are stored in the folder"
+#~ " named ``.kolibri``, located in "
+#~ "``C:/Users/<username>/.kolibri/`` (if your main "
+#~ "hard drive is ``C:``)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "``<username>`` refers to the user on "
+#~ "your operating system that installed "
+#~ "Kolibri as explained above. In the "
+#~ "image below for example, you can "
+#~ "see that the user who installed "
+#~ "Kolibri is called **IEUser**."
+#~ msgstr ""
+
+#~ msgid "Find the `.kolibri` folder on Windows."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "On Linux the ``.kolibri`` folder is "
+#~ "located inside your user home folder."
+#~ msgstr ""
+
+#~ msgid "Find the `.kolibri` folder on Linux."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The contents of the ``.kolibri`` folder"
+#~ " is the same for all platforms. "
+#~ "Inside you can see the main "
+#~ "database file ``db.sqlite3``, and the "
+#~ "subfolder named ``content`` which contains "
+#~ "2 subfolders: ``databases`` with the "
+#~ "separate database for each of the "
+#~ "channels imported into Kolibri, and the"
+#~ " ``storage`` folder with all the "
+#~ "resources files."
+#~ msgstr ""
+
+#~ msgid "Find the folder with channel's databases and resources."
+#~ msgstr ""
+
+#~ msgid "Prepare the ``.kolibri`` folder for copying"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Before you proceed to copy the "
+#~ "``.kolibri`` folder from the main server"
+#~ " hard drive (which already contains "
+#~ "channels), to the rest of the "
+#~ "server devices for your implementation, "
+#~ "you need to **deprovision** (that is,"
+#~ " empty out) the user database."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "This is a critical step, to ensure"
+#~ " that each destination server has a"
+#~ " unique **Facility ID** (and name) "
+#~ "associated with it."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Open the Terminal on Linux or the"
+#~ " :ref:`command prompt on Windows "
+#~ "<command_line>`."
+#~ msgstr ""
+
+#~ msgid "Stop Kolibri server with the following command"
+#~ msgstr ""
+
+#~ msgid "Follow that with the command to empty the user database."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You will have to confirm twice by"
+#~ " typing ``yes`` and pressing the "
+#~ ":guilabel:`Enter` key."
+#~ msgstr ""
+
+#~ msgid "Copy the channels to other server devices"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Independent from the copying procedure "
+#~ "you decide to use, you should "
+#~ "first proceed to :ref:`install Kolibri "
+#~ "<install>` on each of the destination"
+#~ " devices, following the same steps as"
+#~ " for the main server, **but you "
+#~ "don’t need to go through the "
+#~ "Initial Setup**."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "After the installation you must **stop"
+#~ " Kolibri** on the destination device, "
+#~ "before you proceed to copy the "
+#~ "channels."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "On Windows you need to right-click"
+#~ " the Kolibri icon in the Windows "
+#~ "taskbar (usually at bottom right, near"
+#~ " the clock), and select ``Exit``. You"
+#~ " will be prompted to confirm the "
+#~ "selection, after which Kolibri will "
+#~ "stop."
+#~ msgstr ""
+
+#~ msgid "Stop Kolibri from the taskbar options."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "On Linux you need to run ``kolibri"
+#~ " stop`` or ``sudo service kolibri "
+#~ "stop`` (if you installed Kolibri to "
+#~ "run as the system service)."
+#~ msgstr ""
+
+#~ msgid "Use the external USB drive to copy channels"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Copy the ``.kolibri`` folder from the"
+#~ " main server hard drive, and paste"
+#~ " it on the external USB drive."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Copy the ``.kolibri`` folder from the"
+#~ " USB drive, and paste it inside "
+#~ "the destination device hard drive."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "On Windows you need to copy the"
+#~ " ``.kolibri`` folder into the "
+#~ "``C:/Users/<username>/`` folder, where the "
+#~ "``<username>`` is the account you were"
+#~ " logged in as when you installed "
+#~ "Kolibri on that destination device (it"
+#~ " may be different from the account"
+#~ " on the main server). On Linux "
+#~ "you need to copy inside the home"
+#~ " folder of the user who installed "
+#~ "Kolibri, or is the owner of the"
+#~ " Kolibri system service."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You should see an alert message "
+#~ "that there is already a  ``.kolibri``"
+#~ " folder on the destination device: "
+#~ "choose the option to overwrite it."
+#~ msgstr ""
+
+#~ msgid "Use the cabled LAN connection to copy channels"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Connect all the devices, main server "
+#~ "and the others where you need to"
+#~ " copy the channels on, to the "
+#~ "same local area network (LAN)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Configure the network access on the "
+#~ "main server, so the rest of the"
+#~ " devices can:"
+#~ msgstr ""
+
+#~ msgid "See it among their Network locations in the Windows Explorer"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Open it and freely browse its "
+#~ "shared folders (``.kolibri`` folder should "
+#~ "be shared)"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Use the Windows or File Explorer "
+#~ "on each destination device to copy "
+#~ "the ``.kolibri`` folder from the main"
+#~ " server hard drive, and paste it "
+#~ "inside the destination device hard "
+#~ "drive."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You should be able to access the"
+#~ " main server from several other "
+#~ "destination servers through the LAN, and"
+#~ " copy the ``.kolibri`` folder at the"
+#~ " same time."
+#~ msgstr ""
+
+#~ msgid "Restart Kolibri servers on destination devices"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "On Windows double-click the desktop "
+#~ "shortcut to start Kolibri after copying"
+#~ " channels. You will see the "
+#~ "notification message *Kolibri is starting, "
+#~ "please wait…*. When you see the "
+#~ "next notification that *Kolibri is "
+#~ "running…*, Kolibri will open in the "
+#~ "browser with the URL "
+#~ "``http://127.0.0.1:8080``."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "On Linux open the Terminal and run"
+#~ " ``kolibri start`` or ``sudo service "
+#~ "kolibri start`` (if you installed "
+#~ "Kolibri to run as the system "
+#~ "service)."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Since the deprovision command emptied "
+#~ "the user database on the main "
+#~ "server, you will need to perform  "
+#~ "the :ref:`setup_initial` on each destination"
+#~ " device to set their Facility name"
+#~ " and the super admin account. The "
+#~ "Facility name could be the name of"
+#~ " the learning center or school in "
+#~ "which the respective server will be "
+#~ "implemented."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Make sure to **substitute the** "
+#~ "``kolibri-installer-filename.pex`` **with the "
+#~ "exact name of the file you "
+#~ "downloaded** in both commands. For "
+#~ "example, if the name of the "
+#~ "downloaded file is ``kolibri-v0.14.0.pex``, "
+#~ "type that instead of ``kolibri-"
+#~ "installer-filename.pex``."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Kolibri is tested to work on "
+#~ "Raspberry Pi Models **3, 3+, 4 and"
+#~ " Zero W**."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "To install **Kolibri** on a device "
+#~ "that will act as a server, check"
+#~ " the hardware requirements first, and "
+#~ "then follow the procedure for the "
+#~ "operating system on your device."
+#~ msgstr ""
+
+#~ msgid "Minimum hardware requirements to run Kolibri as a server:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Very old desktops and very low-"
+#~ "power computers can be used as "
+#~ "client devices to access Kolibri. For"
+#~ " instance, some implementations are known"
+#~ " to use first-gen Raspberry Pi "
+#~ "as desktop computers."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Debian 9 (Stretch), Ubuntu 16.04+ and"
+#~ " up - anything that's *not* end-"
+#~ "of-life. Ubuntu-based distributions have"
+#~ " a number of flavors, for instance"
+#~ " Xubuntu and Mint."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**In Ubuntu-based distributions**, use "
+#~ "the following commands in `Terminal "
+#~ "<https://help.ubuntu.com/community/UsingTheTerminal>`_ to "
+#~ "add the PPA and install Kolibri:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**In Debian-based distributions** you "
+#~ "need to use these commands to "
+#~ "point to our Launchpad PPA:"
+#~ msgstr ""
+
+#~ msgid "Supported: Windows 7, 8.1 and 10, with IE 11+, Chrome or Firefox"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Python 3 installer is included, confirm"
+#~ " the installation or the upgrade to"
+#~ " proceed."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Follow the rest of the instructions "
+#~ "in the Kolibri installation setup "
+#~ "wizard."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Once the installation finishes, Kolibri "
+#~ "will auto-start and open in the"
+#~ " default browser on your computer at"
+#~ " http://127.0.0.1:8080. This may take a "
+#~ "moment, so please be patient."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Windows firewall will prompt you to "
+#~ "allow the Python process needed to "
+#~ "run Kolibri. Click **Allow access** to"
+#~ " accept and proceed."
+#~ msgstr ""
+
+#~ msgid "Allow the Python process needed to run Kolibri."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Once the installation of the upgrade "
+#~ "is finished, Kolibri will auto-start "
+#~ "and open in the default browser on"
+#~ " your computer."
+#~ msgstr ""
+
 

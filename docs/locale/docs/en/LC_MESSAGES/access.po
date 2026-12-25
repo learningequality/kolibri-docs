@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kolibri 0.15\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-04-25 15:56-0700\n"
+"POT-Creation-Date: 2026-12-23 13:56-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -20,130 +20,120 @@ msgstr ""
 "Generated-By: Babel 2.12.1\n"
 
 #: ../../access/access_lan.rst:4
-msgid "Accessing Kolibri device from other client devices"
+msgid "Accessing Kolibri server from client devices"
 msgstr ""
 
-#: ../../access/access_lan.rst:6
-msgid ""
-"Here are definitions of concepts necessary to understand how Kolibri "
-"works in your local network."
-msgstr ""
-
-#: ../../access/access_lan.rst:9
-msgid "Server"
-msgstr ""
-
-#: ../../access/access_lan.rst:11
-msgid ""
-"Any device that can make digital data (videos, files, etc.) available for"
-" browsing, either to other clients and peers on the local network, or "
-"publicly on the Internet. When Kolibri is installed and run on a device, "
-"it effectively turns that device into a ‘Kolibri server’, which means "
-"that device is capable of transmitting (‘serving’) educational resources."
-msgstr ""
-
-#: ../../access/access_lan.rst:12
-msgid "Client"
-msgstr ""
-
-#: ../../access/access_lan.rst:14
-msgid "TO-DO"
-msgstr ""
-
-#: ../../access/access_lan.rst:16
+#: ../../access/access_lan.rst:7
 msgid ""
 "After you have installed and started Kolibri on the computer that will "
-"act as a server, you need to configure other devices in the same `Local "
-"Area Network <https://en.wikipedia.org/wiki/Local_area_network>`_ (LAN), "
-"such as other computers, tablets or phones, so they can access as clients"
-" the learning resources on the server."
+"act as a :term:`server <Server>`, you need to configure other devices in "
+"the same `Local Area Network "
+"<https://en.wikipedia.org/wiki/Local_area_network>`_ (LAN), such as other"
+" computers, tablets or phones, so they can access as :term:`clients "
+"<Client>` the learning resources on the server."
 msgstr ""
 
-#: ../../access/access_lan.rst:19
+#: ../../access/access_lan.rst:10
 msgid "Compatibility"
 msgstr ""
 
-#: ../../access/access_lan.rst:21
+#: ../../access/access_lan.rst:12
 msgid ""
 "Kolibri currently supports the following combinations of operating "
 "systems and browsers for client devices:"
 msgstr ""
 
-#: ../../access/access_lan.rst:23
-msgid "Windows 7, 8.1 and 10: IE 11+, Chrome and Firefox"
+#: ../../access/access_lan.rst:14
+msgid "Windows 7, 8.1, 10 and 11: Edge, Chrome and Firefox"
 msgstr ""
 
-#: ../../access/access_lan.rst:24
+#: ../../access/access_lan.rst:15
 msgid "MacOS 10.6+: Safari, Chrome and Firefox"
 msgstr ""
 
-#: ../../access/access_lan.rst:25
+#: ../../access/access_lan.rst:16
 msgid "Linux: any browser"
 msgstr ""
 
-#: ../../access/access_lan.rst:26
-msgid "Android 4.4+: Chrome and Firefox"
+#: ../../access/access_lan.rst:17
+msgid "Android 8+: Chrome and Firefox"
 msgstr ""
 
-#: ../../access/access_lan.rst:27
+#: ../../access/access_lan.rst:18
 msgid "iOS 10+: Safari, Chrome and Firefox"
 msgstr ""
 
-#: ../../access/access_lan.rst:30
+#: ../../access/access_lan.rst:21
 msgid ""
-"Videos in Kolibri are in MP4 file format. While most browsers do not "
-"require additional plugins or codecs, open source platforms and browsers "
-"will require you to install codecs separately. If you encounter the error"
-" *No compatible source was found for this media* when you try to play "
-"videos in Firefox on Ubuntu for example, you must install the `restricted"
-" extras package <https://help.ubuntu.com/community/RestrictedFormats>`__."
+"Videos resources in Kolibri are in MP4 file format. While most browsers "
+"do not require additional plugins or codecs, open source platforms and "
+"browsers will require you to install codecs separately. If you encounter "
+"the error *No compatible source was found for this media* when you try to"
+" play videos in Firefox on Ubuntu for example, you must install the "
+"`restricted extras package <https://packages.ubuntu.com/ubuntu-"
+"restricted-extras>`__."
 msgstr ""
 
-#: ../../access/access_lan.rst:31
+#: ../../access/access_lan.rst:22
 msgid ""
-"**If you are still unable to view videos in fully open source browsers "
-"like Chromium or Firefox, try using Google Chrome**."
+"**If you are still unable to view videos in open source browsers like "
+"Chromium or Firefox, try using Google Chrome**."
 msgstr ""
 
-#: ../../access/access_lan.rst:34
+#: ../../access/access_lan.rst:25
 msgid "Set up access on other devices"
 msgstr ""
 
-#: ../../access/access_lan.rst:36
+#: ../../access/access_lan.rst:27
 msgid ""
-"To access resources from other devices in the same network, you need to "
-"know the :ref:`IP address <ips>` of the computer where Kolibri is "
-"running. The default port is **8080**, and you must add it after the IP "
-"address."
+"In the **server-client** setup, for client devices to be able to access "
+"learning resources on the server through their browser, they need to know"
+" the :ref:`IP address <ips>` of the computer where Kolibri server is "
+"running. The default port on the server is **8080**, and you must add it "
+"after the IP address."
 msgstr ""
 
-#: ../../access/access_lan.rst:38
+#: ../../access/access_lan.rst:29
 msgid ""
-"For example, if Kolibri is installed and started on a computer with the "
-"address **192.168.8.134:8080**, you can access it from an Android tablet "
-"connected to the same network by opening the browser on the tablet and "
-"typing the address ``http://192.168.8.134:8080``."
+"For example, if Kolibri server is installed and started on a computer "
+"with the address **192.168.8.134:8080**, you can access it from an "
+"Android tablet connected to the same network by opening the browser on "
+"the tablet and typing the address ``http://192.168.8.134:8080``."
 msgstr ""
 
-#: ../../access/access_lan.rst:42
+#: ../../access/access_lan.rst:33
 msgid ""
 "You can check the IP (**Server URL**) of the device where Kolibri is "
 "running by going to |deviceInfo| **Info** tab in the |device| **Device** "
 "dashboard."
 msgstr ""
 
-#: ../../access/access_lan.rst:47
+#: ../../access/access_lan.rst
+msgid ""
+"Open the Device page and navigate to the Info tab to find the IP (Server "
+"URL) for your device."
+msgstr ""
+
+#: ../../access/access_lan.rst:38
 msgid "Find the IP/Server URL in the Device > Info tab."
 msgstr ""
 
-#: ../../access/access_lan.rst:49
+#: ../../access/access_lan.rst:40
+msgid ""
+"Instead of the IP address you can use the address with the name of the "
+"device, listed in the same **Server URLs**, for example "
+"``http://schoolserver1.local:8080``. You can change the name of the "
+"device in the :ref:`Device info <device_info>`."
+msgstr ""
+
+#: ../../access/access_lan.rst:42
 msgid ""
 "You can also use the ``ipconfig`` command on Windows or ``ifconfig`` "
 "command on Linux and macOS to find the externally visible IP address of "
 "the device running the Kolibri."
 msgstr ""
 
-#: ../../access/access_lan.rst:53
+#: ../../access/access_lan.rst:46
 msgid ""
 "When entering the URL in the browser, it may be required to explicitly "
 "include `http://`, for example `http://1.2.3.4:8080` or "
@@ -152,61 +142,64 @@ msgid ""
 "browsers may incorrectly add `https://` instead of `http://`."
 msgstr ""
 
-#: ../../access/access_lan.rst:55
+#: ../../access/access_lan.rst:48
 msgid ""
 "In case you decide to make Kolibri available on the port 80, instead of "
 "the default 8080, you **must always include** ``http://`` in front of the"
 " server's IP."
 msgstr ""
 
-#: ../../access/access_lan.rst:59
-msgid "In case of network problems, see :ref:`troubleshooting tips <network>`."
+#: ../../access/access_lan.rst:52
+msgid ""
+"If you encounter network issues, read this section of the "
+":ref:`troubleshooting tips <network>`."
 msgstr ""
 
-#: ../../access/access_lan.rst:60
+#: ../../access/access_lan.rst:53
 msgid ""
 "Examples and comparison of `Hardware Configurations for Kolibri "
 "<https://learningequality.org/r/hardware>`__ (PDF document)."
 msgstr ""
 
-#: ../../access/change_language.rst:4
-msgid "Change language"
+#: ../../access/android.rst:7
+msgid "Android"
 msgstr ""
 
-#: ../../access/change_language.rst:6
+#: ../../access/android.rst:9
 msgid ""
-"To change language in which the **Kolibri** user interface is displayed, "
-"follow these steps:"
+"To start the Kolibri app on Android phone or a tablet, go to **Apps** on "
+"your device and tap the **Kolibri** icon."
 msgstr ""
 
-#: ../../access/change_language.rst:8
-msgid "Open your |person| user menu in the upper right corner."
+#: ../../access/android.rst:19
+msgid "Storage"
 msgstr ""
 
-#: ../../access/change_language.rst:9
-msgid "Select the |language| **Change language** option."
-msgstr ""
-
-#: ../../access/change_language.rst:10
-msgid "Choose the desired language."
-msgstr ""
-
-#: ../../access/change_language.rst:11
+#: ../../access/android.rst:21
 msgid ""
-"Click :guilabel:`CONFIRM` and Kolibri will be displayed in the selected "
-"language."
+"When selecting resources to import to your Android device, keep in mind 2"
+" things:"
 msgstr ""
 
-#: ../../access/change_language.rst:16
-msgid "Kolibri flies in 29 languages!"
+#: ../../access/android.rst:23
+msgid "Available storage space."
 msgstr ""
 
-#: ../../access/change_language.rst:19
+#: ../../access/android.rst:25
 msgid ""
-"The default language configured in your browser preferences might "
-"override the language configured in Kolibri. To ensure that Kolibri "
-"displays in the desired language, make sure to configure it as default in"
-" the browsers of all the devices that will be used to view Kolibri."
+"Do frequent checks in **Settings > Storage** on your device to see how "
+"much internal space is available to import."
+msgstr ""
+
+#: ../../access/android.rst:27
+msgid "Mobile data consumption."
+msgstr ""
+
+#: ../../access/android.rst:29
+msgid ""
+"If you need to restrict the usage of your mobile data plan, find an "
+"Internet access point or a WiFi network that you can use while importing "
+"channels."
 msgstr ""
 
 #: ../../access/index.rst:4
@@ -215,14 +208,31 @@ msgstr ""
 
 #: ../../access/index.rst:7
 msgid ""
-"Steps to access and start the **Kolibri** server will differ depending on"
-" your operating system."
+"Steps to start and access the :term:`Kolibri server <Server>` will differ"
+" depending on your operating system."
 msgstr ""
 
 #: ../../access/index.rst:17
 msgid ""
-"Remember to configure other devices in the the same network to access the"
-" learning resources on the server."
+"If you are using the **server-client** setup (where learners are "
+"accessing their accounts on Kolibri server through a browser on their "
+"devices) in your implementation, remember to configure learner devices "
+"(:term:`clients <Client>`) to access the learning resources on the "
+":term:`server <Server>`."
+msgstr ""
+
+#: ../../access/index.rst:26
+msgid "Kolibri Android app"
+msgstr ""
+
+#: ../../access/index.rst:28
+msgid ""
+"Kolibri Android runs as a standalone app on phone and tablet mobile "
+"devices, and does not require a browser."
+msgstr ""
+
+#: ../../access/index.rst:30
+msgid ":ref:`Access Kolibri on Android device <access_android>`"
 msgstr ""
 
 #: ../../access/linux.rst:4
@@ -239,9 +249,10 @@ msgstr ""
 msgid ""
 "If you used the **PEX** package, Kolibri will be accessible as long as "
 "the process is running in the `Terminal "
-"<https://help.ubuntu.com/community/UsingTheTerminal>`_. If you stop the "
-"process, close the Terminal window, or restart your system, you will need"
-" to :ref:`run the PEX again <pex>` to restart Kolibri."
+"<https://ubuntu.com/os/docs/latest/tutorial/learn-the-command-line/the-"
+"linux-command-line-for-beginners/>`_. If you stop the process, close the "
+"Terminal window, or restart your system, you will need to :ref:`run the "
+"PEX again <pex>` to restart Kolibri."
 msgstr ""
 
 #: ../../access/linux.rst:10
@@ -269,7 +280,7 @@ msgid ""
 msgstr ""
 
 #: ../../access/linux.rst:24 ../../access/macos.rst:12 ../../access/rpi.rst:11
-#: ../../access/windows.rst:44
+#: ../../access/windows.rst:62
 msgid ""
 "Remember to :ref:`configure other computers <access_LAN>` in the network "
 "to access **Kolibri**."
@@ -317,77 +328,140 @@ msgstr ""
 
 #: ../../access/windows.rst:6
 msgid ""
-"To start the **Kolibri** server on Windows, just double-click the desktop"
-" shortcut. You will see the notification message *Kolibri is starting, "
-"please wait...*."
+"To start **Kolibri** on Windows, double-click the Kolibri desktop "
+"shortcut, or select **Kolibri** from the Start menu. You will see the "
+"notification message *Kolibri is starting... Please wait.*."
 msgstr ""
 
 #: ../../access/windows.rst:8
 msgid ""
-"When you see the notification *Kolibri is running...*, **Kolibri** will "
-"open in the browser with the URL http://127.0.0.1:8080."
+"When you see the notification *Kolibri is ready* with the message "
+"*Kolibri is running*, Kolibri opens in its own app window. If something "
+"goes wrong, you will see the notification *Kolibri is experiencing an "
+"error* with the location of the logs."
 msgstr ""
 
-#: ../../access/windows.rst:12
-msgid "Kolibri taskbar options"
-msgstr ""
-
-#: ../../access/windows.rst:14
+#: ../../access/windows.rst:-1
 msgid ""
-"While it is running, **Kolibri** will display an icon in the Windows "
-"taskbar (usually at bottom right, near the clock), that allows you to "
-"stop it and configure other settings."
+"The Kolibri app window on Windows, showing the Library page of the Learn "
+"app."
+msgstr ""
+
+#: ../../access/windows.rst:17
+msgid "Kolibri app window"
 msgstr ""
 
 #: ../../access/windows.rst:19
-msgid "Kolibri taskbar options."
+msgid ""
+"The Kolibri app window shows Kolibri without needing a browser. Use the "
+"menus at the top of the window:"
+msgstr ""
+
+#: ../../access/windows.rst:21
+msgid ""
+"**File > Open Kolibri in Browser** opens Kolibri in your default browser,"
+" instead of in the app window."
 msgstr ""
 
 #: ../../access/windows.rst:22
-msgid "Use the **Load in browser** option to open Kolibri in the browser."
+msgid ""
+"**File > Open Kolibri Home Folder** opens the folder where Kolibri stores"
+" its data on your computer."
 msgstr ""
 
 #: ../../access/windows.rst:23
 msgid ""
-"By default **Kolibri** will start running every time you start the "
-"computer where it is installed. Uncheck the **Run Kolibri at system "
-"startup** option if you prefer to start it manually from the desktop "
-"shortcut."
+"**View** has the options to **Reload** the page, and to zoom: **Actual "
+"Size**, **Zoom In** and **Zoom Out**."
 msgstr ""
 
 #: ../../access/windows.rst:24
 msgid ""
-"When installed, **Kolibri** will open in the browser every time it is "
-"started. Uncheck the option **Open browser when Kolibri starts** if you "
-"prefer to have it running in the background, and to open it manually in "
-"the browser by typing the URL http://127.0.0.1:8080 in the address bar."
+"**Help** has links to the **Documentation** and the **Community Forums**,"
+" the **Troubleshooting** options **Show Logs** and **Open Developer "
+"Tools**, and **About Kolibri…** with the version information."
 msgstr ""
 
-#: ../../access/windows.rst:25
+#: ../../access/windows.rst:26
 msgid ""
-"Select **Exit** to stop **Kolibri**. You will be prompted to confirm the "
-"selection, after which **Kolibri** will stop. You will have to close the "
-"browser (or the tab) manually."
+"When you close the window with the X button, Kolibri is not stopped: it "
+"keeps running in the background, and you can reopen the window from the "
+"Kolibri taskbar icon."
 msgstr ""
 
-#: ../../access/windows.rst:28
+#: ../../access/windows.rst:30
+msgid "Kolibri taskbar options"
+msgstr ""
+
+#: ../../access/windows.rst:32
 msgid ""
-"If you close the browser window, Kolibri will still be running in the "
-"background. Use the **Load in browser** menu item to reopen it in the "
-"browser."
+"While it is running, **Kolibri** displays an icon in the Windows taskbar "
+"(usually at bottom right, near the clock). Click the icon to open the "
+"Kolibri app window, or right click it to see the taskbar options."
 msgstr ""
 
-#: ../../access/windows.rst:34
+#: ../../access/windows.rst:-1
+msgid ""
+"The Kolibri taskbar menu with the options Open Kolibri App, Open Kolibri "
+"App after sign in, Run Kolibri service on Windows startup, and Close."
+msgstr ""
+
+#: ../../access/windows.rst:37
+msgid ""
+"**Open Kolibri App** opens the app window, or brings it to the front if "
+"it is already open. It is disabled until Kolibri is ready."
+msgstr ""
+
+#: ../../access/windows.rst:38
+msgid ""
+"**Open Kolibri App after sign in** is a setting for your Windows user. "
+"When it is checked, the Kolibri app window opens every time you sign in "
+"to Windows. Uncheck it if you prefer to open the app manually. Kolibri "
+"shows a notification when the setting changes."
+msgstr ""
+
+#: ../../access/windows.rst:39
+msgid ""
+"**Run Kolibri service on Windows startup** is a setting for the whole "
+"computer. When it is checked, the Kolibri server starts automatically "
+"with Windows, before anyone signs in, and keeps running for everyone who "
+"uses the computer. You need administrator rights to change it. If the "
+"installation does not include the Kolibri service, the option is disabled"
+" and shows *(Unavailable)*."
+msgstr ""
+
+#: ../../access/windows.rst:40
+msgid ""
+"**Close** closes the Kolibri app and removes the taskbar icon. If Kolibri"
+" is running as a service, the service is not stopped, and other users of "
+"the computer can keep using Kolibri. If it is not, Kolibri stops."
+msgstr ""
+
+#: ../../access/windows.rst:43
+msgid ""
+"While the Kolibri service is running, each Windows user of the computer "
+"(administrator or not) can open and run their own instance of the Kolibri"
+" app, which uses their own Windows user name as the Kolibri user name."
+msgstr ""
+
+#: ../../access/windows.rst:46
+msgid ""
+"If you close the app window, Kolibri will still be running in the "
+"background. Use the taskbar icon to reopen the app window."
+msgstr ""
+
+#: ../../access/windows.rst:52
 msgid ""
 "In some Windows multi-user environments (for example NComputing), you "
 "need to make sure that Kolibri is running **only from the admin account**"
-" to avoid having Kolibri started for each login/session. Confirm that the"
-" **Run Kolibri at system startup** taskbar option is checked only when "
-"the admin logs in, but unchecked when any other user of virtual desktops "
-"is logged in."
+" to avoid having Kolibri started for each login/session. Check the **Run "
+"Kolibri service on Windows startup** taskbar option only from the admin "
+"account, so that there is a single Kolibri server for the whole computer,"
+" and uncheck **Open Kolibri App after sign in** for any other user of "
+"virtual desktops."
 msgstr ""
 
-#: ../../access/windows.rst:36
+#: ../../access/windows.rst:54
 msgid ""
 "It is also recommended that you remove the Kolibri desktop launcher icon "
 "from all non admin accounts in this type of setup, and substitute it with"
@@ -395,23 +469,261 @@ msgid ""
 "shortcut follow these steps."
 msgstr ""
 
-#: ../../access/windows.rst:38
+#: ../../access/windows.rst:56
 msgid "Right click anywhere on the desktop."
 msgstr ""
 
-#: ../../access/windows.rst:39
+#: ../../access/windows.rst:57
 msgid "Select *New > Shortcut*."
 msgstr ""
 
-#: ../../access/windows.rst:40
+#: ../../access/windows.rst:58
 msgid ""
 "Type in the Kolibri server IP (most probably ``http://127.0.0.1``), save "
 "and exit."
 msgstr ""
 
-#: ../../access/windows.rst:41
+#: ../../access/windows.rst:59
 msgid ""
 "Double-click the shortcut to test if it opens the browser and loads "
 "Kolibri."
 msgstr ""
+
+#~ msgid "Accessing Kolibri device from other client devices"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Here are definitions of concepts "
+#~ "necessary to understand how Kolibri "
+#~ "works in your local network."
+#~ msgstr ""
+
+#~ msgid "Server"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Any device that can make digital "
+#~ "data (videos, files, etc.) available for"
+#~ " browsing, either to other clients "
+#~ "and peers on the local network, or"
+#~ " publicly on the Internet. When "
+#~ "Kolibri is installed and run on a"
+#~ " device, it effectively turns that "
+#~ "device into a ‘Kolibri server’, which"
+#~ " means that device is capable of "
+#~ "transmitting (‘serving’) educational resources."
+#~ msgstr ""
+
+#~ msgid "Client"
+#~ msgstr ""
+
+#~ msgid "TO-DO"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "After you have installed and started "
+#~ "Kolibri on the computer that will "
+#~ "act as a server, you need to "
+#~ "configure other devices in the same "
+#~ "`Local Area Network "
+#~ "<https://en.wikipedia.org/wiki/Local_area_network>`_ (LAN), "
+#~ "such as other computers, tablets or "
+#~ "phones, so they can access as "
+#~ "clients the learning resources on the"
+#~ " server."
+#~ msgstr ""
+
+#~ msgid "Windows 7, 8.1 and 10: IE 11+, Chrome and Firefox"
+#~ msgstr ""
+
+#~ msgid "Android 4.4+: Chrome and Firefox"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Videos in Kolibri are in MP4 file"
+#~ " format. While most browsers do not"
+#~ " require additional plugins or codecs, "
+#~ "open source platforms and browsers will"
+#~ " require you to install codecs "
+#~ "separately. If you encounter the error"
+#~ " *No compatible source was found for"
+#~ " this media* when you try to "
+#~ "play videos in Firefox on Ubuntu "
+#~ "for example, you must install the "
+#~ "`restricted extras package "
+#~ "<https://help.ubuntu.com/community/RestrictedFormats>`__."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "**If you are still unable to view"
+#~ " videos in fully open source browsers"
+#~ " like Chromium or Firefox, try using"
+#~ " Google Chrome**."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "To access resources from other devices"
+#~ " in the same network, you need "
+#~ "to know the :ref:`IP address <ips>` "
+#~ "of the computer where Kolibri is "
+#~ "running. The default port is **8080**,"
+#~ " and you must add it after the"
+#~ " IP address."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "For example, if Kolibri is installed "
+#~ "and started on a computer with the"
+#~ " address **192.168.8.134:8080**, you can "
+#~ "access it from an Android tablet "
+#~ "connected to the same network by "
+#~ "opening the browser on the tablet "
+#~ "and typing the address "
+#~ "``http://192.168.8.134:8080``."
+#~ msgstr ""
+
+#~ msgid "In case of network problems, see :ref:`troubleshooting tips <network>`."
+#~ msgstr ""
+
+#~ msgid "Change language"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "To change language in which the "
+#~ "**Kolibri** user interface is displayed, "
+#~ "follow these steps:"
+#~ msgstr ""
+
+#~ msgid "Open your |person| user menu in the upper right corner."
+#~ msgstr ""
+
+#~ msgid "Select the |language| **Change language** option."
+#~ msgstr ""
+
+#~ msgid "Choose the desired language."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Click :guilabel:`CONFIRM` and Kolibri will "
+#~ "be displayed in the selected language."
+#~ msgstr ""
+
+#~ msgid "Kolibri flies in 29 languages!"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The default language configured in your"
+#~ " browser preferences might override the "
+#~ "language configured in Kolibri. To "
+#~ "ensure that Kolibri displays in the "
+#~ "desired language, make sure to configure"
+#~ " it as default in the browsers "
+#~ "of all the devices that will be"
+#~ " used to view Kolibri."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Steps to access and start the "
+#~ "**Kolibri** server will differ depending "
+#~ "on your operating system."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Remember to configure other devices in"
+#~ " the the same network to access "
+#~ "the learning resources on the server."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "If you used the **PEX** package, "
+#~ "Kolibri will be accessible as long "
+#~ "as the process is running in the"
+#~ " `Terminal "
+#~ "<https://help.ubuntu.com/community/UsingTheTerminal>`_. If "
+#~ "you stop the process, close the "
+#~ "Terminal window, or restart your system,"
+#~ " you will need to :ref:`run the "
+#~ "PEX again <pex>` to restart Kolibri."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "To start the **Kolibri** server on "
+#~ "Windows, just double-click the desktop"
+#~ " shortcut. You will see the "
+#~ "notification message *Kolibri is starting, "
+#~ "please wait...*."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "When you see the notification *Kolibri"
+#~ " is running...*, **Kolibri** will open "
+#~ "in the browser with the URL "
+#~ "http://127.0.0.1:8080."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "While it is running, **Kolibri** will"
+#~ " display an icon in the Windows "
+#~ "taskbar (usually at bottom right, near"
+#~ " the clock), that allows you to "
+#~ "stop it and configure other settings."
+#~ msgstr ""
+
+#~ msgid "Kolibri taskbar options."
+#~ msgstr ""
+
+#~ msgid "Use the **Load in browser** option to open Kolibri in the browser."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "By default **Kolibri** will start "
+#~ "running every time you start the "
+#~ "computer where it is installed. Uncheck"
+#~ " the **Run Kolibri at system "
+#~ "startup** option if you prefer to "
+#~ "start it manually from the desktop "
+#~ "shortcut."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "When installed, **Kolibri** will open in"
+#~ " the browser every time it is "
+#~ "started. Uncheck the option **Open "
+#~ "browser when Kolibri starts** if you "
+#~ "prefer to have it running in the"
+#~ " background, and to open it manually"
+#~ " in the browser by typing the "
+#~ "URL http://127.0.0.1:8080 in the address "
+#~ "bar."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Select **Exit** to stop **Kolibri**. You"
+#~ " will be prompted to confirm the "
+#~ "selection, after which **Kolibri** will "
+#~ "stop. You will have to close the"
+#~ " browser (or the tab) manually."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "If you close the browser window, "
+#~ "Kolibri will still be running in "
+#~ "the background. Use the **Load in "
+#~ "browser** menu item to reopen it "
+#~ "in the browser."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "In some Windows multi-user environments"
+#~ " (for example NComputing), you need "
+#~ "to make sure that Kolibri is "
+#~ "running **only from the admin account**"
+#~ " to avoid having Kolibri started for"
+#~ " each login/session. Confirm that the "
+#~ "**Run Kolibri at system startup** "
+#~ "taskbar option is checked only when "
+#~ "the admin logs in, but unchecked "
+#~ "when any other user of virtual "
+#~ "desktops is logged in."
+#~ msgstr ""
 

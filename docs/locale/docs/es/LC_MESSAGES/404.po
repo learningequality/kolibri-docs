@@ -1,0 +1,63 @@
+# Spanish (Spain) translation of the Kolibri user documentation.
+# Copyright (C) 2023, Learning Equality
+# This file is distributed under the same license as the Kolibri package.
+# Radina Matic <i18nteam@learningequality.org>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Kolibri 0.20\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 13:56-0800\n"
+"PO-Revision-Date: 2026-12-24 22:40+0000\n"
+"Last-Translator: Radina Matic <i18nteam@learningequality.org>\n"
+"Language: es_ES\n"
+"Language-Team: es_ES <i18nteam@learningequality.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.12.1\n"
+
+#: ../../404.rst:4
+msgid "Page not found"
+msgstr "Página no encontrada"
+
+#: ../../404.rst:6
+msgid ""
+"It seems you are searching for a topic that has been moved elsewhere in "
+"our documentation. Please try the following to find what you were looking"
+" for:"
+msgstr ""
+"Parece que buscas un tema que se ha movido a otro lugar de nuestra "
+"documentación. Prueba lo siguiente para encontrar lo que buscas:"
+
+#: ../../404.rst:8
+msgid ""
+"Browse the table of content in the sidebar (use the |menu| menu button to"
+" open it if you are on the mobile device)"
+msgstr ""
+"Consulta la tabla de contenidos de la barra lateral (usa el botón de menú "
+"|menu| para abrirla si estás en un dispositivo móvil)."
+
+#: ../../404.rst:9
+msgid "Use the search box"
+msgstr "Usa el cuadro de búsqueda."
+
+#: ../../404.rst:11
+msgid ""
+"Make sure you are browsing the user guide for the `latest release of "
+"Kolibri <https://kolibri.readthedocs.io/en/latest/>`_."
+msgstr ""
+"Asegúrate de que estás consultando la guía de usuario de la `última versión "
+"de Kolibri <https://kolibri.readthedocs.io/en/latest/>`_."
+
+#: ../../404.rst:13
+msgid "We apologize for the inconvenience!"
+msgstr "¡Disculpa las molestias!"
+
+#~ msgid ""
+#~ "Browse the table of content in the"
+#~ " sidebar (use |menu| to open it "
+#~ "if you are on the mobile device)"
+#~ msgstr ""
+

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kolibri 0.15\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-04-25 15:56-0700\n"
+"POT-Creation-Date: 2026-12-23 13:56-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -19,11 +19,11 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.12.1\n"
 
-#: ../../index.rst:27
+#: ../../index.rst:3
 msgid "Kolibri User Guide"
 msgstr ""
 
-#: ../../index.rst:29
+#: ../../index.rst:5
 msgid ""
 "**Kolibri** is an open-source educational platform specially designed to "
 "provide offline access to a wide range of quality, openly licensed "
@@ -31,7 +31,7 @@ msgid ""
 "refugee camps, orphanages, and also in non-formal school programs."
 msgstr ""
 
-#: ../../index.rst:31
+#: ../../index.rst:7
 msgid ""
 "Kolibri can serve high quality education materials from several publicly "
 "available **channels**, collections of educational resources (exercises, "
@@ -42,17 +42,23 @@ msgid ""
 "curricula, or according to specific learning needs."
 msgstr ""
 
-#: ../../index.rst:36
+#: ../../index.rst:12
+msgid ""
+"Logos of several publicly available collections of learning resources "
+"that can be used with Kolibri."
+msgstr ""
+
+#: ../../index.rst:12
 msgid ""
 "Some of the publicly available learning resources that you can use with "
 "Kolibri."
 msgstr ""
 
-#: ../../index.rst:58
+#: ../../index.rst:31
 msgid ":ref:`Learners and students<learn>`"
 msgstr ""
 
-#: ../../index.rst:60
+#: ../../index.rst:33
 msgid ""
 "Whether you are using Kolibri at your school, in a training center or at "
 "home, learn how to :ref:`open <access_learner>` it on your device, what "
@@ -61,11 +67,11 @@ msgid ""
 "or tutors."
 msgstr ""
 
-#: ../../index.rst:66
+#: ../../index.rst:37
 msgid ":ref:`Coaches and teachers <coach>`"
 msgstr ""
 
-#: ../../index.rst:68
+#: ../../index.rst:39
 msgid ""
 "Read how to :ref:`monitor activity and track the progress "
 "<track_progress>` of your learners all the way to single answers to "
@@ -74,11 +80,11 @@ msgid ""
 ":ref:`quizzes <manage_quizzes>` and view reports."
 msgstr ""
 
-#: ../../index.rst:74
+#: ../../index.rst:43
 msgid ":ref:`Administrators <manage>`"
 msgstr ""
 
-#: ../../index.rst:76
+#: ../../index.rst:45
 msgid ""
 "Begin by reading how to :ref:`install <install>` and :ref:`start "
 "<access>` Kolibri server on the supported platforms, and :ref:`configure "
@@ -92,7 +98,7 @@ msgid ""
 "for support on our :ref:`Community Forums <contact>`."
 msgstr ""
 
-#: ../../index.rst:79
+#: ../../index.rst:48
 msgid "Happy learning with Kolibri!"
 msgstr ""
 
