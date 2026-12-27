@@ -207,6 +207,17 @@ locale_dirs = [
     os.path.join(os.getcwd(), "locale", "docs"),
 ]
 
+def translate_html_title(app, config):
+    from sphinx.locale import _
+
+    config.html_title = str(_("Kolibri User Guide"))
+    if config.language == "ar":
+        today = datetime.now()
+        digits = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
+        day, year = str(today.day).translate(digits), str(today.year).translate(digits)
+        config.html_last_updated_fmt = day + " %b " + year
+
+
 
 # -- Options for LaTeX output ---------------------------------------------
 

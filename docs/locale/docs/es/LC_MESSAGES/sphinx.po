@@ -1,0 +1,44 @@
+#
+msgid ""
+msgstr ""
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Kolibri User Guide"
+msgstr "Guía de usuario de Kolibri"
+
+msgid "Home"
+msgstr "Inicio"
+
+msgid "Previous"
+msgstr "Anterior"
+
+msgid "Next"
+msgstr "Siguiente"
+
+msgid "On this page"
+msgstr "En esta página"
+
+msgid "Back to top"
+msgstr "Volver arriba"
+
+msgid "Last updated on %(last_updated)s"
+msgstr "Última actualización: %(last_updated)s"
+
+msgid "Permalink to this heading"
+msgstr "Enlace permanente a este encabezado"
+
+msgid "Permalink to this image"
+msgstr "Enlace permanente a esta imagen"
+
+msgid "Permalink to this term"
+msgstr "Enlace permanente a este término"
+
+msgid "Permalink to this table"
+msgstr "Enlace permanente a esta tabla"
+
+msgid "Please activate JavaScript to enable the search functionality."
+msgstr "Activa JavaScript para poder usar la búsqueda."

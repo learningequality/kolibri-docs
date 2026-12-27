@@ -51,7 +51,7 @@ msgstr ""
 
 #: ../../access/access_lan.rst:14
 msgid "Windows 7, 8.1, 10 and 11: Edge, Chrome and Firefox"
-msgstr "ويندوز 7 و 8.1 و 10 و 11: Edge و كروم و فايرفوكس"
+msgstr "ويندوز ٧ و ٨.١ و ١٠ و ١١: Edge و كروم و فايرفوكس"
 
 #: ../../access/access_lan.rst:15
 msgid "MacOS 10.6+: Safari, Chrome and Firefox"
@@ -63,7 +63,7 @@ msgstr "نظام لينوكس: أي متصفح"
 
 #: ../../access/access_lan.rst:17
 msgid "Android 8+: Chrome and Firefox"
-msgstr "Android 8+‎: كروم و فايرفوكس"
+msgstr "Android ٨+‎: كروم و فايرفوكس"
 
 #: ../../access/access_lan.rst:18
 msgid "iOS 10+: Safari, Chrome and Firefox"

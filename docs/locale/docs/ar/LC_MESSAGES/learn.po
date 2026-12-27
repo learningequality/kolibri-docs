@@ -202,7 +202,7 @@ msgid ""
 "If the exercise requires 5 green check marks, you must provide 5 correct "
 "answers one after another."
 msgstr ""
-"إذا كان التمرين يتطلب 5 علامات صح خضراء، فعليك أن تقدم 5 إجابات صحيحة "
+"إذا كان التمرين يتطلب ٥ علامات صح خضراء، فعليك أن تقدم ٥ إجابات صحيحة "
 "متتالية."
 
 #: ../../learn/activities.rst:56
@@ -210,7 +210,7 @@ msgid ""
 "The correct answers are not in a row; this exercise will be completed "
 "only after you give 5 correct answers one after another."
 msgstr ""
-"الإجابات الصحيحة ليست متتالية؛ ولن يكتمل هذا التمرين إلا بعد أن تقدم 5 "
+"الإجابات الصحيحة ليست متتالية؛ ولن يكتمل هذا التمرين إلا بعد أن تقدم ٥ "
 "إجابات صحيحة متتالية."
 
 #: ../../learn/activities.rst:58
@@ -499,7 +499,7 @@ msgid ""
 "Type a name in the **Theme name** field. Use up to 50 characters, and a "
 "name that is different from the names of your other themes."
 msgstr ""
-"قم بكتابة اسم في حقل **اسم السمة**. قم باستخدام 50 حرفاً كحد أقصى، وقم "
+"قم بكتابة اسم في حقل **اسم السمة**. قم باستخدام ٥٠ حرفاً كحد أقصى، وقم "
 "باختيار اسم يختلف عن أسماء سماتك الأخرى."
 
 #: ../../learn/activities.rst:153
@@ -560,7 +560,7 @@ msgid ""
 "sign in on another device, and other users of the same device and browser"
 " see them too."
 msgstr ""
-"يمكنك الاحتفاظ بما يصل إلى 8 سمات خاصة بك. تُحفظ هذه السمات على الجهاز الذي "
+"يمكنك الاحتفاظ بما يصل إلى ٨ سمات خاصة بك. تُحفظ هذه السمات على الجهاز الذي "
 "تستخدمه وليس في حساب المستخدم الخاص بك، ولذا لن تظهر لك عند تسجيل الدخول على"
 " جهاز آخر، كما تظهر لمستخدمي الجهاز والمتصفح نفسيهما الآخرين."
 

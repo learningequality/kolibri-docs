@@ -251,6 +251,11 @@ article span.guilabel {
     fill: #CCCCCC;
 }
 
+/* Footer: hide the "Made with Furo" line, keep "Last updated on" (all languages) */
+.bottom-of-page .left-details { font-size: 0; }
+.bottom-of-page .left-details > a { display: none; }
+.bottom-of-page .last-updated { font-size: 0.875rem; }
+
 /* Arabic (RTL), Furo theme.
    Replaces the Arabic block of theme_overrides.css written for the old
    Read the Docs theme. */
@@ -284,3 +289,31 @@ html[lang=ar] .align-right { float: left; }
         right: 0;
     }
 }
+
+/* Figures and captions align with the right-hand text */
+html[lang=ar] article .align-default,
+html[lang=ar] article p.caption,
+html[lang=ar] article figcaption { text-align: right; }
+
+/* "On this page": Furo only sets the left padding, so the browser adds 40px
+   on the right of every nested list. Mirror the indent and the border. */
+html[lang=ar] .toc-tree {
+    border-left: none;
+    border-right: 1px solid var(--color-background-border);
+    padding-left: 0;
+    padding-right: calc(var(--toc-spacing-horizontal) - var(--toc-item-spacing-horizontal));
+}
+html[lang=ar] .toc-tree ul {
+    padding-left: 0;
+    padding-right: var(--toc-item-spacing-horizontal);
+}
+html[lang=ar] .toc-tree > ul > li:first-child > ul { padding-right: 0; }
+
+/* Previous on the right, Next on the left, arrows pointing outwards */
+html[lang=ar] .related-pages a.next-page { clear: left; float: left; text-align: left; }
+html[lang=ar] .related-pages a.prev-page { clear: right; float: right; }
+html[lang=ar] .related-pages a.next-page svg { transform: scaleX(-1); }
+html[lang=ar] .related-pages a.prev-page svg { transform: none; }
+
+/* Numbered lists use Arabic-Indic digits */
+html[lang=ar] article ol.arabic { list-style-type: arabic-indic; }

@@ -55,7 +55,7 @@ msgstr "التوافق"
 
 #: ../../install/android.rst:15
 msgid "Android version 8.0 and higher."
-msgstr "أندرويد الإصدار 8.0 أو أحدث."
+msgstr "أندرويد الإصدار ٨.٠ أو أحدث."
 
 #: ../../install/android.rst:19
 msgid "Storage requirements"
@@ -63,7 +63,7 @@ msgstr "متطلبات التخزين"
 
 #: ../../install/android.rst:21
 msgid "App only: approximately 200MB"
-msgstr "التطبيق وحده: نحو 200MB"
+msgstr "التطبيق وحده: نحو ٢٠٠ ميغا بايت"
 
 #: ../../install/android.rst:23
 msgid "Content:"
@@ -879,7 +879,7 @@ msgstr "MacOS"
 
 #: ../../install/macos.rst:9
 msgid "Kolibri macOS app has been tested on Catalina (10.15) macOS release."
-msgstr "اختُبر تطبيق كوليبري لنظام macOS على إصدار Catalina (10.15)."
+msgstr "اختُبر تطبيق كوليبري لنظام macOS على إصدار Catalina (١٠.١٥)."
 
 #: ../../install/macos.rst:17
 msgid "Download the ``.dmg`` installer for Kolibri **version** |version-b|."
@@ -1169,7 +1169,7 @@ msgid ""
 " in a model 4, but in other models can take longer. You may observe some "
 "``Failure`` messages during this process, which is normal."
 msgstr ""
-"شغل جهاز Raspberry Pi وانتظر. تستغرق العملية أقل من 5 دقائق في الطراز 4، "
+"شغل جهاز Raspberry Pi وانتظر. تستغرق العملية أقل من ٥ دقائق في الطراز 4، "
 "لكنها قد تستغرق وقتاً أطول في الطُرز الأخرى. قد تلاحظ بعض رسائل ``Failure`` "
 "أثناء هذه العملية، وهذا أمر طبيعي."
 
@@ -1292,11 +1292,11 @@ msgstr ""
 
 #: ../../install/system_requirements.rst:15
 msgid "RAM: 1 GB recommended on Linux, 2GB or more on Windows devices"
-msgstr "ذاكرة RAM: يُنصح بـ 1 GB على لينوكس، و 2GB أو أكثر على أجهزة ويندوز"
+msgstr "ذاكرة RAM: يُنصح بـ ١ GB على لينوكس، و ٢ GB أو أكثر على أجهزة ويندوز"
 
 #: ../../install/system_requirements.rst:16
 msgid "Intel Core 3 CPU with 1 GHz recommended"
-msgstr "يُنصح بمعالج Intel Core 3 بتردد 1 GHz"
+msgstr "يُنصح بمعالج Intel Core 3 بتردد ١ GHz"
 
 #: ../../install/system_requirements.rst:17
 msgid ""
@@ -1352,7 +1352,7 @@ msgid ""
 "Kolibri Android app has been tested on devices with the Android version 8"
 " and higher."
 msgstr ""
-"اختُبر تطبيق كوليبري لأندرويد على الأجهزة التي تعمل بإصدار أندرويد 8 أو "
+"اختُبر تطبيق كوليبري لأندرويد على الأجهزة التي تعمل بإصدار أندرويد ٨ أو "
 "أحدث."
 
 #: ../../install/system_requirements.rst:33
@@ -1622,7 +1622,7 @@ msgstr "نظام ويندوز"
 
 #: ../../install/windows.rst:9
 msgid "Supported: Windows 7, 8.1, 10 and 11, with Edge, Chrome or Firefox."
-msgstr "المدعوم: ويندوز 7 و 8.1 و 10 و 11، مع متصفح Edge أو كروم أو فايرفوكس."
+msgstr "المدعوم: ويندوز ٧ و ٨.١ و ١٠ و ١١، مع متصفح Edge أو كروم أو فايرفوكس."
 
 #: ../../install/windows.rst:10
 msgid ""
