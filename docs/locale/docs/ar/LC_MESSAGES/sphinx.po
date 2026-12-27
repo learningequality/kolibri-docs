@@ -1,0 +1,43 @@
+msgid ""
+msgstr ""
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+msgid "Kolibri User Guide"
+msgstr "دليل مستخدم كوليبري"
+
+msgid "Home"
+msgstr "الصفحة الرئيسية"
+
+msgid "Previous"
+msgstr "السابق"
+
+msgid "Next"
+msgstr "التالي"
+
+msgid "On this page"
+msgstr "في هذه الصفحة"
+
+msgid "Back to top"
+msgstr "العودة إلى الأعلى"
+
+msgid "Last updated on %(last_updated)s"
+msgstr "آخر تحديث: %(last_updated)s"
+
+msgid "Permalink to this heading"
+msgstr "رابط دائم لهذا العنوان"
+
+msgid "Permalink to this image"
+msgstr "رابط دائم لهذه الصورة"
+
+msgid "Permalink to this term"
+msgstr "رابط دائم لهذا المصطلح"
+
+msgid "Permalink to this table"
+msgstr "رابط دائم لهذا الجدول"
+
+msgid "Please activate JavaScript to enable the search functionality."
+msgstr "يُرجى تفعيل JavaScript لاستخدام البحث."
