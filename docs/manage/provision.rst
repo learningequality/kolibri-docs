@@ -57,7 +57,7 @@ In the rest of this tutorial, the **Kolibri home folder** is the ``kolibri`` fol
 
 The contents of the Kolibri home folder is the same for all platforms. Inside you can see the main database file ``db.sqlite3``, and the subfolder named ``content`` which contains 2 subfolders: ``databases`` with the separate database for each of the channels imported into Kolibri, and the ``storage`` folder with all the resources files.
 
-.. figure:: /img/db-and-content.gif
+.. figure:: /img/db-and-content.*
     :alt:
 
     Find the folder with channel's databases and resources.
