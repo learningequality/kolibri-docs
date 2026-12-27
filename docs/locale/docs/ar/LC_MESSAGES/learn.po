@@ -1,507 +1,1761 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2023, Learning Equality
+# This file is distributed under the same license as the Kolibri package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2023.
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: kolibri-docs\n"
+"Project-Id-Version: Kolibri 0.20\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2019-04-05 00:31-0700\n"
-"PO-Revision-Date: 2019-04-29 06:38\n"
-"Last-Translator: learningequality\n"
-"Language-Team: Arabic\n"
+"POT-Creation-Date: 2026-12-23 13:56-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ar\n"
+"Language-Team: ar <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Generated-By: Babel 2.6.0\n"
-"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 && n%100<=99 ? 4 : 5);\n"
-"X-Generator: crowdin.com\n"
-"X-Crowdin-Project: kolibri-docs\n"
-"X-Crowdin-Language: ar\n"
-"X-Crowdin-File: /release-v0.12.x/learn.po\n"
-"Language: ar_SA\n"
+"Generated-By: Babel 2.12.1\n"
 
-#: ../../learn.rst:4 ../../learn.rst:76
-msgid "Learn with Kolibri"
-msgstr "تعلم مع كوليبري"
+#: ../../learn/activities.rst:2
+msgid "Activities, lessons and quizzes"
+msgstr "الأنشطة والدروس والاختبارات القصيرة"
 
-#: ../../learn.rst:9
-msgid "Access Kolibri"
-msgstr "الدخول إلى كوليبري"
+#: ../../learn/activities.rst:7
+msgid "Types of activities"
+msgstr "أنواع الأنشطة"
 
-#: ../../learn.rst:12
-msgid "If you are using Kolibri in your school, education center or facility, your coach or administrator will provide the instructions how to open the sign-in page, and username and password if necessary."
-msgstr "إذا كنت تستخدم كوليبري في مدرستك أو مرفقك التعليمي، فسوف يوفر لك المدرب أو المسؤول التعليمات حول كيفية فتح صفحة تسجيل الدخول واسم المستخدم وكلمة المرور عند الضرورة."
+#: ../../learn/activities.rst:9
+msgid ""
+"You may see different types of icons for activities available in Kolibri "
+"channels, and you can easily distinguish them by their icons:"
+msgstr ""
+"قد تظهر لك أنواع مختلفة من الأيقونات للأنشطة المتاحة في قنوات كوليبري، "
+"ويمكنك التمييز بينها بسهولة من خلال أيقوناتها:"
 
-#: ../../learn.rst:13
-msgid "If you are using Kolibri on your own, outside an education center or facility, follow the instructions how to :doc:`access` according to your operating system."
-msgstr "في حال كنت تستخدم كوليبري بمفردك، خارج المركز أو المرفق التعليمي، قم باتباع الإرشادات بخصوص كيفية :doc:`access` حسب نظام التشغيل الخاص بك."
+#: ../../learn/activities.rst:11
+msgid "|watchSolid| **Watch** for videos"
+msgstr "|watchSolid| **مشاهدة** لمقاطع الفيديو"
 
-#: ../../learn.rst:14
-msgid "If you don't have an account, but Kolibri at your facility or home is set up to allow learners to create their own, follow the steps to :ref:`create one for yourself <create_account>`."
-msgstr "في حال لم يكن لديك حساب، ولكن تم إعداد كوليبري في مرفقك التعليمي أو منزلك بحيث يمكن للمتعلمين إنشاء حسابهم الخاص، قم باتباع الخطوات التالية لكي :ref:`تنشئ حساباً خاصاً بك <create_account>`."
+#: ../../learn/activities.rst:12
+msgid "|listenShaded| **Listen** for audio"
+msgstr "|listenShaded| **استماع** للملفات الصوتية"
 
-#: ../../learn.rst:18
-msgid "Sign in to Kolibri"
-msgstr "تسجيل الدخول إلى كوليبري"
+#: ../../learn/activities.rst:13
+msgid "|practiceShaded| **Practice** for exercises"
+msgstr "|practiceShaded| **تدريب** للتمارين"
 
-#: ../../learn.rst:20
-msgid "To sign in to **Kolibri** and start learning, follow these steps:"
-msgstr "لتسجيل الدخول إلى **كوليبري** وبدء التعلم، قم باتباع الخطوات التالية:"
+#: ../../learn/activities.rst:14
+msgid "|readShaded| **Read** for PDF and ePUB documents, Bloom books and articles"
+msgstr "|readShaded| **قراءة** لمستندات PDF و ePUB وكتب Bloom والمقالات"
 
-#: ../../learn.rst:22
-msgid "Type your username and password (may be optional)."
-msgstr "قم بكتابة اسم المستخدم وكلمة المرور الخاصين بك (قد يكونان اختياريين)."
+#: ../../learn/activities.rst:15
+msgid "|interactShaded| **Explore** for interactive apps"
+msgstr "|interactShaded| **استكشاف** للتطبيقات التفاعلية"
 
-#: ../../learn.rst:23
-msgid "Click the :guilabel:`SIGN IN` button."
-msgstr "قم بالنقر على زر :guilabel:`تسجيل الدخول`."
+#: ../../learn/activities.rst:18
+msgid ""
+"When you start doing an exercise, viewing a video, or reading a document,"
+" it will be marked with the |inProgress| in-progress icon. Once you "
+"finish viewing a video or complete the exercise, they will be marked with"
+" the |mastered| completed icon."
+msgstr ""
+"عندما تبدأ بحل تمرين أو مشاهدة فيديو أو قراءة مستند، توضع عليه أيقونة قيد "
+"التقدم |inProgress|. وبعد أن تنتهي من مشاهدة الفيديو أو تُكمل التمرين، توضع "
+"عليه أيقونة الاكتمال |mastered|."
 
-#: ../../learn.rst:28
-msgid "Main Kolibri sign in page."
-msgstr "صفحة كوليبري الرئيسية لتسجيل الدخول."
+#: ../../learn/activities.rst:24
+msgid ""
+"Progress status for each learning material will be indicated together "
+"with their title.\n"
+":align: left"
+msgstr ""
+"تظهر حالة التقدم لكل مادة تعليمية إلى جانب عنوانها.\n"
+":align: left"
 
-#: ../../learn.rst:34
-msgid "If you start browsing Kolibri as a guest, you need either to select **Sign in** option from the **Guest** menu in the upper right corner, or from the sidebar menu (left or bottom) to open the sign-in page."
-msgstr "في حال بدأت بتصفح كوليبري كزائر، تحتاج إما لتحديد خيار **تسجيل الدخول** من قائمة **الزوار** في الزاوية اليمينة العليا، أو من قائمة الشريط الجانبي (في اليسار أو الأسفل) لفتح صفحة تسجيل الدخول."
-
-#: ../../learn.rst:39
-msgid "\"Sign in\" link in the sidebar."
-msgstr "رابط \"تسجيل الدخول\" في الشريط الجانبي."
-
-#: ../../learn.rst:45
-msgid "\"Sign in\" link in the user menu."
-msgstr "رابط \"تسجيل الدخول\" في قائمة المستخدم."
-
-#: ../../learn.rst:48
-msgid "Once you have signed in to Kolibri, you can see and edit your user data from the **Profile** option: access it from the main sidebar menu (below **Learn**), or from the user menu."
-msgstr "حالما تقوم بتسجيل الدخول لكوليبري، ستكون قادراً على رؤية وتحرير بيانات المستخدم الخاصة بك من خيارات **الملف الشخصي**: قم بالوصول إليها من خلال قائمة الشريط الجانبي الرئيسية (تحت **تعلم**)، أو من قائمة المستخدم."
-
-#: ../../learn.rst:56
-msgid "To sign out from Kolibri you can either:"
-msgstr "لتسجيل الخروج من كوليبري يمكنك إما:"
-
-#: ../../learn.rst:54
-msgid "Click the user icon in the upper right corner and select **Sign out** option, **OR**"
-msgstr "قم بالنقر على أيقونة المستخدم في الزاوية اليمينية العليا وحدد خيار **تسجيل الخروج**، **أو**"
-
-#: ../../learn.rst:55
-msgid "Select **Sign out** option in the main sidebar menu."
-msgstr "حدد خيار **تسجيل الخروج** من القائمة الرئيسية في الشريط الجانبي."
-
-#: ../../learn.rst:61
-msgid "Create an account"
-msgstr "إنشاء حساب"
-
-#: ../../learn.rst:63
-msgid "To create your own account on a **Kolibri** facility and start learning, follow these steps:"
-msgstr "لإنشاء حساب خاص بك على مرفق **كوليبري** التعليمي وبدء التعلم، قم باتباع الخطوات التالية:"
-
-#: ../../learn.rst:65
-msgid "Click :guilabel:`CREATE AN ACCOUNT` button on :ref:`Kolibri sign in page <sign_in_page>`."
-msgstr "قم بالنقر على زر :guilabel:`إنشاء حساب` في :ref:`صفحة تسجيل الدخول إلى كوليبري <sign_in_page>`."
-
-#: ../../learn.rst:66
-msgid "Type in your chosen username and password (twice)."
-msgstr "قم بكتابة اسم المستخدم الذي اخترته وكلمة السر (مرتين)."
-
-#: ../../learn.rst:67
-msgid "Click the :guilabel:`FINISH` button."
-msgstr "قم بالنقر على زر :guilabel:`إنهاء`."
-
-#: ../../learn.rst:69
-msgid "When page reloads you will see the Learn page with Kolibri channels."
-msgstr "عند إعادة تحميل الصفحة، ستشاهد صفحة التعلم مع قنوات كوليبري."
-
-#: ../../learn.rst:72
-msgid "Make sure to remember your username and password, or save them in a safe place!"
-msgstr "تأكد من تذكّر اسم المستخدم وكلمة المرور الخاصين بك، أو قم بحفظهما في مكان آمن!"
-
-#: ../../learn.rst:79
-msgid "Classes"
-msgstr "الصفوف الدراسية"
-
-#: ../../learn.rst:81
-msgid "Each time you login into **Kolibri**, the first thing you will see is the **Learn** page with the list of all the classes you are enrolled to."
-msgstr "في كل مرة تقوم بها بتسجيل الدخول إلى **كوليبري**، أول ما يمكنك مشاهدته هو صفحة **التعلم** مع قائمة بكافة الصفوف الدراسية التي تم ضمك إليها."
-
-#: ../../learn.rst:86
-msgid "Select one of your classes to access :ref:`Lessons` and :ref:`Quizzes` teachers or coaches prepared for your class."
-msgstr "قم بتحديد أحد الصفوف الدراسية الخاصة بك للدخول إلى :ref:`الدروس <lessons>` و :ref:`الاختبارات القصيرة <quizzes>` التي قام بتحضيرها الأساتذة أو المدربون لصفك الدراسي."
-
-#: ../../learn.rst:93
-msgid "Channels"
-msgstr "القنوات التعليمية"
-
-#: ../../learn.rst:95
-msgid "Use this tab (|channels| icon) to navigate through the complete set of learning topics and materials available in Kolibri. You can browse it as you wish, or according to indications from your teachers and coaches."
-msgstr "استخدم علامة التبويب (أيقونة |channels|) للتنقل وإكمال ضبط مواضيع التعلم والمواد المتاحة في كوليبري. يمكنك استعراضها كما ترغب، أو بحسب إرشادات مدرسيك ومدربيك."
-
-#: ../../learn.rst:97
-msgid "Depending on how your school and teachers or coaches decided to organize the content, you may have one or more channels available here. Follow the indications by your teachers or coaches on how to use the content from each available channel."
-msgstr "اعتماداً على الطريقة التي قررت بها مدرستك والمدرسون أو المدربون تنظيم المحتوى، من الممكن أن يكون لديك قناة أو أكثر من القنوات التعليمية المتاحة هنا. قم باتباع إرشادات المعلمين أو المدربين حول كيفية استخدام المحتوى في كل قناة متاحة."
-
-#: ../../learn.rst:104
-msgid "Recommended"
-msgstr "يوصى به"
-
-#: ../../learn.rst:106
-msgid "In this tab (|recommended| icon) you can see various sections:"
-msgstr "يمكنك رؤية أقسام مختلفة في تبويب (أيقونة |recommended|):"
-
-#: ../../learn.rst:108
-msgid "**Most popular** displays the most frequently used materials in your school or facility."
-msgstr "يعرض قسم **الأكثر استخداماً** المواد الأكثر استخداماً في مدرستك أو مرفقك التعليمي."
-
-#: ../../learn.rst:109
-msgid "**Resume** displays activities that you started but haven't finished yet."
-msgstr "يعرض قسم **استمرار** النشاطات التي بدأتها ولم تكملها بعد."
-
-#: ../../learn.rst:111
-msgid "These learning topics and materials are either related to what you were doing the last time you used Kolibri. or recommended by your teachers and coaches."
-msgstr "تتعلق موضوعات ومواد التعلم هذه بما كنت تفعله في المرة الأخيرة التي استخدمت فيها كوليبري. أو قد تكون موضوعات ومواد موصىً بها من قبل معلميك ومدربيك."
-
-#: ../../learn.rst:113
-msgid "The number of displayed content items in each row will depend on the width of your display, and you can browse with the |arrow-left| and |arrow-right| icons at the beginning and the end of the section rows."
-msgstr "يعتمد عدد عناصر المحتوى المعروضة في كل صف على عرض الشاشة، وتستطيع التصفح باستخدام رموز |arrow-left| و |arrow-right| في بداية ونهاية صفوف القسم."
-
-#: ../../learn.rst:119
-msgid "**Next steps** and **Resume** are not visible if you are browsing as a guest."
-msgstr "**الخطوات التالية** و **استمرار** هما قسمان غير مرئيان في حال كنت تتصفح كزائر."
-
-#: ../../learn.rst:123
-msgid "Navigate Kolibri topics with breadcrumb links"
-msgstr "التنقل بين مواضيع كوليبري عبر روابط مسارات التنقل"
-
-#: ../../learn.rst:125
-msgid "When you are browsing a topic in Kolibri, the **Breadcrumb** links indicate previously visited, more general topics. Current topic is at the last position, and you can click any of the previous links in the breadcrumb to go back to a specific broader topic."
-msgstr "عندما تستعرض أحد مواضيع في كوليبري، تشير روابط **مسارات التنقل** إلى موضوعات تمت زيارتها سابقاً وإلى مواضيع أكثر عمومية. سيكون الموضوع الحالي في الموضع الأخير، ويمكنك النقر فوق أي من الروابط السابقة في مسار التنقل للعودة إلى موضوع رئيسي معين."
-
-#: ../../learn.rst:130
-msgid "If the full length of the breadcrumbs becomes too wide for the width of your display, the more general topics will be hidden. Click the leftmost down arrow button to access them."
-msgstr "في حال أصبح الطول الكامل لمسارات التنقل أوسع من مجال الشاشة، سيتم إخفاء الموضوعات العامة. انقر على زر السهم الموجود في أقصى اليسار للوصول إليها."
-
-#: ../../learn.rst:136
-msgid "Search"
-msgstr "البحث"
-
-#: ../../learn.rst:138
-msgid "If you are looking for a specific subject, topic, or term, use the **Search** feature:"
-msgstr "في حال كنت تبحث عن موضوع أو مصطلح معين، قم باستخدام ميزة **البحث**:"
-
-#: ../../learn.rst:140
-msgid "Type the word or combination of words you are looking for in the search field located in the top bar."
-msgstr "قم بكتابة الكلمة أو مجموعة الكلمات التي تبحث عنها في خانة البحث الموجودة في الشريط العلوي."
-
-#: ../../learn.rst:141
-msgid "Press :guilabel:`Enter` or click the |search| button to display the results."
-msgstr "قم بالضغط على :guilabel:`مفتاح الادخال` أو بالنقر على زر |search| لعرض نتائج البحث."
-
-#: ../../learn.rst:142
-msgid "Filter the search results by channel or type of content."
-msgstr "قم بفرز نتائج البحث حسب القناة أو نوع المحتوى."
-
-#: ../../learn.rst:148
-msgid "Some Kolibri resources may be duplicated in different topics and/or channels. Search results will indicate when a resource is duplicated, and you can click on the ``...locations`` link to discover the details for each location."
-msgstr "قد تتكرر بعض مصادر كوليبري في مواضيع و/ أو قنوات تعليمية مختلفة. ستشير نتائج البحث إلى ذلك عندما يتكرر المصدر، وبإمكانك النقر فوق رابط ``...مواقع`` لاكتشاف تفاصيل كل موقع."
-
-#: ../../learn.rst:157
-msgid "Details for the duplicated resources in the search results."
-msgstr "تفاصيل المصادر المتكررة في نتائج البحث."
-
-#: ../../learn.rst:163
-msgid "Content types"
-msgstr "أنواع المحتوى"
-
-#: ../../learn.rst:165
-msgid "You may see different types of content available in Kolibri channels, and you can easily distinguish them by their icons:"
-msgstr "من الممكن أن تشاهد أنواعاً مختلفةً من المحتوى المتوفر في قنوات كوليبري، وبإمكانك التمييز بينها بسهولة من خلال أيقوناتها:"
-
-#: ../../learn.rst:167
-msgid "Videos - |video-icon|"
-msgstr "مقاطع الفيديو - |video-icon|"
-
-#: ../../learn.rst:168
-msgid "Exercises - |exercise-icon|"
-msgstr "تمارين - |exercise-icon|"
-
-#: ../../learn.rst:169
-msgid "Documents - |doc-icon|"
-msgstr "مستندات - |doc-icon|"
-
-#: ../../learn.rst:170
-msgid "Interactive HTML Apps - |html-icon|"
-msgstr "تطبيقات HTML التفاعلية - |html-icon|"
-
-#: ../../learn.rst:171
-msgid "Topics - |topic-icon|"
-msgstr "مواضيع - |topic-icon|"
-
-#: ../../learn.rst:173
-msgid "When you start doing an exercise, viewing a video, or reading a document, it will be marked with the |in-progress| icon. Once you finish viewing a video or complete the exercise, they will be marked with the |completed| icon."
-msgstr "عندما تبدأ حل تمرين أو مشاهدة مقطع فيديو أو قراءة مستند، سيتم تمييزه من خلال وضع أيقونة |in-progress|. بمجرد الانتهاء من مشاهدة مقطع الفيديو أو إكمال التمرين، سيتم تمييزه بأيقونة |completed|."
-
-#: ../../learn.rst:178
+#: ../../learn/activities.rst:24
 msgid "Progress indicator icons for learning resources."
 msgstr "أيقونات مؤشر التقدم المحرز لمصادر التعلم."
 
-#: ../../learn.rst:181
-msgid "Exercises"
-msgstr "تمارين"
+#: ../../learn/activities.rst:26
+msgid ""
+"When you complete a resource, the **Resource completed** window opens. If"
+" you are signed in, you will see the points you earned, and if you are "
+"not, you will be invited to sign in or create an account to begin earning"
+" points. Depending on the resource, you can then:"
+msgstr ""
+"عند إكمال مصدر ما، تُفتح نافذة **اكتمل المصدر**. إذا كنت قد سجلت الدخول، "
+"فستظهر لك النقاط التي كسبتها، وإذا لم تكن كذلك، فستُدعى إلى تسجيل الدخول أو "
+"إنشاء حساب لتبدأ بكسب النقاط. وبحسب المصدر، يمكنك بعدها:"
 
-#: ../../learn.rst:183
-msgid "Kolibri **Exercises** can require you to do different things: fill in a missing number, write a formula, choose one of the available options, etc. Each correct answer gets you a check mark, and majority of exercises require 5 correct answers in a row to be completed. Some exercises can offer one or more hints, to help you solve the problem."
-msgstr "من الممكن أن تتطلب **تمارين** كوليبري القيام بعدة أمور: إكمال الرقم المفقود، كتابة معادلة، اختيار من بين عدة خيارات متاحة، إلخ. كل إجابة صحيحة ستمنحك علامة ✓، وتتطلب غالبية التمارين خمس إجابات صحيحة لكي تكتمل. من الممكن لبعض التمارين أن تتيح تلميحاً أو أكثر لمساعدتك على حل المسألة."
+#: ../../learn/activities.rst:28
+msgid "Click :guilabel:`MOVE ON` to open the next resource in the folder."
+msgstr "قم بالنقر على :guilabel:`استمر` لفتح المصدر التالي في المجلد."
 
-#: ../../learn.rst:185
-msgid "Independent of the required action (writing an answer yourself or choosing one of the options), these are the steps to follow."
-msgstr "بغض النظر عن الإجراء المطلوب (كتابة إجابة بنفسك أو اختيار أحد الخيارات)، فهذه هي الخطوات التي ينبغي عليك اتباعها."
+#: ../../learn/activities.rst:29
+msgid "Click :guilabel:`STAY HERE` to stay on the resource and keep practicing."
+msgstr ""
+"قم بالنقر على :guilabel:`ابق في هذا المصدر` للبقاء في المصدر ومواصلة "
+"التدريب."
 
-#: ../../learn.rst:187
+#: ../../learn/activities.rst:30
+msgid ""
+"Click one of the related resources that Kolibri suggests under **You may "
+"find helpful**."
+msgstr ""
+"قم بالنقر على أحد المصادر ذات الصلة التي يقترحها كوليبري تحت عنوان **قد تجد "
+"ما يلي مفيداً**."
+
+#: ../../learn/activities.rst:32
+msgid ""
+"You can open this window again with the |forwardRounded| **Next steps** "
+"button in the top bar of the resource."
+msgstr ""
+"يمكنك فتح هذه النافذة مرة أخرى بزر **الخطوات التالية** |forwardRounded| في "
+"الشريط العلوي للمصدر."
+
+#: ../../learn/activities.rst:-1
+msgid ""
+"The Resource completed window, showing the points earned and the Stay "
+"here button."
+msgstr ""
+"نافذة «اكتمل المصدر»، وتظهر فيها النقاط المكتسبة وزر «ابق في هذا المصدر»."
+
+#: ../../learn/activities.rst:39
+msgid "|practiceShaded| Exercises"
+msgstr "|practiceShaded| التمارين"
+
+#: ../../learn/activities.rst:41
+msgid ""
+"Kolibri **Exercises** can require you to do different things: fill in a "
+"missing number, write a formula, choose one of the available options, "
+"etc. Each correct answer gets you a check mark, and majority of exercises"
+" require 5 correct answers in a row to be completed. Some exercises can "
+"offer one or more hints, to help you solve the problem."
+msgstr ""
+"من الممكن أن تتطلب **تمارين** كوليبري القيام بعدة أمور: إكمال الرقم المفقود،"
+" كتابة معادلة، اختيار من بين عدة خيارات متاحة، إلخ. كل إجابة صحيحة ستمنحك "
+"علامة ✓، وتتطلب غالبية التمارين خمس إجابات صحيحة لكي تكتمل. من الممكن لبعض "
+"التمارين أن تتيح تلميحاً أو أكثر لمساعدتك على حل المسألة."
+
+#: ../../learn/activities.rst:43
+msgid ""
+"Independent of the required action (writing an answer yourself or "
+"choosing one of the options), these are the steps to follow."
+msgstr ""
+"بغض النظر عن الإجراء المطلوب (كتابة إجابة بنفسك أو اختيار أحد الخيارات)، "
+"فهذه هي الخطوات التي ينبغي عليك اتباعها."
+
+#: ../../learn/activities.rst:45
 msgid "**Read the question carefully**."
 msgstr "**قم بقراءة السؤال بعناية**."
 
-#: ../../learn.rst:188
-msgid "Write the answer or choose one of the provided options."
-msgstr "قم بكتابة الإجابة أو اختيار أحد الخيارات المتاحة."
+#: ../../learn/activities.rst:46
+msgid ""
+"Write the answer or choose one of the provided options. When you click an"
+" answer box that expects a number or a formula, an on-screen keypad "
+"opens, and you can use it or your keyboard. Click the X button on the "
+"keypad to close it."
+msgstr ""
+"قم بكتابة الإجابة أو اختر أحد الخيارات المقدمة. عند النقر على مربع إجابة "
+"ينتظر رقماً أو معادلة، تُفتح لوحة مفاتيح على الشاشة، ويمكنك استخدامها أو "
+"استخدام لوحة مفاتيحك. قم بالنقر على الزر X في لوحة المفاتيح لإغلاقها."
 
-#: ../../learn.rst:189
+#: ../../learn/activities.rst:47
 msgid "When you are ready to submit, click the :guilabel:`CHECK` button."
-msgstr "عندما تكون جاهزاً للتقديم، قم بالنقر على زر :guilabel:`التحقق`."
+msgstr "عندما تكون جاهزاً للتقديم، قم بالنقر على زر :guilabel:`التّحقُّق`."
 
-#: ../../learn.rst:191
-msgid "When the answer is correct and a |green-check| icon appears in the progress bar below the exercise, click the :guilabel:`NEXT` button to proceed."
-msgstr "في حال كانت الإجابة صحيحة وظهرت أيقونة |green-check| في شريط التقدم المحرز أسفل التمرين، قم بالنقر على زر :guilabel:`التالي` للمتابعة."
+#: ../../learn/activities.rst:49
+msgid ""
+"When the answer is correct and a |correct| correct icon appears in the "
+"progress bar below the exercise, click the :guilabel:`NEXT` button to "
+"proceed."
+msgstr ""
+"عندما تكون الإجابة صحيحة وتظهر أيقونة الإجابة الصحيحة |correct| في شريط "
+"التقدم أسفل التمرين، قم بالنقر على زر :guilabel:`التالي` للمتابعة."
 
-#: ../../learn.rst:192
-msgid "If the answer is incorrect, read the question again, and try another answer. You can also click the :guilabel:`USE A HINT` button, read the suggestions, and try to answer again."
-msgstr "في حال كانت الإجابة خاطئة، قم بقراءة السؤال مجدداً وجرب إجابة أخرى. يمكنك أيضاً النقر على زر :guilabel:`استخدم تلميحاً`، قم بقراءة الاقتراحات، ومن ثم حاول الإجابة مجدداً."
+#: ../../learn/activities.rst:50
+msgid ""
+"If the answer is |incorrect| incorrect, read the question again, and try "
+"another answer. You can also click the *Use a hint* link, read the "
+"suggestions, and try to answer again. The number next to the link shows "
+"how many hints are left."
+msgstr ""
+"إذا كانت الإجابة غير صحيحة |incorrect| ، فاقرأ السؤال مرة أخرى وجرب إجابة "
+"أخرى. يمكنك أيضاً النقر على رابط *أظهر تلميحاً* وقراءة الاقتراحات ثم محاولة "
+"الإجابة مجدداً. ويدل الرقم المجاور للرابط على عدد التلميحات المتبقية."
 
-#: ../../learn.rst:193
-msgid "The progress bar below the exercise is taking into account only the most recent answers you give, which means that you need to have the required number of |green-check| icons **in the row** for the exercise to be considered completed."
-msgstr "إن شريط التقدم المحرز أسفل التمرين يأخذ بالاعتبار فقط الإجابات التي أعطيتها مؤخراً، ما يعني أنك تحتاج للحصول على العدد المطلوب من أيقونات |green-check| **بشكل متتالي** ليتم اعتبار التمرين مكتملاً."
+#: ../../learn/activities.rst:51
+msgid ""
+"The progress bar below the exercise is taking into account only the most "
+"recent answers you give, which means that you need to have the required "
+"number of |correct| correct icons **in the row** for the exercise to be "
+"considered completed."
+msgstr ""
+"لا يأخذ شريط التقدم أسفل التمرين في الحسبان إلا أحدث إجاباتك، أي أنك تحتاج "
+"إلى العدد المطلوب من أيقونات الإجابة الصحيحة |correct| **بشكل متتالٍ** كي "
+"يُعد التمرين مكتملاً."
 
-#: ../../learn.rst:198
-msgid "The correct answers in the image above are not in a row; this exercise will be completed only after you give 5 correct answers one after another."
-msgstr "الإجابات الصحيحة في الصورة أعلاه ليست متتالية؛ سيتم إكمال هذا التمرين فقط عند إعطاء خمس إجابات إجابات صحيحة واحدة تلو الاخرى."
+#: ../../learn/activities.rst
+msgid ""
+"If the exercise requires 5 green check marks, you must provide 5 correct "
+"answers one after another."
+msgstr ""
+"إذا كان التمرين يتطلب 5 علامات صح خضراء، فعليك أن تقدم 5 إجابات صحيحة "
+"متتالية."
 
-#: ../../learn.rst:200
-msgid "Once you have achieved the required number of correct answers in a row, you will be rewarded points, and see the suggestion to continue. Click the :guilabel:`NEXT RESOURCE` below to continue learning with the rest of the material in that topic."
-msgstr "بمجرد حصولك على العدد المطلوب من الإجابات الصحيحة المتتالية، ستتم مكافاتك بنقاط، وستشاهد اقتراحاً بالمواصلة. قم بالنقر على :guilabel:`المصدر التالي` في الأسفل لمتابعة التعلم مع بقية مواد ذلك الموضوع."
+#: ../../learn/activities.rst:56
+msgid ""
+"The correct answers are not in a row; this exercise will be completed "
+"only after you give 5 correct answers one after another."
+msgstr ""
+"الإجابات الصحيحة ليست متتالية؛ ولن يكتمل هذا التمرين إلا بعد أن تقدم 5 "
+"إجابات صحيحة متتالية."
 
-#: ../../learn.rst:201
-msgid "If you are unable to solve some questions, try reviewing the videos in that same topic, or seek help from your peers or teacher/coach."
-msgstr "في حال كنت غير قادر على حل بعض الأسئلة، جرب استعراض مقاطع الفيديو الخاصة بنفس الموضوع، أو قم بطلب المساعدة من أقرانك أو أستاذك/ مدربك."
+#: ../../learn/activities.rst:58
+msgid ""
+"Once you have achieved the required number of correct answers in a row, "
+"you will be rewarded points, and the **Resource completed** window will "
+"open with suggestions on how to continue, for example to move on to the "
+"next resource in that folder."
+msgstr ""
+"بعد أن تحقق العدد المطلوب من الإجابات الصحيحة المتتالية، ستُمنح نقاطاً، "
+"وتُفتح نافذة **اكتمل المصدر** مع اقتراحات لكيفية المتابعة، مثل الانتقال إلى "
+"المصدر التالي في ذلك المجلد."
 
-#: ../../learn.rst:205
-msgid "Video and Audio Player options"
-msgstr "خيارات مشغل مقاطع الصوت والفيديو"
+#: ../../learn/activities.rst:59
+msgid ""
+"If you are unable to solve some questions, try reviewing the videos in "
+"that same folder, or seek help from your peers or teacher/coach."
+msgstr ""
+"إذا تعذر عليك حل بعض الأسئلة، فحاول مراجعة مقاطع الفيديو في المجلد نفسه، أو "
+"اطلب المساعدة من زملائك أو معلمك أو مدربك."
 
-#: ../../learn.rst:207
-msgid "To play videos and listen to audio files in Kolibri you have several available control buttons at the bottom of the player screen. Move the cursor or tap on the player screen to make appear the control buttons while playing."
-msgstr "لتشغيل ملفات الفيديو والاستماع إلى الملفات الصوتية في كوليبري، هناك العديد من أزرار التحكم المتاحة لك في أسفل شاشة المشغل. قم بتحريك المؤشر أو بالضغط على شاشة المشغل لتظهر أزرار التحكم أثناء التشغيل."
+#: ../../learn/activities.rst:63
+msgid "|pointsActive| Points"
+msgstr "|pointsActive| النقاط"
 
-#: ../../learn.rst:212
+#: ../../learn/activities.rst:65
+msgid ""
+"Every time you complete a resource (finish viewing a video, reading a "
+"document, or when you achieve the required number of correct answers in "
+"an exercise), you will be rewarded with |pointsActive| points."
+msgstr ""
+"في كل مرة تُكمل فيها مصدراً (بالانتهاء من مشاهدة فيديو أو قراءة مستند، أو "
+"بتحقيق العدد المطلوب من الإجابات الصحيحة في تمرين)، ستُمنح نقاطاً "
+"|pointsActive|."
+
+#: ../../learn/activities.rst:67
+msgid ""
+"You can keep track of the total points you have in the upper right "
+"corner, near the |person| user menu."
+msgstr ""
+"يمكنك متابعة مجموع نقاطك في الزاوية العلوية اليمنى، قرب قائمة المستخدم "
+"|person|."
+
+#: ../../learn/activities.rst:72
+msgid ""
+"Total points will also be visible on your :ref:`profile <profile>` page: "
+"access it from the main sidebar menu (below |learn| **Learn**), or from "
+"the |person| user menu."
+msgstr ""
+"يظهر مجموع النقاط أيضاً في صفحة :ref:`ملفك الشخصي <profile>`: يمكنك الوصول "
+"إليها من القائمة الرئيسية في الشريط الجانبي (أسفل |learn| **تعلّم**)، أو من "
+"قائمة المستخدم |person|."
+
+#: ../../learn/activities.rst:76
+msgid "|watchSolid| Video and |listenShaded| audio player options"
+msgstr "خيارات مشغل الفيديو |watchSolid| والصوت |listenShaded|"
+
+#: ../../learn/activities.rst:78
+msgid ""
+"To play videos and listen to audio files in Kolibri you have several "
+"available control buttons at the bottom of the player screen. Move the "
+"cursor or tap on the player screen to make appear the control buttons "
+"while playing."
+msgstr ""
+"لتشغيل ملفات الفيديو والاستماع إلى الملفات الصوتية في كوليبري، هناك العديد "
+"من أزرار التحكم المتاحة لك في أسفل شاشة المشغل. قم بتحريك المؤشر أو بالضغط "
+"على شاشة المشغل لتظهر أزرار التحكم أثناء التشغيل."
+
+#: ../../learn/activities.rst:83
 msgid "Kolibri video and audio player."
 msgstr "مشغل كوليبري لمقاطع الصوت والفيديو."
 
-#: ../../learn.rst:214
+#: ../../learn/activities.rst:85
 msgid "(controls at the bottom of the player)"
 msgstr "(أدوات التحكم في الجزء السفلي من المشغل)"
 
-#: ../../learn.rst:216
+#: ../../learn/activities.rst:87
 msgid "Play/Pause buttons"
 msgstr "أزرار التشغيل/ الإيقاف المؤقت"
 
-#: ../../learn.rst:217
+#: ../../learn/activities.rst:88
 msgid "Rewind/Fast forward buttons by +/- 10 seconds"
 msgstr "أزرار الإرجاع/ التقديم السريع بمعدل +/- ١٠ ثوانٍ"
 
-#: ../../learn.rst:218
+#: ../../learn/activities.rst:89
 msgid "Time tracker indicator with progress bar"
 msgstr "مؤشر تعقب الوقت مع شريط التقدم المحرز"
 
-#: ../../learn.rst:219
+#: ../../learn/activities.rst:90
 msgid "Video duration indicator"
 msgstr "مؤشر مدة مقطع الفيديو"
 
-#: ../../learn.rst:220
+#: ../../learn/activities.rst:91
 msgid "Volume scrollbar"
 msgstr "شريط التحكم بالصوت"
 
-#: ../../learn.rst:221
+#: ../../learn/activities.rst:92
 msgid "Playback speed selector"
 msgstr "إعادة تشغيل محدد السرعة"
 
-#: ../../learn.rst:222
-msgid "Display **closed captions** (subtitles)"
-msgstr "عرض **الشروحات التوضيحية المغلقة** (الترجمات)"
+#: ../../learn/activities.rst:93
+msgid "Display **closed captions** (subtitles) and interactive transcript"
+msgstr "عرض **التسميات التوضيحية** (الترجمة المصاحبة) والنص التفاعلي"
 
-#: ../../learn.rst:223
+#: ../../learn/activities.rst:94
 msgid "Fullscreen button"
 msgstr "زر ملء الشاشة"
 
-#: ../../learn.rst:226
-msgid "Use the :guilabel:`DOWNLOAD CONTENT` button below the player to download the video, audio and thumbnail files to your computer. Some videos will provide multiple resolution options."
-msgstr "قم باستخدام زر :guilabel:`تحميل المحتوى` أسفل المشغل لتحميل ملفات الفيديو أو الصوت أو الصور المصغرة على حاسبك. ستتيح بعض مقاطع الفيديو خيارات دقة متعددة."
+#: ../../learn/activities.rst:98
+msgid "Interactive video transcript"
+msgstr "النص التفاعلي للفيديو"
 
-#: ../../learn.rst:230
-msgid "PDF Viewer options"
-msgstr "خيارات عارض ملفات PDF"
+#: ../../learn/activities.rst:100
+msgid ""
+"When a video has captions available, you can choose to view them at the "
+"bottom of the player, or open them as an interactive transcript."
+msgstr ""
+"عندما تتوفر تسميات توضيحية للفيديو، يمكنك اختيار عرضها أسفل المشغل، أو فتحها"
+" في صورة نص تفاعلي."
 
-#: ../../learn.rst:233
-msgid "Options for viewing PDF files will depend on the browser and operating system you are using to view Kolibri."
-msgstr "تعتمد خيارات عرض ملفات PDF على المتصفح ونظام التشغيل اللذين تستخدمهما لعرض كوليبري."
+#: ../../learn/activities.rst:102
+msgid ""
+"Click the :guilabel:`CC` button at the bottom of the player and select "
+"**Transcript**."
+msgstr ""
+"قم بالنقر على زر :guilabel:`CC` أسفل المشغل وقم باختيار **التسميات "
+"التوضيحية**."
 
-#: ../../learn.rst:235 ../../learn.rst:252
-msgid "Use the |fullscreen| button in the upper right corner to open the ebook in fullscreen view."
-msgstr "قم باستخدام زر |fullscreen| في الزاوية اليمينة العليا لفتح كتاب إلكتروني بعرض ملء الشاشة."
+#: ../../learn/activities.rst:103
+msgid ""
+"Scroll up and down the transcript and click on the chosen timestamp to "
+"navigate more easily between various video sections."
+msgstr ""
+"مرر النص صعوداً ونزولاً وقم بالنقر على الطابع الزمني الذي تختاره للتنقل "
+"بسهولة أكبر بين أقسام الفيديو."
 
-#: ../../learn.rst:236
-msgid "With the :guilabel:`+` and :guilabel:`-` buttons you can zoom the document in and out."
-msgstr "يمكنك تكبير وتصغير المستند من خلال أزرار :guilabel:`+` و :guilabel:`-`."
+#: ../../learn/activities.rst:108
+msgid ""
+"Kolibri allows you to navigate videos using the captions inside the "
+"transcript."
+msgstr ""
+"يتيح لك كوليبري التنقل في مقاطع الفيديو باستخدام التسميات التوضيحية داخل "
+"النص."
 
-#: ../../learn.rst:237
-msgid "Use the :guilabel:`Esc` key to close the fullscreen view and return."
-msgstr "قم باستخدام مفتاح :guilabel:`Esc` لإغلاق عرض ملء الشاشة والعودة."
+#: ../../learn/activities.rst:113
+msgid "|readShaded| PDF viewer options"
+msgstr "خيارات عارض ملفات PDF |readShaded|"
 
-#: ../../learn.rst:238
-msgid "Use the :guilabel:`DOWNLOAD CONTENT` button below the PDF viewer to download the PDF file to your computer."
-msgstr "قم باستخدام زر :guilabel:`تحميل المحتوى` تحت عارض PDF لتحميل ملف PDF على حاسبك."
+#: ../../learn/activities.rst:116
+msgid ""
+"Options for viewing PDF files will depend on the browser and operating "
+"system you are using to view Kolibri."
+msgstr ""
+"تعتمد خيارات عرض ملفات PDF على المتصفح ونظام التشغيل اللذين تستخدمهما لعرض "
+"كوليبري."
 
-#: ../../learn.rst:245
-msgid "Ebook Viewer options"
-msgstr "خيارات عارض الكتب الالكترونية"
+#: ../../learn/activities.rst:118 ../../learn/activities.rst:135
+msgid ""
+"Use the |fullscreen| fullscreen button in the upper right corner to open "
+"the ebook in fullscreen view."
+msgstr ""
+"قم باستخدام زر ملء الشاشة |fullscreen| في الزاوية العلوية اليمنى لفتح الكتاب"
+" الإلكتروني بملء الشاشة."
 
-#: ../../learn.rst:247
-msgid "To read digital books in Kolibri you have several available controls inside the reader."
-msgstr "لقراءة الكتب الرقمية في كوليبري، لديك العديد من أدوات التحكم المتاحة داخل القارئ."
+#: ../../learn/activities.rst:119
+msgid ""
+"With the :guilabel:`+` and :guilabel:`-` buttons you can zoom the "
+"document in and out."
+msgstr ""
+"يمكنك تكبير وتصغير المستند من خلال أزرار :guilabel:`+` و :guilabel:`-`."
 
-#: ../../learn.rst:249
-msgid "Use the |toc| button in the upper left corner to view the table of content with all the book chapters."
-msgstr "قم باستخدام زر |toc| في الزاوية اليسارية العليا لعرض جدول المحتوى مع كافة فصول الكتاب."
+#: ../../learn/activities.rst:120
+msgid ""
+"Use the :guilabel:`Esc` key or the |fullscreen_exit| fullscreen exit "
+"button to close the fullscreen view and return."
+msgstr ""
+"قم باستخدام المفتاح :guilabel:`Esc` أو زر الخروج من ملء الشاشة "
+"|fullscreen_exit| لإغلاق عرض ملء الشاشة والعودة."
 
-#: ../../learn.rst:250
-msgid "Click the |epub-settings| button to adjust the text size and the background color."
-msgstr "قم بالنقر على زر |epub-settings| لضبط حجم النص ولون الخلفية."
+#: ../../learn/activities.rst:121
+msgid ""
+"To save the PDF file on your device, use the :guilabel:`SAVE TO DEVICE` "
+"button in the |info| **View information** sidebar, if it is enabled in "
+"the facility settings."
+msgstr ""
+"لحفظ ملف PDF على جهازك، قم باستخدام زر :guilabel:`حفظ إلى الجهاز` في الشريط "
+"الجانبي |info| **عرض المعلومات**، إذا كان مُفعلاً في إعدادات المرفق "
+"التعليمي."
 
-#: ../../learn.rst:251
-msgid "If you want to search for a word or a phrase, use the |search| button."
-msgstr "في حال كنت ترغب في البحث عن كلمة أو عبارة، قم باستخدام زر |search|."
+#: ../../learn/activities.rst:128
+msgid "|readShaded| Ebook viewer options"
+msgstr "خيارات عارض الكتب الإلكترونية |readShaded|"
 
-#: ../../learn.rst:253
-msgid "Close the fullscreen view with the :guilabel:`Esc` key."
-msgstr "قم بإغلاق عرض ملء الشاشة من خلال مفتاح :guilabel:`Esc`."
+#: ../../learn/activities.rst:130
+msgid ""
+"To read digital books in Kolibri you have several available controls "
+"inside the reader."
+msgstr ""
+"لقراءة الكتب الرقمية في كوليبري، لديك العديد من أدوات التحكم المتاحة داخل "
+"القارئ."
 
-#: ../../learn.rst:254
-msgid "Navigate through the book pages with |previous-page| and |next-page| buttons, or with the slider control at the bottom."
-msgstr "قم بتصفح الكتاب عن طريق أزرار |previous-page| و |next-page|، أو من خلال التحكم بشريط التمرير في الأسفل."
+#: ../../learn/activities.rst:132
+msgid ""
+"Use the |list| list button in the upper left corner to view the table of "
+"content with all the book chapters."
+msgstr ""
+"قم باستخدام زر القائمة |list| في الزاوية العلوية اليسرى لعرض جدول المحتويات "
+"بجميع فصول الكتاب."
 
-#: ../../learn.rst:255
-msgid "Use the :guilabel:`DOWNLOAD CONTENT` button below the viewer to download the ePub file to your computer."
-msgstr "قم باستخدام زر :guilabel:`تحميل المحتوى` تحت العارض لتحميل ملف ePub على حاسبك."
+#: ../../learn/activities.rst:133
+msgid ""
+"Click the |tune| settings button to open the **Settings** sidebar, where "
+"you can change the text size with the :guilabel:`DECREASE` and "
+":guilabel:`INCREASE` buttons, and choose the colors of the page under "
+"**Themes** (white, beige, grey, black, yellow or blue) or **My themes** "
+"(:ref:`how to create your own theme <epub_custom_themes>`)."
+msgstr ""
+"قم بالنقر على زر الإعدادات |tune| لفتح الشريط الجانبي **الإعدادات**، حيث "
+"يمكنك تغيير حجم النص بالزرين :guilabel:`تخفيض` و :guilabel:`زيادة`، واختيار "
+"ألوان الصفحة ضمن **الموضوع** (أبيض أو بيج أو رمادي أو أسود أو أصفر أو أزرق) "
+"أو **السمات الخاص بي** (:ref:`كيفية إنشاء سمتك الخاصة "
+"<epub_custom_themes>`)."
 
-#: ../../learn.rst:264
+#: ../../learn/activities.rst:134
+msgid ""
+"If you want to search for a word or a phrase, use the |search| search "
+"button."
+msgstr "إذا أردت البحث عن كلمة أو عبارة، فاستخدم زر البحث |search|."
+
+#: ../../learn/activities.rst:136 ../../learn/activities.rst:175
+msgid ""
+"Close the fullscreen view with the :guilabel:`Esc` key or the "
+"|fullscreen_exit| fullscreen exit button."
+msgstr ""
+"أغلق عرض ملء الشاشة بالمفتاح :guilabel:`Esc` أو بزر الخروج من ملء الشاشة "
+"|fullscreen_exit|."
+
+#: ../../learn/activities.rst:137
+msgid ""
+"Navigate through the book pages with |back| previous page and |forward| "
+"next page buttons, or with the slider control at the bottom."
+msgstr ""
+"تنقل بين صفحات الكتاب بزري الصفحة السابقة |back| والصفحة التالية |forward| ،"
+" أو بشريط التمرير في الأسفل."
+
+#: ../../learn/activities.rst:138
+msgid ""
+"To save the ePub file on your device, use the :guilabel:`SAVE TO DEVICE` "
+"button in the |info| **View information** sidebar, if it is enabled in "
+"the facility settings."
+msgstr ""
+"لحفظ ملف ePub على جهازك، قم باستخدام زر :guilabel:`حفظ إلى الجهاز` في الشريط"
+" الجانبي |info| **عرض المعلومات**، إذا كان مُفعلاً في إعدادات المرفق "
+"التعليمي."
+
+#: ../../learn/activities.rst
+msgid ""
+"The ebook viewer, with the table of contents, settings, search and "
+"fullscreen buttons in the toolbar."
+msgstr ""
+"عارض الكتب الإلكترونية، وتظهر في شريط أدواته أزرار جدول المحتويات والإعدادات"
+" والبحث وملء الشاشة."
+
+#: ../../learn/activities.rst:145
+msgid "To create your own reading theme:"
+msgstr "لإنشاء سمة القراءة الخاصة بك:"
+
+#: ../../learn/activities.rst:147
+msgid ""
+"Click the |tune| settings button to open the **Settings** sidebar, and "
+"under **My themes** click :guilabel:`ADD NEW THEME`."
+msgstr ""
+"قم بالنقر على زر الإعدادات |tune| لفتح الشريط الجانبي **الإعدادات**، ثم انقر"
+" ضمن **السمات الخاص بي** على :guilabel:`إضافة سمة جديدة`."
+
+#: ../../learn/activities.rst
+msgid ""
+"The ebook viewer with the Settings sidebar open, showing Text size, the "
+"available Themes and the Add new theme button under My themes."
+msgstr ""
+"عارض الكتب الإلكترونية والشريط الجانبي «الإعدادات» مفتوح، ويظهر فيه حجم النص"
+" والسمات المتاحة وزر إضافة سمة جديدة ضمن «السمات الخاص بي»."
+
+#: ../../learn/activities.rst:152
+msgid ""
+"Type a name in the **Theme name** field. Use up to 50 characters, and a "
+"name that is different from the names of your other themes."
+msgstr ""
+"قم بكتابة اسم في حقل **اسم السمة**. قم باستخدام 50 حرفاً كحد أقصى، وقم "
+"باختيار اسم يختلف عن أسماء سماتك الأخرى."
+
+#: ../../learn/activities.rst:153
+msgid ""
+"Click **Background**, **Text** or **Links** to choose the color of the "
+"page, the text and the links. In the window that opens, select the color "
+"(or enter its R, G and B values), and click :guilabel:`SELECT`. The "
+"**Theme preview** shows how the book will look."
+msgstr ""
+"قم بالنقر على **الخلفية** أو **النص** أو **الروابط** لاختيار لون الصفحة "
+"والنص والروابط. في النافذة التي تُفتح، حدد اللون (أو أدخل قيم R و G و B "
+"الخاصة به)، ثم قم بالنقر على :guilabel:`اختيار`. ويُظهر **عرض السمة** الشكل "
+"الذي سيبدو عليه الكتاب."
+
+#: ../../learn/activities.rst:154
+msgid ""
+"Click :guilabel:`ADD`. The theme is applied to the book right away, and "
+"it appears under **My themes**."
+msgstr ""
+"قم بالنقر على :guilabel:`إضافة`. تُطبَق السمة على الكتاب فوراً، وتظهر ضمن "
+"**السمات الخاص بي**."
+
+#: ../../learn/activities.rst
+msgid ""
+"The Add new theme window, with the theme name, a preview and the color "
+"pickers for background, text and links."
+msgstr ""
+"نافذة إضافة سمة جديدة، وفيها اسم السمة ومعاينة وأدوات اختيار ألوان الخلفية "
+"والنص والروابط."
+
+#: ../../learn/activities.rst:159
+msgid "Under **My themes** you can also:"
+msgstr "ضمن **السمات الخاص بي** يمكنك أيضاً:"
+
+#: ../../learn/activities.rst:161
+msgid "Click the name of a theme to apply it."
+msgstr "قم بالنقر على اسم السمة لتطبيقها."
+
+#: ../../learn/activities.rst:162
+msgid ""
+"Click :guilabel:`EDIT` to change the name or the colors of a theme, and "
+":guilabel:`SAVE` to keep the changes."
+msgstr ""
+"قم بالنقر على :guilabel:`تعديل` لتغيير اسم السمة أو ألوانها، ثم على "
+":guilabel:`حفظ` للاحتفاظ بالتغييرات."
+
+#: ../../learn/activities.rst:163
+msgid ""
+"Click :guilabel:`DELETE` to remove a theme, and confirm in the window "
+"that opens."
+msgstr ""
+"قم بالنقر على :guilabel:`حذف` لإزالة سمة، ثم أكد في النافذة التي تُفتح."
+
+#: ../../learn/activities.rst:165
+msgid ""
+"You can keep up to 8 themes of your own. They are saved on the device you"
+" are using, not in your user account, so you will not see them when you "
+"sign in on another device, and other users of the same device and browser"
+" see them too."
+msgstr ""
+"يمكنك الاحتفاظ بما يصل إلى 8 سمات خاصة بك. تُحفظ هذه السمات على الجهاز الذي "
+"تستخدمه وليس في حساب المستخدم الخاص بك، ولذا لن تظهر لك عند تسجيل الدخول على"
+" جهاز آخر، كما تظهر لمستخدمي الجهاز والمتصفح نفسيهما الآخرين."
+
+#: ../../learn/activities.rst:169
+msgid "|readShaded| Bloom book viewer options"
+msgstr "خيارات عارض كتب Bloom |readShaded|"
+
+#: ../../learn/activities.rst:171
+msgid ""
+"Bloom books are listed as **Read** activities, with the same |readShaded|"
+" icon as PDF and ePUB documents."
+msgstr ""
+"تُدرج كتب Bloom ضمن أنشطة **قراءة**، بأيقونة |readShaded| نفسها المستخدمة "
+"لمستندات PDF و ePUB."
+
+#: ../../learn/activities.rst:173
+msgid ""
+"Navigate through the book pages with |back| previous page and |forward| "
+"next page buttons."
+msgstr ""
+"تنقل بين صفحات الكتاب بزري الصفحة السابقة |back| والصفحة التالية |forward|."
+
+#: ../../learn/activities.rst:174
+msgid ""
+"Use the |fullscreen| fullscreen button in the upper right corner to open "
+"the book in fullscreen view."
+msgstr ""
+"قم باستخدام زر ملء الشاشة |fullscreen| في الزاوية العلوية اليمنى لفتح الكتاب"
+" بملء الشاشة."
+
+#: ../../learn/activities.rst:177
+msgid ""
+"Depending on the content of each book, you may also see some of these "
+"buttons, all of them, or none:"
+msgstr ""
+"بحسب محتوى كل كتاب، قد تظهر لك بعض هذه الأزرار أو جميعها أو لا يظهر أي منها:"
+
+#: ../../learn/activities.rst:179
+msgid "**Read aloud** activates the read aloud feature of the book."
+msgstr "**القراءة بصوت عالٍ** يفعل ميزة قراءة الكتاب بصوت عالٍ."
+
+#: ../../learn/activities.rst:180
+msgid "**Ignore image descriptions** skips the descriptions of images."
+msgstr "**تجاهل أوصاف الصور** يتخطى أوصاف الصور."
+
+#: ../../learn/activities.rst:181
+msgid "**Choose language** allows you to choose the language of the book."
+msgstr "**اختيار اللغة** يتيح لك اختيار لغة الكتاب."
+
+#: ../../learn/activities.rst:-1
+msgid ""
+"A Bloom book open in the viewer, with the play button, the accessibility,"
+" language and play options and the page slider."
+msgstr ""
+"كتاب Bloom مفتوح في العارض، ويظهر فيه زر التشغيل وخيارات إمكانية الوصول "
+"واللغة والتشغيل وشريط تمرير الصفحات."
+
+#: ../../learn/activities.rst:187
+msgid "|readShaded| Article viewer options"
+msgstr "خيارات عارض المقالات |readShaded|"
+
+#: ../../learn/activities.rst:189
+msgid ""
+"Articles are listed as **Read** activities, with the same |readShaded| "
+"icon as PDF and ePUB documents. An article is a page that you read by "
+"scrolling down. It has no reader controls of its own, but it can contain "
+"images, tables, formulas, and videos, audio, PDF documents or ebooks that"
+" you can use right inside the page."
+msgstr ""
+"تُدرج المقالات ضمن أنشطة **قراءة**، بأيقونة |readShaded| نفسها المستخدمة "
+"لمستندات PDF و ePUB. المقالة صفحة تقرؤها بالتمرير إلى الأسفل. ليست لها أدوات"
+" تحكم خاصة بالقارئ، لكنها قد تتضمن صوراً وجداول ومعادلات، ومقاطع فيديو أو "
+"ملفات صوتية أو مستندات PDF أو كتباً إلكترونية يمكنك استخدامها داخل الصفحة "
+"مباشرةً."
+
+#: ../../learn/activities.rst:191
+msgid ""
+"Scroll down the page to read the article. Kolibri follows your progress "
+"as you scroll."
+msgstr ""
+"مرر الصفحة إلى الأسفل لقراءة المقالة. ويتتبع كوليبري تقدمك أثناء التمرير."
+
+#: ../../learn/activities.rst:192
+msgid ""
+"If an image is shown smaller than its original size, click the |expand| "
+"**Expand image** button in the upper right corner of the image to open it"
+" in a larger view. In the larger view, use the **Zoom out** and **Zoom "
+"in** buttons to change the size of the image, and the |close| **Close** "
+"button to return to the article."
+msgstr ""
+"إذا ظهرت صورة بحجم أصغر من حجمها الأصلي، فقم بالنقر على زر **توسيع الصورة** "
+"|expand| في الزاوية العلوية اليمنى للصورة لفتحها في عرض أكبر. في العرض "
+"الأكبر، قم باستخدام الزرين **إبعاد** و **تقريب** لتغيير حجم الصورة، وزر "
+"**إغلاق** |close| للعودة إلى المقالة."
+
+#: ../../learn/activities.rst:193
+msgid ""
+"If a table is wider than your screen, scroll it sideways to see all of "
+"its columns."
+msgstr "إذا كان الجدول أعرض من شاشتك، فمرره أفقياً لرؤية جميع أعمدته."
+
+#: ../../learn/activities.rst:194
+msgid ""
+"Videos, audio, PDF documents and ebooks in an article have the same "
+"controls as when you open them on their own (see :ref:`content_types`)."
+msgstr ""
+"تتوفر لمقاطع الفيديو والملفات الصوتية ومستندات PDF والكتب الإلكترونية داخل "
+"المقالة أدوات التحكم نفسها المتوفرة عند فتحها منفردة (انظر "
+":ref:`content_types`)."
+
+#: ../../learn/activities.rst:195
+msgid ""
+"When you reach the end of an article, Kolibri marks it as completed and "
+"opens the **Resource completed** window. If the article contains videos, "
+"audio, documents or ebooks, Kolibri also counts your progress in them, so"
+" the article is completed only after you reach the end and finish all of "
+"them."
+msgstr ""
+"عند بلوغك نهاية المقالة، يعدها كوليبري مكتملة ويفتح نافذة **اكتمل المصدر**. "
+"وإذا كانت المقالة تتضمن مقاطع فيديو أو ملفات صوتية أو مستندات أو كتباً "
+"إلكترونية، فإن كوليبري يحتسب تقدمك فيها أيضاً، ولذا لا تكتمل المقالة إلا بعد"
+" أن تبلغ نهايتها وتُنهيها جميعاً."
+
+#: ../../learn/activities.rst:-1
+msgid ""
+"An article open in the viewer, with the title in the top bar and the text"
+" of the article below it."
+msgstr "مقالة مفتوحة في العارض، وعنوانها في الشريط العلوي ونصها أسفله."
+
+#: ../../learn/activities.rst:214
 msgid "Lessons"
 msgstr "الدّروس"
 
-#: ../../learn.rst:266
-msgid "Your teacher or coach may prepare a *lesson* (|lessons| icon), a recommended set of learning materials for you or your class to view. You may have more than one lesson available at the time in the **Classes** tab, below the **Lessons** heading."
-msgstr "قد يقوم مدرسك أو مدربك بتحضير *درس* (أيقونة |lessons|)، أو التوصية بعرض مجموعة من المواد لك أو لصفك الدراسي. من الممكن أن يكون لديك أكثر من درس متوفر في نفس الوقت في تبويب **الصفوف الدراسية**، أسفل العنوان الرئيسي **الدروس**."
+#: ../../learn/activities.rst:216
+msgid ""
+"Your teacher or coach may prepare a |lesson| lesson, a recommended set of"
+" learning materials for you or your class to view. You may have more than"
+" one lesson available at the time. You will see the recent ones on the "
+"|learn| **Home** page, under the **Recent lessons** heading, and all of "
+"them in the page of the class, under the **Your lessons** heading: select"
+" one of your classes under **Your classes** on the Home page."
+msgstr ""
+"قد يُعد معلمك أو مدربك درساً |lesson| ، وهو مجموعة موصى بها من المواد "
+"التعليمية لتطلع عليها أنت أو صفك. وقد يتوفر لديك أكثر من درس في الوقت نفسه. "
+"تظهر لك الدروس الحديثة في صفحة **الصفحة الرئيسية** |learn| تحت عنوان **آخر "
+"الدروس**، وتظهر جميعها في صفحة الصف تحت عنوان **الدروس الخاصة بك**: قم "
+"باختيار أحد صفوفك ضمن **الصفوف الدراسية الخاصة بك** في الصفحة الرئيسية."
 
-#: ../../learn.rst:268
-msgid "Click on a lesson title to open its content, and follow the indications of your teachers or coaches on how to use it."
-msgstr "قم بالنقر على عنوان الدرس لفتح محتواه، ثم تابع إرشادات المعلمين أو المدربين حول طريقة استخدامه."
+#: ../../learn/activities.rst:218
+msgid ""
+"Click on a lesson title to open its materials, and follow the indications"
+" of your teachers or coaches on how to use them."
+msgstr ""
+"قم بالنقر على عنوان درس لفتح مواده، وقم باتباع توجيهات معلميك أو مدربيك بشأن"
+" كيفية استخدامها."
 
-#: ../../learn.rst:277
+#: ../../learn/activities.rst:227
 msgid "Quizzes"
 msgstr "الاختبارات القصيرة"
 
-#: ../../learn.rst:279
-msgid "If your teacher or coach scheduled an *quiz* (|exams| icon) for you or your class, it will be available in the **Classes** tab, under the **Quizzes** heading. You may have more than one quiz available at the time."
-msgstr "في حال حدد معلمك أو مدربك موعد *اختبارٍ قصير* (أيقونة |exams|) لك أو لصفك الدراسي، سيكون متاحاً في تبويب **الصفوف الدراسية**، تحت العنوان الرئيسي **الاختبارات القصيرة**. قد ترغب بتقديم أكثر من اختبار قصير متوفر في نفس الوقت."
+#: ../../learn/activities.rst:229
+msgid ""
+"If your teacher or coach scheduled a |quiz| quiz for you or your class, "
+"and started it, you will see it on the |learn| **Home** page under the "
+"**Recent quizzes** heading, and in the page of the class under the **Your"
+" quizzes** heading: select one of your classes under **Your classes** on "
+"the Home page to open it. You may have more than one quiz available at "
+"the time."
+msgstr ""
+"إذا حدد معلمك أو مدربك اختباراً قصيراً |quiz| لك أو لصفك وبدأه، فسيظهر لك في"
+" صفحة **الصفحة الرئيسية** |learn| تحت عنوان **آخر الاختبارات القصيرة**، وفي "
+"صفحة الصف تحت عنوان **الاختبارات القصيرة الخاصة بك**: قم باختيار أحد صفوفك "
+"ضمن **الصفوف الدراسية الخاصة بك** في الصفحة الرئيسية لفتحه. وقد يتوفر لديك "
+"أكثر من اختبار قصير في الوقت نفسه."
 
-#: ../../learn.rst:284
-msgid "If the quiz is listed as *Not started*, follow these steps."
-msgstr "في حال تم إدراج الاختبار القصير تحت بند *لم يبدأ*، قم باتباع الخطوات التالية."
+#: ../../learn/activities.rst:234
+msgid "The quiz cards show your progress."
+msgstr "تعرض بطاقات الاختبارات القصيرة تقدمك."
 
-#: ../../learn.rst:286
+#: ../../learn/activities.rst:236
+msgid "A quiz that you did not start yet has no progress indicator."
+msgstr "الاختبار القصير الذي لم تبدأه بعد لا يظهر عليه مؤشر تقدم."
+
+#: ../../learn/activities.rst:237
+msgid ""
+"A quiz that you started but did not submit yet is marked with the "
+"|inProgress| in-progress icon and the number of questions left, so you "
+"can easily recognize it, and click to resume when you are ready."
+msgstr ""
+"الاختبار القصير الذي بدأته ولم تسلمه بعد تظهر عليه أيقونة قيد التقدم "
+"|inProgress| وعدد الأسئلة المتبقية، كي تتعرف عليه بسهولة وتنقر لاستئنافه "
+"عندما تكون جاهزاً."
+
+#: ../../learn/activities.rst:238
+msgid ""
+"A quiz that you submitted shows your score, for example *Score: 80%*, "
+"with the |mastered| completed icon. If your coach decided to show the "
+"quiz reports only after the quiz ends, you will see the |permissions| "
+"lock icon instead until then."
+msgstr ""
+"الاختبار القصير الذي سلمته تظهر عليه علامتك، مثل *علامة: 80%*، مع أيقونة "
+"الاكتمال |mastered|. وإذا قرر مدربك إظهار تقارير الاختبار بعد انتهائه فقط، "
+"فستظهر لك أيقونة القفل |permissions| بدلاً من ذلك إلى أن ينتهي."
+
+#: ../../learn/activities.rst:240
+msgid "To take a quiz, follow these steps."
+msgstr "لإجراء اختبار قصير، قم باتباع الخطوات التالية."
+
+#: ../../learn/activities.rst:242
 msgid "Click on the quiz when you are ready to start taking it."
 msgstr "قم بالنقر على الاختبار القصير عندما تكون جاهزاً لحضوره."
 
-#: ../../learn.rst:287
-msgid "You can go on answering the questions in the order you prefer: move through questions with :guilabel:`PREVIOUS` and :guilabel:`NEXT QUESTION` buttons, or click on the question number in the column on the left side."
-msgstr "بإمكانك الاستمرار بالإجابة على الأسئلة بالترتيب الذي تفضله: تنقل بين الأسئلة من خلال أزرار: :guilabel:`السؤال السابق` و :guilabel:`السؤال التالي`، أو من خلال النقر على رقم السؤال في العمود الموجود في الجانب الأيسر."
+#: ../../learn/activities.rst:243
+msgid ""
+"You can go on answering the questions in the order you prefer: move "
+"through the questions with the :guilabel:`PREVIOUS` and :guilabel:`NEXT` "
+"buttons, or click on a question in the list on the left side. If the quiz"
+" has more than one section, the questions are grouped by section, and you"
+" can open and close each of them. On a smaller screen, use the "
+"**Questions** menu instead (and the **Quiz sections** menu, if the quiz "
+"has more than one section)."
+msgstr ""
+"يمكنك الإجابة عن الأسئلة بالترتيب الذي تفضله: تنقل بين الأسئلة بالزرين "
+":guilabel:`السؤال السابق` و :guilabel:`التالي`، أو انقر على سؤال في القائمة "
+"على الجانب الأيسر. إذا كان الاختبار القصير يتضمن أكثر من قسم، فستكون الأسئلة"
+" مجمعة بحسب الأقسام، ويمكنك فتح كل قسم وإغلاقه. على الشاشات الأصغر، قم "
+"باستخدام قائمة **الأسئلة** بدلاً من ذلك (وقائمة **أقسام الاختبار القصير** "
+"إذا كان الاختبار يتضمن أكثر من قسم)."
 
-#: ../../learn.rst:292
-msgid "Each time you fill in the answer field, or select one of the available options, the question will be marked by a colored dot in the column on the left side."
-msgstr "في كل مرة تقوم بها بتعبئة حقل الإجابة، أو تحديد أحد الخيارات المتاحة، سيتم تمييز السؤال بنقطة حمراء في العمود الموجود في الجانب الأيسر."
+#: ../../learn/activities.rst:248
+msgid ""
+"Each time you fill in the answer field, or select one of the available "
+"options, the question will be marked with a filled |unpublishedResource| "
+"dot in the list. The questions that you did not answer yet are marked "
+"with an empty |unpublishedChange| circle."
+msgstr ""
+"في كل مرة تملأ فيها حقل الإجابة أو تختار أحد الخيارات المتاحة، تظهر على "
+"السؤال في القائمة نقطة ممتلئة |unpublishedResource|. أما الأسئلة التي لم "
+"تُجب عنها بعد فتظهر عليها دائرة فارغة |unpublishedChange|."
 
-#: ../../learn.rst:293
-msgid "You can review and correct your answers to all questions as many times you need before submitting."
+#: ../../learn/activities.rst:249
+msgid ""
+"At the top of the quiz you can see the **Time spent** on it. On a larger "
+"screen you can also see at the bottom how many questions you answered."
+msgstr ""
+"في أعلى الاختبار القصير يظهر **الوقت المستغرق** فيه. وعلى الشاشات الأكبر "
+"يظهر أيضاً في الأسفل عدد الأسئلة التي أجبت عنها."
+
+#: ../../learn/activities.rst:250
+msgid ""
+"You can review and correct your answers to all questions as many times "
+"you need before submitting."
 msgstr "يمكنك معاينة وتصحيح أجوبتك كما تشاء قبل أن تقوم بتقديمها."
 
-#: ../../learn.rst:294
-msgid "Press the *Back to quiz list* if you want to pause the quiz and come back later."
-msgstr "قم بالضغط على *العودة إلى لائحة الاختبارات القصيرة* في حال كنت تريد إيقاف الاختبار القصير بشكل مؤقت والعودة إليه لاحقاً."
+#: ../../learn/activities.rst:251
+msgid ""
+"Click the |close| close button in the upper left corner if you want to "
+"pause the quiz and come back later."
+msgstr ""
+"قم بالنقر على زر الإغلاق |close| في الزاوية العلوية اليسرى إذا أردت إيقاف "
+"الاختبار القصير مؤقتاً والعودة إليه لاحقاً."
 
-#: ../../learn.rst:295
-msgid "Press the button :guilabel:`SUBMIT QUIZ` when you want to submit it for grading."
-msgstr "قم بالضغط على الزر :guilabel:`تقديم الاختبار القصير` عندما ترغب بتقديمه من أجل وضع تقييم العلامات."
+#: ../../learn/activities.rst:252
+msgid ""
+"Click the :guilabel:`SUBMIT QUIZ` button when you want to submit it for "
+"grading. If some of the questions are not answered, a window tells you "
+"how many, and reminds you that you cannot change your answers after you "
+"submit. Click :guilabel:`SUBMIT QUIZ` again to confirm."
+msgstr ""
+"قم بالنقر على زر :guilabel:`تسليم إجاباتك` عندما تريد تسليمه للتصحيح. إذا "
+"كانت هناك أسئلة لم تُجب عنها، تظهر نافذة تخبرك بعددها وتذكرك بأنك لن تستطيع "
+"تغيير إجاباتك بعد التسليم. قم بالنقر على :guilabel:`تسليم إجاباتك` مرة أخرى "
+"للتأكيد."
 
-#: ../../learn.rst:297
-msgid "A quiz that you did not yet submit will be marked with the |in-progress| icon, so you can easily recognize it, and click to resume when you are ready."
-msgstr "سيتم تمييز الاختبار القصير الذي لم تقدمه بعد من خلال أيقونة |in-progress|، لذا بإمكانك ملاحظته بسهولة، والنقر عليه للاستمرار به متى ما كنت جاهزاً."
+#: ../../learn/activities.rst:254
+msgid ""
+"If some of the resources of the quiz are missing or are not supported on "
+"your device, Kolibri will not allow you to submit the quiz, and will "
+"display a message. Ask your coach or administrator for help."
+msgstr ""
+"إذا كانت بعض مصادر الاختبار القصير مفقودة أو غير مدعومة على جهازك، فلن يسمح "
+"لك كوليبري بتسليمه، وسيعرض رسالة. اطلب المساعدة من مدربك أو من المشرف."
 
-#: ../../learn.rst:299
-msgid "Once you complete and submit a quiz, it will be marked with the |completed| icon, but you can still click on it to see the score and review your answers."
-msgstr "حالما تقوم بإكمال وتقديم اختبار قصير، سيتم تمييزه بأيقونة |completed|، إلا أنك ستظل قادراً على النقر عليه لرؤية الدرجة واستعراض أجوبتك."
+#: ../../learn/activities.rst:-1
+msgid ""
+"A quiz with its questions grouped into two sections in the list at the "
+"left, the Time spent timer, and the Submit quiz button at the bottom."
+msgstr ""
+"اختبار قصير أسئلته مجمعة في قسمين في القائمة على اليسار، مع مؤقت «الوقت "
+"المستغرق»، وزر «تسليم إجاباتك» في الأسفل."
 
-#: ../../learn.rst:305
-msgid "Use the **Show correct answer** checkbox to visualize the answer for the questions that you did not answer correctly."
-msgstr "قم باستخدام مربع اختيار **إظهار الإجابة الصحيحة** من أجل عرض إجابات الأسئلة التي لم تجب عليها بشكل صحيح."
+#: ../../learn/activities.rst:259
+msgid ""
+"Once you submit a quiz, it will be marked with the |mastered| completed "
+"icon, and you can still click on it to see the score and review the "
+"report with your answers, as soon as it is visible. If the report is not "
+"visible yet, you will see the message *Quiz report coming soon*: you can "
+"see your quiz report when your coach ends the quiz."
+msgstr ""
+"بعد أن تسلم اختباراً قصيراً، توضع عليه أيقونة الاكتمال |mastered| ، ويظل "
+"بإمكانك النقر عليه لعرض علامتك ومراجعة التقرير الذي يتضمن إجاباتك، متى أصبح "
+"ظاهراً. وإذا لم يكن التقرير ظاهراً بعد، فستظهر لك الرسالة *سيُتاح تقرير "
+"الاختبار قريبًا*: يمكنك الاطلاع على تقرير اختبارك عندما يُنهي مدربك "
+"الاختبار."
 
-#~ msgid "Click the **SIGN IN** button."
-#~ msgstr ""
+#: ../../learn/activities.rst:265
+msgid ""
+"Use the **Show correct answer** checkbox to visualize the answer for the "
+"questions that you did not answer correctly."
+msgstr ""
+"قم باستخدام مربع اختيار **أظهِر الإجابة الصحيحة** من أجل عرض إجابات الأسئلة "
+"التي لم تجب عليها بشكل صحيح."
 
-#~ msgid "Main sign in page."
+#: ../../learn/index.rst:4
+msgid "Learn with Kolibri"
+msgstr "تعلم مع كوليبري"
+
+#: ../../learn/index.rst:9
+msgid "Access Kolibri"
+msgstr "الدخول إلى كوليبري"
+
+#: ../../learn/index.rst:12
+msgid ""
+"If you are using Kolibri in your school, education center or facility, "
+"your coach or administrator will provide the instructions how to open the"
+" sign-in page, and username and password if necessary."
+msgstr ""
+"إذا كنت تستخدم كوليبري في مدرستك أو مرفقك التعليمي، فسوف يوفر لك المدرب أو "
+"المسؤول التعليمات حول كيفية فتح صفحة تسجيل الدخول واسم المستخدم وكلمة المرور"
+" عند الضرورة."
+
+#: ../../learn/index.rst:13
+msgid ""
+"If you are using Kolibri on your own, outside an education center or "
+"facility, follow the instructions how to :doc:`/access/index` according "
+"to your operating system."
+msgstr ""
+"إذا كنت تستخدم كوليبري بمفردك، خارج مركز تعليمي أو مرفق تعليمي، فاتبع "
+"تعليمات :doc:`/access/index` بحسب نظام التشغيل لديك."
+
+#: ../../learn/index.rst:14
+msgid ""
+"If you don't have an account, but Kolibri at your facility or home is set"
+" up to allow learners to create their own, follow the steps to "
+":ref:`create one for yourself <create_account>`."
+msgstr ""
+"في حال لم يكن لديك حساب، ولكن تم إعداد كوليبري في مرفقك التعليمي أو منزلك "
+"بحيث يمكن للمتعلمين إنشاء حسابهم الخاص، قم باتباع الخطوات التالية لكي "
+":ref:`تنشئ حساباً خاصاً بك <create_account>`."
+
+#: ../../learn/index.rst:18
+msgid "Sign in to Kolibri"
+msgstr "تسجيل الدخول إلى كوليبري"
+
+#: ../../learn/index.rst:20
+msgid "To sign in to **Kolibri** and start learning, follow these steps:"
+msgstr "لتسجيل الدخول إلى **كوليبري** وبدء التعلم، قم باتباع الخطوات التالية:"
+
+#: ../../learn/index.rst:22
+msgid ""
+"Click the :guilabel:`SIGN IN` button if you already have an account and "
+"the username."
+msgstr ""
+"قم بالنقر على زر :guilabel:`تسجل الدخول` إذا كان لديك حساب واسم مستخدم "
+"بالفعل."
+
+#: ../../learn/index.rst:29
+msgid ""
+"If you have used the same device before, you may see the field to "
+"directly type in your username and password (if required) on the main "
+"sign in page."
+msgstr ""
+"إذا سبق لك استخدام الجهاز نفسه، فقد يظهر لك في صفحة تسجيل الدخول الرئيسية "
+"حقل لكتابة اسم المستخدم وكلمة المرور (إن كانت مطلوبة) مباشرةً."
+
+#: ../../learn/index.rst:31
+msgid ""
+"If your facility uses :ref:`picture passwords <picture_passwords>`, you "
+"can sign in by selecting your pictures:"
+msgstr ""
+"إذا كان مرفقك التعليمي يستخدم :ref:`كلمات المرور المصورة "
+"<picture_passwords>`، يمكنك تسجيل الدخول باختيار صورك:"
+
+#: ../../learn/index.rst:33
+msgid "Click the *Sign in with pictures* link."
+msgstr "قم بالنقر على رابط *تسجيل الدخول باستخدام الصور*."
+
+#: ../../learn/index.rst:34
+msgid ""
+"Select your 3 pictures, in order. The pictures you select appear in the 3"
+" numbered boxes. To change one, unselect it and select another."
+msgstr ""
+"قم باختيار صورك الثلاث بالترتيب. تظهر الصور التي تختارها في المربعات الثلاثة"
+" المرقمة. لتغيير إحداها، ألغِ اختيارها وقم باختيار غيرها."
+
+#: ../../learn/index.rst
+msgid ""
+"The sign in page with the 12 pictures and the 3 numbered boxes for the "
+"selected pictures."
+msgstr ""
+"صفحة تسجيل الدخول وفيها الصور الاثنتا عشرة والمربعات الثلاثة المرقمة للصور "
+"المختارة."
+
+#: ../../learn/index.rst:40
+msgid "Click the arrow button."
+msgstr "قم بالنقر على زر السهم."
+
+#: ../../learn/index.rst:41
+msgid ""
+"In the **Is this you?** window, check your name and pictures, and click "
+"the check mark (**Yes**) to continue. Click the X (**No, go back**) if "
+"the name is not yours."
+msgstr ""
+"في نافذة **هل هذا أنت؟**، تحقق من اسمك وصورك، وقم بالنقر على علامة الصح "
+"(**نعم**) للمتابعة. قم بالنقر على X (**لا، عد لصفحة تسجيل الدخول**) إذا لم "
+"يكن الاسم اسمك."
+
+#: ../../learn/index.rst
+msgid "The Is this you? window, with the name and the 3 pictures of the learner."
+msgstr "نافذة «هل هذا أنت؟»، وفيها اسم المتعلم وصوره الثلاث."
+
+#: ../../learn/index.rst:46
+msgid ""
+"If the pictures are not right, you will see the **Wrong pictures, try "
+"again.** message. If you forget your pictures, ask your coach: coaches "
+"can see them in the class. Use the *Sign in with username* link to go "
+"back to the username field."
+msgstr ""
+"إذا لم تكن الصور صحيحة، فستظهر لك الرسالة **صور خاطئة، حاول مرة أخرى.** وإذا"
+" نسيت صورك، فاسأل مدربك: إذ يمكن للمدربين رؤيتها في الصف. قم باستخدام رابط "
+"*تسجيل الدخول باستخدام اسم المستخدم* للعودة إلى حقل اسم المستخدم."
+
+#: ../../learn/index.rst:48
+msgid ""
+"You can see your own pictures in your |profile| **Profile** page, in the "
+"**Password** row."
+msgstr ""
+"يمكنك رؤية صورك الخاصة في صفحة **الملف الشخصي** |profile| ، في سطر **كلمة "
+"المرور**."
+
+#: ../../learn/index.rst:51
+msgid ""
+"If the device you are using has more than one facility, you will have to "
+"select the facility (for example you school name) that your account is "
+"associated with, and only then input your username and password (if "
+"required)."
+msgstr ""
+"إذا كان الجهاز الذي تستخدمه يحتوي على أكثر من مرفق تعليمي، فعليك اختيار "
+"المرفق التعليمي (مثلاً اسم مدرستك) المرتبط به حسابك، ثم إدخال اسم المستخدم "
+"وكلمة المرور (إن كانت مطلوبة) بعد ذلك."
+
+#: ../../learn/index.rst:61
+msgid ""
+"If you start browsing Kolibri as a guest, you need to select **Sign in** "
+"option from the **Guest** menu in the upper right corner."
+msgstr ""
+"إذا بدأت بتصفح كوليبري بصفتك زائراً، فعليك اختيار خيار **تسجل الدخول** من "
+"قائمة **زائر** في الزاوية العلوية اليمنى."
+
+#: ../../learn/index.rst:71
+msgid ""
+"Once you have signed in to Kolibri, you can see and edit your user data "
+"from the **Profile** option: access it from the main sidebar menu (below "
+"|learn| **Learn**), or from the user menu."
+msgstr ""
+"بعد تسجيل الدخول إلى كوليبري، يمكنك عرض بيانات المستخدم الخاصة بك وتعديلها "
+"من خيار **الملف الشخصي**: يمكنك الوصول إليه من القائمة الرئيسية في الشريط "
+"الجانبي (أسفل |learn| **تعلّم**)، أو من قائمة المستخدم."
+
+#: ../../learn/index.rst:77
+msgid ""
+"If your account has been created prior to version 0.13 of Kolibri, you "
+"will see a notification that you can update your profile to provide your "
+"birth year and gender. This information is optional, and you can choose "
+"not to provide it."
+msgstr ""
+"إذا كان حسابك قد أُنشئ قبل الإصدار 0.13 من كوليبري، فسيظهر لك إشعار بأنه "
+"يمكنك تحديث ملفك الشخصي بإضافة سنة ميلادك وجنسك. هذه المعلومات اختيارية، ولك"
+" ألا تقدمها."
+
+#: ../../learn/index.rst:79 ../../learn/index.rst:102
+msgid ""
+"Click the *Usage and privacy* link to read more information about who "
+"will have access to your personal information."
+msgstr ""
+"قم بالنقر على رابط *الاستخدام والخصوصية* لقراءة المزيد من المعلومات حول من "
+"يمكنه الوصول إلى معلوماتك الشخصية."
+
+#: ../../learn/index.rst:80
+msgid "Click the :guilabel:`UPDATE` button if you choose to provide it."
+msgstr "قم بالنقر على زر :guilabel:`التحديث` إذا اخترت تقديمها."
+
+#: ../../learn/index.rst:86
+msgid "To sign out from Kolibri you can either:"
+msgstr "لتسجيل الخروج من كوليبري يمكنك إما:"
+
+#: ../../learn/index.rst:84
+msgid ""
+"Click the |person| user menu in the upper right corner, and select the "
+"|logout| **Sign out** option."
+msgstr ""
+"النقر على قائمة المستخدم |person| في الزاوية العلوية اليمنى، واختيار خيار "
+"**تسجيل الخروج** |logout|."
+
+#: ../../learn/index.rst:85
+msgid ""
+"Click the |menu| menu button in the upper left corner to open the "
+"sidebar, and select the |logout| **Sign out** option."
+msgstr ""
+"النقر على زر القائمة |menu| في الزاوية العلوية اليسرى لفتح الشريط الجانبي، "
+"واختيار خيار **تسجيل الخروج** |logout|."
+
+#: ../../learn/index.rst:91
+msgid "Create an account"
+msgstr "إنشاء حساب"
+
+#: ../../learn/index.rst:93
+msgid ""
+"To create your own account on a **Kolibri** facility and start learning, "
+"follow these steps:"
+msgstr ""
+"لإنشاء حساب خاص بك على مرفق **كوليبري** التعليمي وبدء التعلم، قم باتباع "
+"الخطوات التالية:"
+
+#: ../../learn/index.rst:95
+msgid ""
+"Click the :guilabel:`CREATE AN ACCOUNT` button on :ref:`Kolibri sign in "
+"page <sign_in_page>`."
+msgstr ""
+"قم بالنقر على زر :guilabel:`إنشاء حساب` في :ref:`صفحة تسجيل الدخول إلى "
+"كوليبري <sign_in_page>`."
+
+#: ../../learn/index.rst:96
+msgid "Type in your chosen username and password (twice)."
+msgstr "قم بكتابة اسم المستخدم الذي اخترته وكلمة السر (مرتين)."
+
+#: ../../learn/index.rst:97
+msgid ""
+"If there is more than one facility on the server device, make sure that "
+"the one where you want to create an account is visible under the "
+"*Facility* heading. If it is not, use the browser *back* button, and "
+"select the correct facility first."
+msgstr ""
+"إذا كان جهاز الخادم يحتوي على أكثر من مرفق تعليمي، فتأكد من ظهور المرفق الذي"
+" تريد إنشاء حساب فيه تحت عنوان *المَرْفق التعليمي*. وإن لم يكن كذلك، فاستخدم"
+" زر *الرجوع* في المتصفح، وقم باختيار المرفق التعليمي الصحيح أولاً."
+
+#: ../../learn/index.rst:103
+msgid "Click the :guilabel:`CONTINUE` button."
+msgstr "قم بالنقر على زر :guilabel:`متابعة`."
+
+#: ../../learn/index.rst:104
+msgid ""
+"Select your birth year and gender. This information is optional, and you "
+"can choose not to provide it."
+msgstr "قم باختيار سنة ميلادك وجنسك. هذه المعلومات اختيارية، ولك ألا تقدمها."
+
+#: ../../learn/index.rst:105
+msgid "Click the :guilabel:`FINISH` button."
+msgstr "قم بالنقر على زر :guilabel:`إنهاء`."
+
+#: ../../learn/index.rst:107
+msgid "When page reloads you will see the Learn page with Kolibri channels."
+msgstr "عند إعادة تحميل الصفحة، ستشاهد صفحة التعلم مع قنوات كوليبري."
+
+#: ../../learn/index.rst:110
+msgid ""
+"Make sure to remember your username and password, or save them in a safe "
+"place!"
+msgstr ""
+"تأكد من تذكّر اسم المستخدم وكلمة المرور الخاصين بك، أو قم بحفظهما في مكان "
+"آمن!"
+
+#: ../../learn/index.rst:113
+msgid ""
+"After you sign in, see :doc:`learn` for how to use the **Home** and "
+"**Library** pages, and :doc:`activities` for the different types of "
+"learning activities, lessons and quizzes."
+msgstr ""
+"بعد تسجيل الدخول، انظر :doc:`learn` لمعرفة كيفية استخدام صفحتي **الصفحة "
+"الرئيسية** و **المكتبة**، و :doc:`activities` لمعرفة الأنواع المختلفة من "
+"أنشطة التعلم والدروس والاختبارات القصيرة."
+
+#: ../../learn/learn.rst:2
+msgid "Learn Home and Library"
+msgstr "الصفحة الرئيسية والمكتبة في «تعلم»"
+
+#: ../../learn/learn.rst:8
+msgid "Learn Home"
+msgstr "الصفحة الرئيسية في «تعلم»"
+
+#: ../../learn/learn.rst:10
+msgid ""
+"Each time you sign in to **Kolibri**, the first thing you will see is the"
+" |learn| **Learn Home** page with the list of all the |classes| classes "
+"you are enrolled to."
+msgstr ""
+"في كل مرة تسجل فيها الدخول إلى **كوليبري**، أول ما يظهر لك هو **الصفحة "
+"الرئيسية في «تعلم»** |learn| مع قائمة بجميع الصفوف الدراسية |classes| المسجل"
+" فيها."
+
+#: ../../learn/learn.rst:15
+msgid ""
+"Below the list of classes you will see some recommended resources from "
+"your classes to continue learning, as well as recent lessons and quizzes "
+"assigned in your classes. Select one of your classes to access the full "
+"list of :ref:`lessons <lessons>` and :ref:`quizzes <quizzes>`, that "
+"teachers or coaches prepared for your class."
+msgstr ""
+"تظهر أسفل قائمة الصفوف بعض المصادر الموصى بها من صفوفك لمواصلة التعلم، "
+"إضافةً إلى أحدث الدروس والاختبارات القصيرة المعينة في صفوفك. قم باختيار أحد "
+"صفوفك للوصول إلى القائمة الكاملة من :ref:`الدروس <lessons>` و "
+":ref:`الاختبارات القصيرة <quizzes>` التي أعدها المعلمون أو المدربون لصفك."
+
+#: ../../learn/learn.rst:18
+msgid ""
+"When you arrive to your school or the learning center, new lessons and "
+"quizzes assigned to your class may take some time to sync with your own "
+"device, in order for you to start interacting with them. Please be "
+"patient and wait for the sync to finish."
+msgstr ""
+"عندما تصل إلى مدرستك أو مركز التعلم، قد تستغرق مزامنة الدروس والاختبارات "
+"القصيرة الجديدة المعينة لصفك مع جهازك بعض الوقت قبل أن تتمكن من التفاعل "
+"معها. يُرجى التحلي بالصبر وانتظار انتهاء المزامنة."
+
+#: ../../learn/learn.rst:27
+msgid "Library"
+msgstr "المكتبة"
+
+#: ../../learn/learn.rst:29
+msgid ""
+"Use the |library| **Library** tab to navigate through the channels with "
+"learning materials available in Kolibri. You can browse it as you wish, "
+"or according to indications from your teachers and coaches."
+msgstr ""
+"قم باستخدام التبويب **المكتبة** |library| للتنقل بين القنوات التي تحتوي على "
+"مواد التعلم المتاحة في كوليبري. يمكنك تصفحها كما تشاء، أو بحسب توجيهات "
+"معلميك ومدربيك."
+
+#: ../../learn/learn.rst:31
+msgid ""
+"Depending on how your school and teachers or coaches decided to organize "
+"the materials, you may have one or more channels available here. Follow "
+"the indications by your teachers or coaches on how to use the resources "
+"from each available channel. If other Kolibri devices are available in "
+"your network, you may also find their libraries at the bottom of the "
+"page: read more about :ref:`other libraries <learn_other_libraries>`."
+msgstr ""
+"بحسب الطريقة التي قررت بها مدرستك ومعلموك أو مدربوك تنظيم المواد، قد تتوفر "
+"لديك هنا قناة واحدة أو أكثر. قم باتباع توجيهات معلميك أو مدربيك بشأن كيفية "
+"استخدام المصادر في كل قناة متاحة. وإذا كانت هناك أجهزة كوليبري أخرى متاحة في"
+" شبكتك، فقد تجد مكتباتها أيضاً في أسفل الصفحة: اقرأ المزيد عن :ref:`المكتبات"
+" الأخرى <learn_other_libraries>`."
+
+#: ../../learn/learn.rst:38
+msgid "Navigate Kolibri folders with breadcrumb links"
+msgstr "التنقل بين مجلدات كوليبري بروابط مسار التنقل"
+
+#: ../../learn/learn.rst:40
+msgid ""
+"When you are browsing through folders in a Kolibri channel, "
+"**breadcrumb** links indicate previously visited parent folders. Current "
+"folder is at the last position, and you can click any of the previous "
+"links in the breadcrumb to go back to a specific parent folder."
+msgstr ""
+"عند تصفح المجلدات في إحدى قنوات كوليبري، تشير روابط **مسار التنقل** إلى "
+"المجلدات الأعلى التي زرتها سابقاً. ويكون المجلد الحالي في الموضع الأخير، "
+"ويمكنك النقر على أي من الروابط السابقة في المسار للعودة إلى مجلد أعلى محدد."
+
+#: ../../learn/learn.rst:45
+msgid ""
+"If the full length of the breadcrumbs becomes too wide for the width of "
+"your display, the parent folders will be hidden. Click the leftmost down "
+"arrow button to access them."
+msgstr ""
+"إذا أصبح مسار التنقل أعرض من شاشتك، تُخفى المجلدات الأعلى. قم بالنقر على زر "
+"السهم المتجه إلى الأسفل في أقصى اليسار للوصول إليها."
+
+#: ../../learn/learn.rst:-1
+msgid "Click the expand more button to reveal folded breadcrumb links."
+msgstr "قم بالنقر على زر التوسيع لإظهار روابط مسار التنقل المطوية."
+
+#: ../../learn/learn.rst:50
+msgid ""
+"When you open any resource or activity in Kolibri, you will see a series "
+"of icons in the upper part of the page."
+msgstr ""
+"عند فتح أي مصدر أو نشاط في كوليبري، ستظهر لك مجموعة من الأيقونات في الجزء "
+"العلوي من الصفحة."
+
+#: ../../learn/learn.rst:-1
+msgid "Buttons and icons in the resource top bar."
+msgstr "الأزرار والأيقونات في الشريط العلوي للمصدر."
+
+#: ../../learn/learn.rst:55
+msgid "|back| back button allows you to return to the library"
+msgstr "زر الرجوع |back| يعيدك إلى المكتبة"
+
+#: ../../learn/learn.rst:56
+msgid "type of the resource (video, document, app, etc.)"
+msgstr "نوع المصدر (فيديو أو مستند أو تطبيق وما إلى ذلك)"
+
+#: ../../learn/learn.rst:57
+msgid "title of the resource"
+msgstr "عنوان المصدر"
+
+#: ../../learn/learn.rst:58
+msgid ""
+"progress icon indicates if you |mastered| completed the resource, or it "
+"is still |inProgress| in progress"
+msgstr ""
+"تدل أيقونة التقدم على ما إذا كنت قد أكملت المصدر |mastered| ، أو أنه لا يزال"
+" قيد التقدم |inProgress|"
+
+#: ../../learn/learn.rst:59
+msgid ""
+"|resourceList| **View folder resources** (or **View lesson resources**, "
+"if you opened the resource from a lesson) button allows you to see other "
+"resources in the same folder or lesson"
+msgstr ""
+"زر **عرض مصادر المجلد** |resourceList| (أو **عرض مصادر الدرس** إذا فتحت "
+"المصدر من درس) يتيح لك رؤية المصادر الأخرى في المجلد أو الدرس نفسه"
+
+#: ../../learn/learn.rst:60
+msgid ""
+"|bookmarkEmpty| **Save to bookmarks** button allows you to save the "
+"location of the resource so you can access it easily from the |bookmark| "
+"**Bookmarks** tab."
+msgstr ""
+"زر **حفظ كإشارة مرجعية** |bookmarkEmpty| يتيح لك حفظ موقع المصدر كي تصل إليه"
+" بسهولة من التبويب **المواقع المفضلة** |bookmark|."
+
+#: ../../learn/learn.rst:61
+msgid ""
+"|download| **Download** button appears when you are browsing :ref:`the "
+"library of another device <learn_other_libraries>` and downloads are "
+"allowed. It adds the resource to :ref:`your downloads "
+"<learn_my_downloads>`."
+msgstr ""
+"يظهر زر **تحميل** |download| عندما تتصفح :ref:`مكتبة جهاز آخر "
+"<learn_other_libraries>` ويكون التحميل مسموحاً. وهو يضيف المصدر إلى "
+":ref:`تحميلاتك <learn_my_downloads>`."
+
+#: ../../learn/learn.rst:62
+msgid ""
+"|star| **Mark resource as complete** button appears only for the "
+"resources for which the channel curator has enabled this option in "
+"Kolibri Studio. Confirm your choice in the window that opens."
+msgstr ""
+"يظهر زر **حدد المصدر كمصدر مكتمل** |star| فقط للمصادر التي فعل لها منظم "
+"القناة هذا الخيار في استوديو كوليبري. أكد اختيارك في النافذة التي تُفتح."
+
+#: ../../learn/learn.rst:63
+msgid ""
+"|forwardRounded| **Next steps** button appears once you complete the "
+"resource, and opens the **Resource completed** window."
+msgstr ""
+"يظهر زر **الخطوات التالية** |forwardRounded| بعد إكمالك المصدر، ويفتح نافذة "
+"**اكتمل المصدر**."
+
+#: ../../learn/learn.rst:64
+msgid ""
+"|info| **View information** allows you to open a sidebar with additional "
+"information about the resource, such as the description, estimated time, "
+"level, language, author, copyright holder and license. If it is enabled "
+"in the facility settings, use the :guilabel:`SAVE TO DEVICE` button at "
+"the bottom to save the resource files on your device."
+msgstr ""
+"**عرض المعلومات** |info| يتيح لك فتح شريط جانبي يحتوي على معلومات إضافية عن "
+"المصدر، مثل الوصف والوقت المقدر والمستوى واللغة والمؤلف وصاحب حقوق النشر "
+"والترخيص. وإذا كان ذلك مُفعلاً في إعدادات المرفق التعليمي، فاستخدم زر "
+":guilabel:`حفظ إلى الجهاز` في الأسفل لحفظ ملفات المصدر على جهازك."
+
+#: ../../learn/learn.rst:67
+msgid ""
+"In the Kolibri desktop app, your system asks you where to save the file, "
+"or saves it in the **Downloads** folder. In the Kolibri app for Android, "
+"the file is saved in the **Downloads** folder of your device, and Kolibri"
+" shows the messages *Downloading (file name)…* and *Saved (file name) to "
+"Downloads* (or *Could not download (file name)* if something goes wrong)."
+msgstr ""
+"في تطبيق كوليبري لسطح المكتب، يسألك نظامك عن مكان حفظ الملف، أو يحفظه في "
+"مجلد **التنزيلات**. وفي تطبيق كوليبري لنظام Android، يُحفظ الملف في مجلد "
+"**التنزيلات** على جهازك، ويعرض كوليبري الرسالتين *جارٍ التحميل (اسم الملف)…*"
+" و *تم حفظ (اسم الملف) في التنزيلات* (أو *تعذر تحميل (اسم الملف)* إذا حدث "
+"خطأ ما)."
+
+#: ../../learn/learn.rst:69
+msgid ""
+"If your screen is narrow, some of these buttons will be available from "
+"the |optionsHorizontal| **More options** menu."
+msgstr ""
+"إذا كانت شاشتك ضيقة، فستتوفر بعض هذه الأزرار من قائمة **خيارات أخرى** "
+"|optionsHorizontal|."
+
+#: ../../learn/learn.rst:75
+msgid "Search"
+msgstr "البحث"
+
+#: ../../learn/learn.rst:77
+msgid ""
+"If you are looking for a specific subject, topic, or term, use the search"
+" bar at the top of the |library| **Library** page."
+msgstr ""
+"إذا كنت تبحث عن مادة أو موضوع أو مصطلح محدد، فاستخدم شريط البحث في أعلى صفحة"
+" **المكتبة** |library|."
+
+#: ../../learn/learn.rst:79
+msgid ""
+"Click the **Find something to learn** field. If you already searched "
+"before, Kolibri shows your **Recent searches**: select one to search for "
+"it again."
+msgstr ""
+"قم بالنقر على حقل **ابحث عمّا تهتمّ لتعلّمه**. إذا سبق لك البحث، فسيعرض "
+"كوليبري **عمليات البحث الأخيرة**: قم باختيار إحداها للبحث عنها مرة أخرى."
+
+#: ../../learn/learn.rst:80
+msgid ""
+"Type a word or combination of words you are looking for. While you type, "
+"Kolibri suggests matching resources, with their activity type (for "
+"example *Read* or *Watch*). Select a suggestion to go directly to that "
+"resource."
+msgstr ""
+"قم بكتابة كلمة أو مجموعة كلمات تبحث عنها. أثناء الكتابة، يقترح كوليبري مصادر"
+" مطابقة مع نوع نشاطها (مثل *قراءة* أو *مشاهدة*). قم باختيار أحد الاقتراحات "
+"للانتقال مباشرةً إلى ذلك المصدر."
+
+#: ../../learn/learn.rst:81
+msgid ""
+"Press :guilabel:`Enter` or click the |search| start search button to "
+"display all the results."
+msgstr ""
+"قم بالضغط على :guilabel:`Enter` أو انقر على زر بدء البحث |search| لعرض جميع "
+"النتائج."
+
+#: ../../learn/learn.rst:82
+msgid ""
+"The number of results is displayed above them (for example *4 results*, "
+"or *More than 25 results* if there are many). If nothing matches your "
+"search, you will see *0 results*. Use the *View as list* and *View as "
+"grid* buttons to change how the results are displayed."
+msgstr ""
+"يظهر عدد النتائج أعلاها (مثل *4 نتائج*، أو *أكثر من 25 نتيجة* إذا كانت "
+"كثيرة). وإذا لم يطابق بحثك شيء، فستظهر لك العبارة *0 نتيجة*. قم باستخدام "
+"الزرين *عرض بشكل قائمة* و *عرض شبكي* لتغيير طريقة عرض النتائج."
+
+#: ../../learn/learn.rst:83
+msgid "Narrow down the results with the filter buttons under the search bar:"
+msgstr "ضيق نطاق النتائج بأزرار التصفية أسفل شريط البحث:"
+
+#: ../../learn/learn.rst:85
+msgid "Your search words, with an X button to remove them."
+msgstr "كلمات بحثك، مع زر X لإزالتها."
+
+#: ../../learn/learn.rst:86
+msgid ""
+"Quick filters for some of the activity types (for example **Read** or "
+"**Watch**) and categories (for example **Basic skills**). Click a button "
+"to apply the filter, and click it again to remove it. Kolibri shows only "
+"the quick filters that are available for the results."
+msgstr ""
+"عوامل تصفية سريعة لبعض أنواع الأنشطة (مثل **قراءة** أو **مشاهدة**) "
+"والتصنيفات (مثل **مهارات أساسية**). قم بالنقر على زر لتطبيق عامل التصفية، "
+"وانقر عليه مرة أخرى لإزالته. يعرض كوليبري فقط عوامل التصفية السريعة المتاحة "
+"للنتائج."
+
+#: ../../learn/learn.rst:87
+msgid ""
+":guilabel:`All filters`, to open the **All filters** panel with the "
+"**Activities** (**Explore**, **Listen**, **Practice**, **Read**, "
+"**Reflect** and **Watch**), **Category**, **Language**, **Level**, "
+"**Accessibility** and **Show resources** options. The options that are "
+"not available for the current results are disabled. Close the panel with "
+"the X button."
+msgstr ""
+":guilabel:`جميع عوامل التصفية`، لفتح لوحة **جميع عوامل التصفية** التي تتضمن "
+"خيارات **الأنشطة** (**استكشاف** و **استماع** و **تدريب** و **قراءة** و "
+"**التأمّل** و **مشاهدة**) و **التصنيف** و **اللغة** و **المستوى** و "
+"**إمكانية الوصول** و **إظهار المصادر**. الخيارات غير المتاحة للنتائج الحالية"
+" تكون معطلة. أغلق اللوحة بالزر X."
+
+#: ../../learn/learn.rst:89
+msgid ""
+"On small screens the elements under the search bar are rearranged to fit "
+"the screen, and the **All filters** panel covers the whole visible area."
+msgstr ""
+"على الشاشات الصغيرة، يُعاد ترتيب العناصر أسفل شريط البحث لتلائم الشاشة، "
+"وتغطي لوحة **جميع عوامل التصفية** المساحة المرئية بأكملها."
+
+#: ../../learn/learn.rst:91
+msgid "Click **Clear all** to remove the search words and all the filters."
+msgstr "قم بالنقر على **مسح الكل** لإزالة كلمات البحث وجميع عوامل التصفية."
+
+#: ../../learn/learn.rst
+msgid ""
+"The Library page with the search bar, the filter buttons and a list of "
+"results."
+msgstr "صفحة المكتبة وفيها شريط البحث وأزرار التصفية وقائمة بالنتائج."
+
+#: ../../learn/learn.rst
+msgid "The All filters panel at the right side of the Library page."
+msgstr "لوحة «جميع عوامل التصفية» على الجانب الأيمن من صفحة المكتبة."
+
+#: ../../learn/learn.rst:100
+msgid "Search in a folder"
+msgstr "البحث في مجلد"
+
+#: ../../learn/learn.rst:102
+msgid ""
+"When you open a channel or a folder from the Library, the search field "
+"changes to **Search in folder** and the name of the folder, and Kolibri "
+"looks for results only inside that folder. The results page has the same "
+"filter buttons and the :guilabel:`All filters` panel. When the same "
+"resource is found in two or more folders or channels, its card shows a "
+"link with the number of locations at the bottom, for example *5 "
+"locations*. Click the link to open a window with the details of those "
+"locations, which are also links to go to each of them. Click "
+":guilabel:`CLOSE` to go back to the search results."
+msgstr ""
+"عند فتح قناة أو مجلد من المكتبة، يتغير حقل البحث إلى **بحث في مجلد** متبوعاً"
+" باسم المجلد، ويبحث كوليبري عن النتائج داخل ذلك المجلد فقط. وتتضمن صفحة "
+"النتائج أزرار التصفية نفسها ولوحة :guilabel:`جميع عوامل التصفية`. عندما يوجد"
+" المصدر نفسه في مجلدين أو قناتين أو أكثر، تعرض بطاقته في الأسفل رابطاً بعدد "
+"المواقع، مثل *5 مواقع*. قم بالنقر على الرابط لفتح نافذة بتفاصيل تلك المواقع،"
+" وهي أيضاً روابط للانتقال إلى كل منها. قم بالنقر على :guilabel:`إغلاق` "
+"للعودة إلى نتائج البحث."
+
+#: ../../learn/learn.rst:-1
+msgid ""
+"The results of a search inside a channel, under the Search in folder "
+"field."
+msgstr "نتائج البحث داخل قناة، تحت حقل «بحث في مجلد»."
+
+#: ../../learn/learn.rst:111
+msgid "Bookmarks"
+msgstr "المواقع المفضلة"
+
+#: ../../learn/learn.rst:113
+msgid ""
+"For each resource or material you open from the |library| **Library**, "
+"you can use the |bookmarkEmpty| **Save to bookmarks** button in the upper"
+" right corner to save it."
+msgstr ""
+"يمكنك حفظ أي مصدر أو مادة تفتحها من **المكتبة** |library| باستخدام زر **حفظ "
+"كإشارة مرجعية** |bookmarkEmpty| في الزاوية العلوية اليمنى."
+
+#: ../../learn/learn.rst:115
+msgid ""
+"All the resources you saved to bookmarks are available in the |bookmark| "
+"**Bookmarks** tab of the |learn| **Learn** dashboard."
+msgstr ""
+"تتوفر جميع المصادر التي حفظتها في التبويب **المواقع المفضلة** |bookmark| في "
+"صفحة **تعلّم** |learn|."
+
+#: ../../learn/learn.rst:-1
+msgid "The top bar of a resource, with the Save to bookmarks button."
+msgstr "الشريط العلوي لأحد المصادر، وفيه زر «حفظ كإشارة مرجعية»."
+
+#: ../../learn/learn.rst:-1
+msgid "The Bookmarks tab, showing the resources saved to bookmarks."
+msgstr "التبويب «المواقع المفضلة»، وتظهر فيها المصادر المحفوظة."
+
+#: ../../learn/learn.rst:127
+msgid "Other libraries"
+msgstr "مكتبات أخرى"
+
+#: ../../learn/learn.rst:129
+msgid ""
+"If your device is connected to a network where other Kolibri devices are "
+"available, you will see the **Other libraries** section at the bottom of "
+"the |library| **Library** page. Kolibri searches for the libraries around"
+" you, and tells you when it has found all the available ones."
+msgstr ""
+"إذا كان جهازك متصلاً بشبكة تتوفر فيها أجهزة كوليبري أخرى، فسيظهر لك قسم "
+"**مكتبات أخرى** في أسفل صفحة **المكتبة** |library|. يبحث كوليبري عن المكتبات"
+" من حولك، ويخبرك عندما يعثر على جميع المكتبات المتاحة."
+
+#: ../../learn/learn.rst:-1
+msgid ""
+"The Other libraries section of the Library page, with the available "
+"libraries around you."
+msgstr "قسم «مكتبات أخرى» في صفحة المكتبة، وفيه المكتبات المتاحة من حولك."
+
+#: ../../learn/learn.rst:134
+msgid "Click a library to browse its channels and resources."
+msgstr "قم بالنقر على مكتبة لتصفح قنواتها ومصادرها."
+
+#: ../../learn/learn.rst:135
+msgid ""
+"Click the **More** link to see **All libraries** around you. Use the "
+"**Pin to my library page** button of a library to display it under "
+"**Pinned** on your **Library** page, and **Remove pin from my library "
+"page** to remove it."
+msgstr ""
+"قم بالنقر على رابط **المزيد** لعرض **جميع المكتبات** من حولك. قم باستخدام زر"
+" **تثبيت في صفحة مكتبتي** الخاص بمكتبة لعرضها تحت **مُثبت** في صفحة "
+"**المكتبة** لديك، وزر **حذف التثبيت من صفحة مكتبتي** لإزالتها."
+
+#: ../../learn/learn.rst:137
+msgid ""
+"Some libraries, like the **Kolibri Library**, need an Internet connection"
+" to browse and download resources."
+msgstr ""
+"تحتاج بعض المكتبات، مثل **مكتبة كوليبري**، إلى اتصال بالإنترنت لتصفح المصادر"
+" وتحميلها."
+
+#: ../../learn/learn.rst:-1
+msgid "The Kolibri Library, with its channels listed after you click Explore."
+msgstr "مكتبة كوليبري، وقنواتها معروضة بعد النقر على «استكشاف»."
+
+#: ../../learn/learn.rst:147
+msgid "Download resources from other libraries"
+msgstr "تحميل المصادر من مكتبات أخرى"
+
+#: ../../learn/learn.rst:149
+msgid ""
+"If your administrator allowed learners to download resources, you can add"
+" resources from other libraries to your own device, and use them later."
+msgstr ""
+"إذا سمح المشرف للمتعلمين بتحميل المصادر، يمكنك إضافة مصادر من مكتبات أخرى "
+"إلى جهازك واستخدامها لاحقاً."
+
+#: ../../learn/learn.rst:151
+msgid ""
+"Browse a library in the **Other libraries** section, and find the "
+"resource you want."
+msgstr ""
+"تصفح إحدى المكتبات في قسم **مكتبات أخرى**، وابحث عن المصدر الذي تريده."
+
+#: ../../learn/learn.rst:152
+msgid ""
+"Click the |download| **Download** button on the resource card, or in the "
+"top bar when you open the resource. You will see the *Download requested*"
+" message: click **Go to downloads** to see the progress."
+msgstr ""
+"قم بالنقر على زر **تحميل** |download| على بطاقة المصدر، أو في الشريط العلوي "
+"عند فتح المصدر. ستظهر لك رسالة *التحميل المطلوب*: قم بالنقر على **الذهاب إلى"
+" التحميلات** لمتابعة التقدم."
+
+#: ../../learn/learn.rst:153
+msgid "Kolibri will download the resource when it is available in your network."
+msgstr "سيحمل كوليبري المصدر عندما يكون متاحاً في شبكتك."
+
+#: ../../learn/learn.rst:155
+msgid ""
+"You can see and manage all the downloaded resources in the |download| "
+"**My downloads** page, that you can open from the main sidebar menu "
+"(below |learn| **Learn**)."
+msgstr ""
+"يمكنك عرض جميع المصادر المحملة وإدارتها في صفحة **تحميلاتي** |download| ، "
+"التي يمكنك فتحها من القائمة الرئيسية في الشريط الجانبي (أسفل |learn| "
+"**تعلّم**)."
+
+#: ../../learn/learn.rst:157
+msgid ""
+"At the top you can see the **Total size of my downloads** and the "
+"**Available storage** on your device."
+msgstr ""
+"يظهر لك في الأعلى **الحجم الإجمالي للتحميلات الخاصة بي** و **مساحة التخزين "
+"المتوفرة** على جهازك."
+
+#: ../../learn/learn.rst:158
+msgid ""
+"Use the **Activity type** filter to see only some types of resources, and"
+" the **Sort by** menu to order them: **Newest**, **Oldest**, **Largest "
+"file size**, or **Smallest file size**."
+msgstr ""
+"قم باستخدام عامل التصفية **نوع النشاط** لعرض أنواع معينة من المصادر فقط، "
+"وقائمة **تصنيف حسب** لترتيبها: **الأحدث** أو **الأقدم** أو **أكبر ملف "
+"حجماً** أو **أصغر ملف حجماً**."
+
+#: ../../learn/learn.rst:159
+msgid ""
+"The table shows the **Name**, **File size**, **Date added** and "
+"**Status** of each resource: waiting to download, in progress, "
+"downloaded, or failed. If a download fails, Kolibri may try again after "
+"some minutes."
+msgstr ""
+"يعرض الجدول **الاسم** و **حجم الملف** و **تاريخ الإضافة** و **الحالة** لكل "
+"مصدر: في انتظار التحميل، أو قيد التنفيذ، أو تم تحميله، أو فشل. إذا فشل "
+"التحميل، فقد يحاول كوليبري مجدداً بعد بضع دقائق."
+
+#: ../../learn/learn.rst:160
+msgid ""
+"To remove resources from your device, select them with the checkboxes, "
+"click :guilabel:`REMOVE SELECTED`, and confirm by clicking "
+":guilabel:`REMOVE`."
+msgstr ""
+"لإزالة مصادر من جهازك، حددها بمربعات الاختيار، ثم قم بالنقر على "
+":guilabel:`حذف المُحدد`، وأكد بالنقر على :guilabel:`إزالة`."
+
+#: ../../learn/learn.rst:161
+msgid ""
+"You can also click the |optionsHorizontal| **More options** button of a "
+"downloaded resource card, and select **Remove from my library**."
+msgstr ""
+"يمكنك أيضاً النقر على زر **خيارات أخرى** |optionsHorizontal| في بطاقة مصدر "
+"محمل، واختيار **حذف من مكتبتي**."
+
+#: ../../learn/learn.rst:163
+msgid ""
+"If your device does not have enough storage for new resources, a "
+"notification will ask you to remove some resources from **My downloads**."
+msgstr ""
+"إذا لم تكن في جهازك مساحة تخزين كافية لمصادر جديدة، فسيطلب منك إشعارٌ إزالة "
+"بعض المصادر من **تحميلاتي**."
+
+#: ../../learn/learn.rst:-1
+msgid ""
+"The My downloads page, with the total size of downloads, the available "
+"storage, and a list of resources with their status."
+msgstr ""
+"صفحة «تحميلاتي»، وفيها الحجم الإجمالي للتحميلات ومساحة التخزين المتوفرة "
+"وقائمة بالمصادر مع حالتها."
+
+#~ msgid ""
+#~ "If you are using Kolibri on your"
+#~ " own, outside an education center or"
+#~ " facility, follow the instructions how "
+#~ "to :doc:`access/index` according to your "
+#~ "operating system."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "Once you have logged in into "
-#~ "Kolibri, you can see and edit your"
-#~ " user data from the **Profile** "
-#~ "option in the main sidebar menu "
-#~ "(below **Learn**)."
+#~ "Captions for the video are available "
+#~ "in English, French, Swahili, Arabic, "
+#~ "Hindi, Marathi and Brazilian Portuguese."
 #~ msgstr ""
 
-#~ msgid "View and edit your user profile."
+#~ msgid "Main Kolibri sign in page."
 #~ msgstr ""
 
-#~ msgid "Learn start page with all your classes."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Select one of your classes to "
-#~ "access :ref:`Lessons` and :ref:`Exams` "
-#~ "teachers or coaches prepared for your"
-#~ " class."
-#~ msgstr ""
-
-#~ msgid "You can see all your lessons and exams in the Class tab."
-#~ msgstr ""
-
-#~ msgid "Content in Kolibri is grouped in channels."
+#~ msgid "Select facility on the Kolibri sign in page."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "**Next steps** displays suggestions according"
-#~ " to  topics and materials you "
-#~ "previously visited."
+#~ "If you start browsing Kolibri as a"
+#~ " guest, you need either to select "
+#~ "**Sign in** option from the **Guest**"
+#~ " menu in the upper right corner, "
+#~ "or from the sidebar menu (left or"
+#~ " bottom) to open the sign-in "
+#~ "page."
+#~ msgstr ""
+
+#~ msgid "\"Sign in\" link in the sidebar."
+#~ msgstr ""
+
+#~ msgid "\"Sign in\" link in the user menu."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "Learn page gives you access to all"
-#~ " Kolibri learning content and activities."
+#~ "Click the to open the |person| "
+#~ "user menu in the upper right "
+#~ "corner, and select the |logout| **Sign"
+#~ " out** option."
 #~ msgstr ""
 
-#~ msgid "Use breadcrumbs links to navigate back through Kolibri topics."
+#~ msgid ""
+#~ "Click the |menu| (menu) button in "
+#~ "the upper left corner to open the"
+#~ " sidebar, and select the |logout| "
+#~ "**Sign out** option."
+#~ msgstr ""
+
+#~ msgid "Classes"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Each time you sign in to "
+#~ "**Kolibri**, the first thing you will"
+#~ " see is the |learn| **Learn** page"
+#~ " with the list of all the "
+#~ "|classes| classes you are enrolled to."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Depending on how your school and "
+#~ "teachers or coaches decided to organize"
+#~ " the materials, you may have one "
+#~ "or more channels available here. Follow"
+#~ " the indications by your teachers or"
+#~ " coaches on how to use the "
+#~ "resources from each available channel."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "When you are browsing through folders"
+#~ " in a Kolibri channel, **breadcrumb** "
+#~ "links indicate previously visited, more "
+#~ "general topics. Current folder is at "
+#~ "the last position, and you can "
+#~ "click any of the previous links in"
+#~ " the breadcrumb to go back to a"
+#~ " specific broader topic."
 #~ msgstr ""
 
 #~ msgid ""
@@ -509,35 +1763,89 @@ msgstr "قم باستخدام مربع اختيار **إظهار الإجابة 
 #~ "breadcrumbs becomes too wide for the "
 #~ "width of your display, the more "
 #~ "general topics will be hidden. Click "
-#~ "the leftmost down arrow icon to "
+#~ "the leftmost down arrow button to "
 #~ "access them."
 #~ msgstr ""
 
-#~ msgid "Press **Enter** or click the |search| button to display the results."
+#~ msgid "|back| (back) button allows you to return to the library"
 #~ msgstr ""
 
-#~ msgid "Duplicated resources in the search results."
+#~ msgid ""
+#~ "|resourceList| **View resources** button "
+#~ "allows you to see other resources "
+#~ "in the same folder or a lesson"
 #~ msgstr ""
 
-#~ msgid "Progress indicators for learning resources."
+#~ msgid ""
+#~ "|bookmarkEmpty| **Bookmark** button allows you"
+#~ " to save the location of the "
+#~ "resource so you can access it "
+#~ "easily from the |bookmark| **Bookmark** "
+#~ "page."
 #~ msgstr ""
 
-#~ msgid "When you are ready to submit, click the **Check** button."
+#~ msgid ""
+#~ "|info| **View information** allows you "
+#~ "to open a sidebar with additional "
+#~ "information about the resource. Use the"
+#~ " :guilabel:`DOWNLOAD RESOURCE` button at "
+#~ "the bottom to download the resource "
+#~ "files to your computer."
+#~ msgstr ""
+
+#~ msgid "Types or activities"
+#~ msgstr ""
+
+#~ msgid "|readShaded| **Read** for PDF and ePUB documents"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "When you start doing an exercise, "
+#~ "viewing a video, or reading a "
+#~ "document, it will be marked with "
+#~ "the |inProgress| (in-progress) icon. "
+#~ "Once you finish viewing a video or"
+#~ " complete the exercise, they will be"
+#~ " marked with the |mastered| (completed) "
+#~ "icon."
+#~ msgstr ""
+
+#~ msgid "Write the answer or choose one of the provided options."
 #~ msgstr ""
 
 #~ msgid ""
 #~ "When the answer is correct and a"
-#~ " |green-check| icon appears in the"
-#~ " progress bar below the exercise, "
-#~ "click the **Next** button to proceed."
+#~ " |correct| (correct) icon appears in "
+#~ "the progress bar below the exercise, "
+#~ "click the :guilabel:`NEXT` button to "
+#~ "proceed."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "If the answer is incorrect, read "
-#~ "the question again, and try another "
-#~ "answer. You can also click the "
-#~ "**Use a hint** button, read the "
-#~ "suggestions, and try to answer again."
+#~ "If the answer is |incorrect| incorrect,"
+#~ " read the question again, and try "
+#~ "another answer. You can also click "
+#~ "the :guilabel:`USE A HINT` link, read"
+#~ " the suggestions, and try to answer"
+#~ " again."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The progress bar below the exercise "
+#~ "is taking into account only the "
+#~ "most recent answers you give, which "
+#~ "means that you need to have the"
+#~ " required number of |correct| (correct) "
+#~ "icons **in the row** for the "
+#~ "exercise to be considered completed."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "The correct answers in the image "
+#~ "above are not in a row; this "
+#~ "exercise will be completed only after"
+#~ " you give 5 correct answers one "
+#~ "after another."
 #~ msgstr ""
 
 #~ msgid ""
@@ -545,112 +1853,205 @@ msgstr "قم باستخدام مربع اختيار **إظهار الإجابة 
 #~ "number of correct answers in a "
 #~ "row, you will be rewarded points, "
 #~ "and see the suggestion to continue. "
-#~ "Click the **Next resource** below to "
-#~ "continue learning with the rest of "
-#~ "the material in that topic."
-#~ msgstr ""
-
-#~ msgid "Exercise page in Kolibri."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Use the **Download content** button "
-#~ "below the player to download the "
-#~ "video, audio and thumbnail files to "
-#~ "your computer. Some videos will provide"
-#~ " multiple resolution options."
+#~ "Click the card under the **Next "
+#~ "resource** heading below to continue "
+#~ "learning with the rest of the "
+#~ "material in that topic."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "Use the **Enter fullscreen** button to"
-#~ " open the PDF file in fullscreen "
-#~ "view."
-#~ msgstr ""
-
-#~ msgid "Use the **Esc** key to close the fullscreen view and return."
+#~ "If you are unable to solve some"
+#~ " questions, try reviewing the videos "
+#~ "in that same topic, or seek help"
+#~ " from your peers or teacher/coach."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "Use the **Download content** button "
-#~ "below the PDF viewer to download "
+#~ "Every time you complete a resource "
+#~ "(finish viewing a video, reading a "
+#~ "document, or when you achieve the "
+#~ "required number of correct answers in"
+#~ " an exercise), you will be rewarded"
+#~ " points |pointsActive|."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Use the |fullscreen| (fullscreen) button "
+#~ "in the upper right corner to open"
+#~ " the ebook in fullscreen view."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Use the :guilabel:`Esc` key or the "
+#~ "|fullscreen_exit| (fullscreen exit) button to"
+#~ " close the fullscreen view and "
+#~ "return."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Use the :guilabel:`DOWNLOAD RESOURCE` button"
+#~ " below the PDF viewer to download "
 #~ "the PDF file to your computer."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "Your teacher or coach may prepare "
-#~ "a *lesson* (|lessons| icon), a "
-#~ "recommended set of learning resources "
-#~ "for you or your class to view. "
-#~ "You may have more than one lesson"
-#~ " available at the time in the "
-#~ "**Class** tab, below the **Lessons** "
-#~ "heading."
+#~ "Use the |list| (list) button in "
+#~ "the upper left corner to view the"
+#~ " table of content with all the "
+#~ "book chapters."
 #~ msgstr ""
 
-#~ msgid "Exams"
+#~ msgid ""
+#~ "Click the |tune| (preferences) button to"
+#~ " adjust the text size and the "
+#~ "background color."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "If you want to search for a "
+#~ "word or a phrase, use the |search|"
+#~ " (search) button."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Close the fullscreen view with the "
+#~ ":guilabel:`Esc` key or the |fullscreen_exit|"
+#~ " (fullscreen exit) button."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Navigate through the book pages with "
+#~ "|back| (previous page) and |forward| "
+#~ "(next page) buttons, or with the "
+#~ "slider control at the bottom."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Use the :guilabel:`DOWNLOAD RESOURCE` button"
+#~ " below the viewer to download the "
+#~ "ePub file to your computer."
+#~ msgstr ""
+
+#~ msgid "Slideshow viewer options"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "To navigate the slides of a "
+#~ "slideshow, you may use the on-"
+#~ "screen navigation controls or your "
+#~ "keyboard's arrow keys."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Navigate the slides with the left "
+#~ "arrow (←) or the right arrow (→)"
+#~ " keys on your keyboard, or the "
+#~ "|back| (previous page) and |forward| "
+#~ "(next page) buttons on the side of"
+#~ " the slideshow."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "You can choose a specific slide by"
+#~ " clicking the round icons at the "
+#~ "bottom of the slideshow view."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "If you are looking for a specific"
+#~ " subject, topic, or term, use the "
+#~ "**Search** feature:"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Type a word or combination of "
+#~ "words you are looking for in the"
+#~ " **Keyword**  search field located in "
+#~ "the sidebar. If you are using "
+#~ "Kolibri on a smaller screen, click "
+#~ "the |filter| :guilabel:`CHECK` button to "
+#~ "open the sidebar."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Press :guilabel:`Enter` or click the "
+#~ "|search| (search) button to display the"
+#~ " results."
+#~ msgstr ""
+
+#~ msgid "Filter the search results by type of activity, language or channel."
+#~ msgstr ""
+
+#~ msgid "Clear the filters by closing the"
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Your teacher or coach may prepare "
+#~ "a |lesson| lesson, a recommended set "
+#~ "of learning materials for you or "
+#~ "your class to view. You may have"
+#~ " more than one lesson available at"
+#~ " the time in the |classes| "
+#~ "**Classes** tab, below the **Lessons** "
+#~ "heading."
 #~ msgstr ""
 
 #~ msgid ""
 #~ "If your teacher or coach scheduled "
-#~ "an *exam* (|exams| icon) for you "
-#~ "or your class, it will be "
-#~ "available in the **Class** tab, under"
-#~ " the **Exams** heading. You may have"
-#~ " more than one exam available at "
-#~ "the time."
+#~ "an |quiz| quiz for you or your "
+#~ "class, it will be available in the"
+#~ " |classes| **Classes** tab, under the "
+#~ "**Quizzes** heading. You may have more"
+#~ " than one quiz available at the "
+#~ "time."
 #~ msgstr ""
 
-#~ msgid "If the exam is listed as *Not started*, follow these steps."
-#~ msgstr ""
-
-#~ msgid "Click on the exam when you are ready to start taking it."
+#~ msgid "If the quiz is listed as *Not started*, follow these steps."
 #~ msgstr ""
 
 #~ msgid ""
 #~ "You can go on answering the "
 #~ "questions in the order you prefer: "
-#~ "move through questions with **Previous** "
-#~ "and **Next question** buttons, or click"
-#~ " on the question number in the "
-#~ "column on the left side."
+#~ "move through questions with "
+#~ ":guilabel:`PREVIOUS` and :guilabel:`NEXT` buttons,"
+#~ " or click on the question number "
+#~ "in the column on the left side."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "Press the *Back to exam list* if"
-#~ " you want to pause the exam and"
+#~ "Each time you fill in the answer"
+#~ " field, or select one of the "
+#~ "available options, the question will be"
+#~ " marked by a colored dot in the"
+#~ " column on the left side."
+#~ msgstr ""
+
+#~ msgid ""
+#~ "Press the *Back to quiz list* if"
+#~ " you want to pause the quiz and"
 #~ " come back later."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "Press the button **Submit exam** when"
-#~ " you want to submit it for "
+#~ "Press the button :guilabel:`SUBMIT QUIZ` "
+#~ "when you want to submit it for "
 #~ "grading."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "Exam that you did not yet submit"
-#~ " will be marked with the |in-"
-#~ "progress| icon, so you can easily "
-#~ "recognize it, and click to resume "
-#~ "when you are ready."
+#~ "A quiz that you did not yet "
+#~ "submit will be marked with the "
+#~ "|inProgress| (in-progress) icon, so you"
+#~ " can easily recognize it, and click"
+#~ " to resume when you are ready."
 #~ msgstr ""
 
 #~ msgid ""
-#~ "Once you complete and submit an "
-#~ "exam, it will be marked with the"
-#~ " |completed| icon, but you can still"
-#~ " click on it to see the score"
-#~ " and review your answers."
-#~ msgstr ""
-
-#~ msgid "Open the completed result to review your answers."
-#~ msgstr ""
-
-#~ msgid ""
-#~ "Quiz that you did not yet submit"
-#~ " will be marked with the |in-"
-#~ "progress| icon, so you can easily "
-#~ "recognize it, and click to resume "
-#~ "when you are ready."
+#~ "Once you complete and submit a "
+#~ "quiz, it will be marked with the"
+#~ " |mastered| (completed) icon, but you "
+#~ "can still click on it to see "
+#~ "the score and review the report "
+#~ "with your answers."
 #~ msgstr ""
 
