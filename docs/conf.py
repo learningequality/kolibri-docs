@@ -218,6 +218,10 @@ def translate_html_title(app, config):
         config.html_last_updated_fmt = day + " %b " + year
 
 
+def setup(app):
+    app.connect("config-inited", translate_html_title)
+
+
 
 # -- Options for LaTeX output ---------------------------------------------
 
