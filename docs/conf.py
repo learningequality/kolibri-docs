@@ -207,6 +207,42 @@ locale_dirs = [
     os.path.join(os.getcwd(), "locale", "docs"),
 ]
 
+def configure_arabic_pdf(config):
+    # pdfLaTeX cannot typeset the Arabic docs, so use LuaLaTeX for them
+    config.latex_engine = "lualatex"
+    config.latex_use_xindy = False  # Read the Docs runs makeindex
+    config.latex_elements = dict(
+        config.latex_elements,
+        # Babel goes in "fontpkg": with the "babel" key, Sphinx also adds the
+        # "arabic" class option, which loads pdfLaTeX-only packages
+        babel="",
+        polyglossia="",
+        fontpkg=r"""
+\usepackage[bidi=basic, layout=sectioning.tabular.lists]{babel}
+\babelprovide[import, main]{arabic}
+\babelfont{rm}[Renderer=HarfBuzz]{Amiri}
+\babelfont{sf}[Renderer=HarfBuzz]{Amiri}
+\babelfont{tt}[Renderer=HarfBuzz, Scale=0.85]{DejaVu Sans Mono}
+""",
+    )
+
+
+def translate_html_title(app, config):
+    from sphinx.locale import _
+
+    config.html_title = str(_("Kolibri User Guide"))
+    if config.language == "ar":
+        configure_arabic_pdf(config)
+        today = datetime.now()
+        digits = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
+        day, year = str(today.day).translate(digits), str(today.year).translate(digits)
+        config.html_last_updated_fmt = day + " %b " + year
+
+
+def setup(app):
+    app.connect("config-inited", translate_html_title)
+
+
 
 # -- Options for LaTeX output ---------------------------------------------
 
@@ -354,13 +390,13 @@ latex_elements = {
     #
     # GLOBAL OPTIONS FOR THE sphynx.sty STYLE CLASS ############################
     "sphinxsetup": r"""
-        hmargin={1in,1in}, vmargin={1.2in,0.7in}, \
-        TitleColor={rgb}{0,0,0}, \
-        InnerLinkColor={rgb}{0,0,1}, \
-        OuterLinkColor={rgb}{0,0,1}, \
-        verbatimwithframe=false, \
-        VerbatimColor={rgb}{0.95,0.95,0.95}, \
-        verbatimvisiblespace={}, \
+        hmargin={1in,1in}, vmargin={1.2in,0.7in},
+        TitleColor={rgb}{0,0,0},
+        InnerLinkColor={rgb}{0,0,1},
+        OuterLinkColor={rgb}{0,0,1},
+        verbatimwithframe=false,
+        VerbatimColor={rgb}{0.95,0.95,0.95},
+        verbatimvisiblespace={},
         verbatimcontinued={}""",
     "tableofcontents": " ",
 }

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Kolibri 0.15\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-04-25 15:56-0700\n"
+"POT-Creation-Date: 2026-12-23 13:56-0800\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: en\n"
@@ -105,7 +105,7 @@ msgstr ""
 #: ../../faq.rst:73 ../../faq.rst:75 ../../faq.rst:77 ../../faq.rst:79
 #: ../../faq.rst:81 ../../faq.rst:83 ../../faq.rst:85 ../../faq.rst:87
 #: ../../faq.rst:89 ../../faq.rst:91 ../../faq.rst:93 ../../faq.rst:95
-#: ../../faq.rst:97 ../../faq.rst:99
+#: ../../faq.rst:97 ../../faq.rst:99 ../../faq.rst:101 ../../faq.rst:103
 msgid "✓"
 msgstr ""
 
@@ -154,89 +154,90 @@ msgid "German"
 msgstr ""
 
 #: ../../faq.rst:65
-msgid "Gujarati"
-msgstr ""
-
-#: ../../faq.rst:67
 msgid "Greek"
 msgstr ""
 
+#: ../../faq.rst:67
+msgid "Gujarati"
+msgstr ""
+
 #: ../../faq.rst:69
-msgid "Hausa"
+msgid "Haitian Creole"
 msgstr ""
 
 #: ../../faq.rst:71
-msgid "Hindi (India)"
+msgid "Hausa"
 msgstr ""
 
 #: ../../faq.rst:73
-msgid "Indonesian"
+msgid "Hindi (India)"
 msgstr ""
 
 #: ../../faq.rst:75
-msgid "Italian"
+msgid "Indonesian"
 msgstr ""
 
 #: ../../faq.rst:77
-msgid "Khmer"
+msgid "Italian"
 msgstr ""
 
 #: ../../faq.rst:79
-msgid "Korean"
+msgid "Khmer"
 msgstr ""
 
 #: ../../faq.rst:81
-msgid "Marathi"
+msgid "Korean"
 msgstr ""
 
 #: ../../faq.rst:83
-msgid "Portuguese (Brazil)"
+msgid "Marathi"
 msgstr ""
 
 #: ../../faq.rst:85
-msgid "Portuguese (Mozambique)"
+msgid "Portuguese (Brazil)"
 msgstr ""
 
 #: ../../faq.rst:87
-msgid "Spanish (Latin America)"
+msgid "Portuguese (Mozambique)"
 msgstr ""
 
 #: ../../faq.rst:89
-msgid "Spanish (Spain)"
+msgid "Punjabi"
 msgstr ""
 
 #: ../../faq.rst:91
-msgid "Swahili (Tanzania)"
+msgid "Spanish (Latin America)"
 msgstr ""
 
 #: ../../faq.rst:93
-msgid "Telugu"
+msgid "Spanish (Spain)"
 msgstr ""
 
 #: ../../faq.rst:95
-msgid "Urdu (Pakistan)"
+msgid "Swahili (Tanzania)"
 msgstr ""
 
 #: ../../faq.rst:97
-msgid "Yoruba"
+msgid "Telugu"
 msgstr ""
 
 #: ../../faq.rst:99
+msgid "Urdu (Pakistan)"
+msgstr ""
+
+#: ../../faq.rst:101
+msgid "Yoruba"
+msgstr ""
+
+#: ../../faq.rst:103
 msgid "Vietnamese"
 msgstr ""
 
-#: ../../faq.rst:102
-msgid ""
-"To contribute to Kolibri and Kolibri Studio as a translator, you can get "
-"started over on our `translations and internationalization page "
-"<https://learningequality.org/translate/>`_."
-msgstr ""
-
-#: ../../faq.rst:105
+#: ../../faq.rst:109
 msgid "What are some typical implementation scenarios?"
 msgstr ""
 
-#: ../../faq.rst:107
+#: ../../faq.rst:111
 msgid ""
 "There is no typical implementation setting. However, we can share with "
 "you what we’ve learned from our community of KA Lite and Kolibri users. "
@@ -245,81 +246,81 @@ msgid ""
 "formal, and informal learning."
 msgstr ""
 
-#: ../../faq.rst:110
+#: ../../faq.rst:114
 msgid "Coach"
 msgstr ""
 
-#: ../../faq.rst:110
+#: ../../faq.rst:114
 msgid "No Coach"
 msgstr ""
 
-#: ../../faq.rst:112
+#: ../../faq.rst:116
 msgid "Formal and Non-Formal"
 msgstr ""
 
-#: ../../faq.rst:112
+#: ../../faq.rst:116
 msgid "School classroom"
 msgstr ""
 
-#: ../../faq.rst:113
+#: ../../faq.rst:117
 msgid "Home schooling"
 msgstr ""
 
-#: ../../faq.rst:114
+#: ../../faq.rst:118
 msgid "Supplementary education setting"
 msgstr ""
 
-#: ../../faq.rst:112
+#: ../../faq.rst:116
 msgid "After school program"
 msgstr ""
 
-#: ../../faq.rst:113
+#: ../../faq.rst:117
 msgid "Supplementary education setting (computer labs model)"
 msgstr ""
 
-#: ../../faq.rst:114
+#: ../../faq.rst:118
 msgid ""
 "Use in classroom that has teacher, but without coach engagement or "
 "monitoring"
 msgstr ""
 
-#: ../../faq.rst:117
+#: ../../faq.rst:121
 msgid "Informal"
 msgstr ""
 
-#: ../../faq.rst:117
+#: ../../faq.rst:121
 msgid "Tutoring session"
 msgstr ""
 
-#: ../../faq.rst:117
+#: ../../faq.rst:121
 msgid "Mobile school vans"
 msgstr ""
 
-#: ../../faq.rst:118
+#: ../../faq.rst:122
 msgid "Use for homework only"
 msgstr ""
 
-#: ../../faq.rst:123
+#: ../../faq.rst:127
 msgid "What are some possible hardware configurations?"
 msgstr ""
 
-#: ../../faq.rst:125
+#: ../../faq.rst:129
 msgid "To implement Kolibri for multiple users you will need:"
 msgstr ""
 
-#: ../../faq.rst:127
+#: ../../faq.rst:131
 msgid ""
 "**Server device**: a computer that is running the Kolibri software (e.g. "
 "a desktop computer, laptop, or Raspberry Pi)."
 msgstr ""
 
-#: ../../faq.rst:128
+#: ../../faq.rst:132
 msgid ""
 "One or more **client devices** that have web browsers (laptops, tablets, "
 "desktop computers, etc)"
 msgstr ""
 
-#: ../../faq.rst:131
+#: ../../faq.rst:135
 msgid ""
 "For a single-device implementation (1) and (2) can be the same computer, "
 "with the browser connecting to the locally running Kolibri server. To "
@@ -328,7 +329,7 @@ msgid ""
 "e.g. through a WIFI access point."
 msgstr ""
 
-#: ../../faq.rst:133
+#: ../../faq.rst:137
 msgid ""
 "To read more details, see the full `Kolibri Hardware Guide "
 "<https://learningequality.org/r/hardware-guide>`_ and examples of "
@@ -336,11 +337,11 @@ msgid ""
 "<https://learningequality.org/r/hardware>`_ (PDF documents)."
 msgstr ""
 
-#: ../../faq.rst:137
+#: ../../faq.rst:141
 msgid "How can I aligned resources to local curricula?"
 msgstr ""
 
-#: ../../faq.rst:139
+#: ../../faq.rst:143
 msgid ""
 "Use `Kolibri Studio <https://studio.learningequality.org/>`_ curriculum "
 "tool to curate channels aligned to your local requirements. Once you "
@@ -348,17 +349,17 @@ msgid ""
 "Kolibri implementations for use in learning environments."
 msgstr ""
 
-#: ../../faq.rst:143
+#: ../../faq.rst:147
 msgid "Who maintains Kolibri?"
 msgstr ""
 
-#: ../../faq.rst:145
+#: ../../faq.rst:149
 msgid ""
 "Kolibri is created, maintained, and operated by `Learning Equality "
 "<https://learningequality.org/>`_."
 msgstr ""
 
-#: ../../faq.rst:147
+#: ../../faq.rst:151
 msgid ""
 "To stay up-to-date on all our activities, follow our `blog "
 "<https://blog.learningequality.org/>`_, `Twitter "
@@ -366,11 +367,11 @@ msgid ""
 "<https://www.facebook.com/learningequality>`_!"
 msgstr ""
 
-#: ../../faq.rst:151
+#: ../../faq.rst:155
 msgid "How are Kolibri implementations operated?"
 msgstr ""
 
-#: ../../faq.rst:153
+#: ../../faq.rst:157
 msgid ""
 "The Learning Equality team primarily works in our San Diego offices, "
 "building software and shaping our road map based on our interactions with"
@@ -380,11 +381,11 @@ msgid ""
 "purposes."
 msgstr ""
 
-#: ../../faq.rst:157
+#: ../../faq.rst:161
 msgid "What is Kolibri’s affiliation with Khan Academy?"
 msgstr ""
 
-#: ../../faq.rst:159
+#: ../../faq.rst:163
 msgid ""
 "Kolibri is an independent, open-source project maintained by `Learning "
 "Equality <https://learningequality.org/>`_, and is not officially "
@@ -392,15 +393,23 @@ msgid ""
 "Kolibri project."
 msgstr ""
 
-#: ../../faq.rst:163
+#: ../../faq.rst:167
 msgid "Can I contribute to Kolibri?"
 msgstr ""
 
-#: ../../faq.rst:165
+#: ../../faq.rst:169
 msgid ""
 "Yes, `contributions are welcome <https://kolibri-"
 "dev.readthedocs.io/en/develop/contributing/ways_to_contribute.html>`_! We"
 " can use help with feedback, bug reports, software development, and "
 "translations."
 msgstr ""
+
+#~ msgid ""
+#~ "To contribute to Kolibri and Kolibri "
+#~ "Studio as a translator, you can "
+#~ "get started over on our `translations"
+#~ " and internationalization page "
+#~ "<https://learningequality.org/translate/>`_."
+#~ msgstr ""
 

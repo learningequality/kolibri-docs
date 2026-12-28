@@ -1,0 +1,251 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Learning Equality
+# This file is distributed under the same license as the Kolibri package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Kolibri 0.20\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 13:56-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: ar\n"
+"Language-Team: ar <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.12.1\n"
+
+#: ../../glossary.rst:2
+msgid "Glossary of Kolibri terms"
+msgstr "مسرد مصطلحات كوليبري"
+
+#: ../../glossary.rst:5
+msgid "Server"
+msgstr "الخادم"
+
+#: ../../glossary.rst:7
+msgid ""
+"Any device that can make digital data (videos, files, etc.) available for"
+" browsing, either to other clients and peers on the local network, or "
+"publicly on the Internet. When Kolibri is installed and run on a device, "
+"it effectively turns that device into a ‘Kolibri server’, which means "
+"that device is capable of transmitting (‘serving’) educational resources "
+"in the local network."
+msgstr ""
+"أي جهاز يمكنه إتاحة البيانات الرقمية (مقاطع الفيديو والملفات وما إلى ذلك) "
+"للتصفح، سواء للأجهزة العميلة والأجهزة النظيرة الأخرى على الشبكة المحلية، أو "
+"للعموم على الإنترنت. عند تثبيت كوليبري وتشغيله على جهاز ما، يصبح ذلك الجهاز "
+"عملياً «خادم كوليبري»، أي أنه قادر على بث («تقديم») المصادر التعليمية في "
+"الشبكة المحلية."
+
+#: ../../glossary.rst:8
+msgid "Client"
+msgstr "الجهاز العميل"
+
+#: ../../glossary.rst:10
+msgid ""
+"Any device in a local network that uses a browser to access the "
+"educational resources available on the Kolibri server device running in "
+"that same network."
+msgstr ""
+"أي جهاز في شبكة محلية يستخدم متصفحاً للوصول إلى المصادر التعليمية المتاحة "
+"على جهاز خادم كوليبري العامل في الشبكة نفسها."
+
+#: ../../glossary.rst:11
+msgid "Facility"
+msgstr "المرفق التعليمي"
+
+#: ../../glossary.rst:13
+msgid ""
+"A facility in Kolibri connects a set of user accounts, classes, and "
+"associated data such as assignments and learner progress. The same "
+"facility can be shared across multiple devices, and there can also be "
+"multiple facilities on a single device. A facility could represent "
+"physical schools, temporary learning hubs, organizations distributing "
+"devices across multiple locations, parent or family programs, and other "
+"types of learning environments featuring continuity between learners' "
+"activities."
+msgstr ""
+"يربط المرفق التعليمي في كوليبري بين مجموعة من حسابات المستخدمين والصفوف "
+"الدراسية والبيانات المرتبطة بها، مثل المهام المعينة وتقدم المتعلمين. يمكن "
+"مشاركة المرفق التعليمي نفسه بين عدة أجهزة، كما يمكن أن توجد عدة مرافق "
+"تعليمية على جهاز واحد. وقد يمثل المرفق التعليمي مدارس فعلية، أو مراكز تعلم "
+"مؤقتة، أو منظمات توزع الأجهزة على مواقع متعددة، أو برامج للأهالي أو الأسر، "
+"وغيرها من بيئات التعلم التي تتسم باستمرارية أنشطة المتعلمين."
+
+#: ../../glossary.rst:14
+msgid "Device"
+msgstr "الجهاز"
+
+#: ../../glossary.rst:16
+msgid ""
+"Physical or virtual machine that Kolibri Learning Platform is installed "
+"on. **Kolibri server** device will minimally include a processor, "
+"storage, and memory. It may also include a screen, a network connection, "
+"a battery, etc. Common examples of server devices are: a desktop or "
+"laptop computer; a rack-mounted server; a Raspberry Pi; a virtual machine"
+" running in the cloud."
+msgstr ""
+"آلة فعلية أو افتراضية مثبتة عليها منصة التعلم كوليبري. يتضمن جهاز **خادم "
+"كوليبري** على الأقل معالجاً ووسيلة تخزين وذاكرة. وقد يتضمن أيضاً شاشة "
+"واتصالاً بالشبكة وبطارية وغير ذلك. من الأمثلة الشائعة على أجهزة الخوادم: "
+"حاسوب مكتبي أو محمول، أو خادم مثبت في خزانة خوادم، أو Raspberry Pi، أو آلة "
+"افتراضية تعمل في السحابة."
+
+#: ../../glossary.rst:18
+msgid "**Full device**"
+msgstr "**الجهاز الكامل**"
+
+#: ../../glossary.rst:20
+msgid ""
+"A device that is a fully-featured Kolibri server and can be used by "
+"admins, coaches and learners. A full device enables access to all "
+"learner, coach and admin features."
+msgstr ""
+"جهاز يعمل خادمَ كوليبري بكامل الميزات، ويمكن أن يستخدمه المشرفون والمدربون "
+"والمتعلمون. يتيح الجهاز الكامل الوصول إلى جميع ميزات المتعلم والمدرب "
+"والمشرف."
+
+#: ../../glossary.rst:22
+msgid "**Learn-only device**"
+msgstr "**جهاز للتعلم فقط**"
+
+#: ../../glossary.rst:24
+msgid ""
+"Most commonly a mobile device (tablet or a smartphone) where Kolibri app "
+"is configured to be used only by one or more learners, and always "
+"associated with a full facility on a server device (:term:`read the full "
+"description below <Learn-only device>`)."
+msgstr ""
+"في الغالب جهاز محمول (جهاز لوحي أو هاتف ذكي) أُعد فيه تطبيق كوليبري ليستخدمه"
+" متعلم واحد أو أكثر فقط، ويكون مرتبطاً دائماً بمرفق تعليمي كامل على جهاز "
+"خادم (:term:`اقرأ الوصف الكامل أدناه <Learn-only device>`)."
+
+#: ../../glossary.rst:25
+msgid "Learn-only device"
+msgstr "جهاز للتعلم فقط"
+
+#: ../../glossary.rst:27
+msgid ""
+"Setup modality to use Kolibri app on mobile devices by learners in "
+"**Group learning** environments, either formal (schools) or non-formal "
+"(libraries or community centers), that already have a Kolibri server "
+"device."
+msgstr ""
+"نمط إعداد يتيح للمتعلمين استخدام تطبيق كوليبري على الأجهزة المحمولة في بيئات"
+" **التعلم الجماعي**، سواء الرسمية (المدارس) أو غير الرسمية (المكتبات أو "
+"المراكز المجتمعية)، التي لديها بالفعل جهاز خادم كوليبري."
+
+#: ../../glossary.rst:29
+msgid ""
+"In this setup Kolibri app has the **device auto-discovery** and "
+"**automated syncing** configured by default."
+msgstr ""
+"في هذا الإعداد، تكون ميزتا **الاكتشاف التلقائي للأجهزة** و **المزامنة "
+"التلقائية** مُفعلتين افتراضياً في تطبيق كوليبري."
+
+#: ../../glossary.rst:31
+msgid ""
+"**Device auto-discovery** allows Kolibri to recognize other instances of "
+"*Kolibris* in the local network, without the the need for user to know "
+"their :ref:`IP addresses <ips>` and set them up in advance, in order to "
+"connect (for user import, browsing libraries, and syncing)."
+msgstr ""
+"يتيح **الاكتشاف التلقائي للأجهزة** لكوليبري التعرف على نسخ *كوليبري* الأخرى "
+"في الشبكة المحلية، دون أن يحتاج المستخدم إلى معرفة :ref:`عناوين الأي بي "
+"<ips>` الخاصة بها وإعدادها مسبقاً، وذلك للاتصال بها (لاستيراد المستخدمين "
+"وتصفح المكتبات والمزامنة)."
+
+#: ../../glossary.rst:33
+msgid ""
+"**Automated syncing** enables seamless and automatic download of all the "
+"resources (assigned by coaches in lessons and quizzes) from the Kolibri "
+"server to learn-only devices associated with it, whenever they are "
+"connected to the same local network. The same process allows for all the "
+"progress data about learners' interactions with the assigned resources on"
+" learn-only devices, to be synced back to the Kolibri server, in order "
+"for coaches to oversee their progress."
+msgstr ""
+"تتيح **المزامنة التلقائية** التحميل السلس والتلقائي لجميع المصادر (التي "
+"عينها المدربون في الدروس والاختبارات القصيرة) من خادم كوليبري إلى أجهزة "
+"التعلم فقط المرتبطة به، كلما كانت متصلة بالشبكة المحلية نفسها. وتتيح العملية"
+" نفسها مزامنة جميع بيانات تقدم المتعلمين في المصادر المعينة على أجهزة التعلم"
+" فقط وإرسالها إلى خادم كوليبري، كي يتمكن المدربون من متابعة تقدمهم."
+
+#: ../../glossary.rst:35
+msgid ""
+"Unlike a 'full device', a 'learn-only device' will have available only "
+"the features for learners. Coaches and admins can sign in but will only "
+"see the *Learn* page."
+msgstr ""
+"بخلاف «الجهاز الكامل»، لا تتوفر على «جهاز للتعلم فقط» إلا ميزات المتعلمين. "
+"يمكن للمدربين والمشرفين تسجيل الدخول، لكنهم لن يروا سوى صفحة *تعلم*."
+
+#: ../../glossary.rst:36
+msgid "Sync"
+msgstr "المزامنة"
+
+#: ../../glossary.rst:38
+msgid ""
+"The term **sync** is used to describe 2 similar processes in working with"
+" Kolibri learning platform, but you must keep in mind their differences "
+"for the optimum usage."
+msgstr ""
+"يُستخدم مصطلح **المزامنة** لوصف عمليتين متشابهتين عند العمل مع منصة التعلم "
+"كوليبري، لكن يجب أن تنتبه إلى الفروق بينهما للاستفادة منهما على أفضل وجه."
+
+#: ../../glossary.rst:40
+msgid ""
+"**Full facility** sync is the process of synchronizing facility data "
+"(learners, groups, classes, learner progress, assignments) between "
+"devices that have the same full facility. The facility created on a full "
+"device can later be imported to other devices, which enables "
+"administrators to perform the facility data sync between those devices, "
+"when they are in the same local network."
+msgstr ""
+"مزامنة **المرفق التعليمي الكامل** هي عملية مزامنة بيانات المرفق التعليمي "
+"(المتعلمين والمجموعات والصفوف الدراسية وتقدم المتعلمين والمهام المعينة) بين "
+"الأجهزة التي تحتوي على المرفق التعليمي الكامل نفسه. ويمكن لاحقاً استيراد "
+"المرفق التعليمي المُنشأ على جهاز كامل إلى أجهزة أخرى، ما يتيح للمشرفين "
+"مزامنة بيانات المرفق التعليمي بين تلك الأجهزة عندما تكون على الشبكة المحلية "
+"نفسها."
+
+#: ../../glossary.rst:42
+msgid ""
+"**Learn-only device** syncs constantly with the device that has the full "
+"facility it is associated with, while both are in the same local network."
+" This process is performed in the background, and does not need to be "
+"initiated manually. Syncing on learn-only device includes the data about "
+"learner's interactions with resources and their progress with class "
+"assignments (to be reviewed by coaches), **and** it also enables the "
+"resources assigned by coaches to be transferred seamlessly and "
+"automatically from the full device to learn-only device."
+msgstr ""
+"يُزامن **جهاز التعلم فقط** بياناته باستمرار مع الجهاز الذي يحتوي على المرفق "
+"التعليمي الكامل المرتبط به، ما دام الجهازان على الشبكة المحلية نفسها. تجري "
+"هذه العملية في الخلفية ولا تحتاج إلى بدء يدوي. وتشمل المزامنة على جهاز "
+"التعلم فقط بيانات تفاعل المتعلم مع المصادر وتقدمه في مهام الصف (ليراجعها "
+"المدربون)، **كما** تتيح نقل المصادر التي عينها المدربون بسلاسة وتلقائياً من "
+"الجهاز الكامل إلى جهاز التعلم فقط."
+
+#: ../../glossary.rst:43
+msgid "On my own"
+msgstr "وحدي"
+
+#: ../../glossary.rst:45
+msgid ""
+"Setup modality to use Kolibri at home, or for supplemental learning "
+"outside any larger facility. You will need Internet access or a data plan"
+" on your mobile device to download Kolibri and import learning resources,"
+" but no Internet or data is required thereafter to use the app. In this "
+"setup Kolibri will have full admin, coach and learner features."
+msgstr ""
+"نمط إعداد لاستخدام كوليبري في المنزل، أو للتعلم الإضافي خارج أي مرفق تعليمي "
+"أكبر. ستحتاج إلى اتصال بالإنترنت أو إلى باقة بيانات على جهازك المحمول لتحميل"
+" كوليبري واستيراد مصادر التعلم، لكن لا يلزم بعد ذلك إنترنت ولا بيانات "
+"لاستخدام التطبيق. في هذا الإعداد، تتوفر في كوليبري كامل ميزات المشرف والمدرب"
+" والمتعلم."
+

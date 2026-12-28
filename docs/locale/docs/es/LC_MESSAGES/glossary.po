@@ -1,0 +1,272 @@
+# Spanish (Spain) translation of the Kolibri user documentation.
+# Copyright (C) 2026, Learning Equality
+# This file is distributed under the same license as the Kolibri package.
+# Radina Matic <i18nteam@learningequality.org>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Kolibri 0.20\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 13:56-0800\n"
+"PO-Revision-Date: 2026-12-25 05:00+0000\n"
+"Last-Translator: Radina Matic <i18nteam@learningequality.org>\n"
+"Language: es_ES\n"
+"Language-Team: es_ES <i18nteam@learningequality.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.12.1\n"
+
+#: ../../glossary.rst:2
+msgid "Glossary of Kolibri terms"
+msgstr "Glosario de términos de Kolibri"
+
+#: ../../glossary.rst:5
+msgid "Server"
+msgstr "Servidor"
+
+#: ../../glossary.rst:7
+msgid ""
+"Any device that can make digital data (videos, files, etc.) available for"
+" browsing, either to other clients and peers on the local network, or "
+"publicly on the Internet. When Kolibri is installed and run on a device, "
+"it effectively turns that device into a ‘Kolibri server’, which means "
+"that device is capable of transmitting (‘serving’) educational resources "
+"in the local network."
+msgstr ""
+"Cualquier dispositivo que haga disponibles datos digitales (vídeos, "
+"ficheros, etc.) para la consulta y navegación, ya sea de otros clientes y "
+"pares de la red local o públicamente en Internet. Cuando Kolibri se instala "
+"y se ejecuta en un dispositivo, este se convierte en un «servidor de "
+"Kolibri», es decir, en un dispositivo capaz de transmitir («servir») "
+"recursos educativos en la red local."
+
+#: ../../glossary.rst:8
+msgid "Client"
+msgstr "Cliente"
+
+#: ../../glossary.rst:10
+msgid ""
+"Any device in a local network that uses a browser to access the "
+"educational resources available on the Kolibri server device running in "
+"that same network."
+msgstr ""
+"Cualquier dispositivo en una red local que usa un navegador para acceder a "
+"los recursos educativos disponibles en el dispositivo servidor de Kolibri "
+"que funciona en esa misma red."
+
+#: ../../glossary.rst:11
+msgid "Facility"
+msgstr "Centro educativo"
+
+#: ../../glossary.rst:13
+msgid ""
+"A facility in Kolibri connects a set of user accounts, classes, and "
+"associated data such as assignments and learner progress. The same "
+"facility can be shared across multiple devices, and there can also be "
+"multiple facilities on a single device. A facility could represent "
+"physical schools, temporary learning hubs, organizations distributing "
+"devices across multiple locations, parent or family programs, and other "
+"types of learning environments featuring continuity between learners' "
+"activities."
+msgstr ""
+"Un centro educativo en Kolibri conecta un conjunto de cuentas de usuario, "
+"clases y datos asociados, como las asignaciones y el progreso de los "
+"estudiantes. Un mismo centro educativo puede compartirse entre varios "
+"dispositivos, y también puede haber varios centros educativos en un solo "
+"dispositivo. Un centro educativo puede representar escuelas físicas, "
+"espacios de aprendizaje temporales, organizaciones que distribuyen "
+"dispositivos en varias ubicaciones, programas para madres, padres o "
+"familias, y otros tipos de entornos de aprendizaje en los que las "
+"actividades de los estudiantes tienen continuidad."
+
+#: ../../glossary.rst:14
+msgid "Device"
+msgstr "Dispositivo"
+
+#: ../../glossary.rst:16
+msgid ""
+"Physical or virtual machine that Kolibri Learning Platform is installed "
+"on. **Kolibri server** device will minimally include a processor, "
+"storage, and memory. It may also include a screen, a network connection, "
+"a battery, etc. Common examples of server devices are: a desktop or "
+"laptop computer; a rack-mounted server; a Raspberry Pi; a virtual machine"
+" running in the cloud."
+msgstr ""
+"Máquina física o virtual en la que está instalada la plataforma de "
+"aprendizaje Kolibri. Un dispositivo **servidor de Kolibri** incluirá como "
+"mínimo un procesador, almacenamiento y memoria. También puede incluir una "
+"pantalla, una conexión de red, una batería, etc. Ejemplos habituales de "
+"dispositivos servidor son: un ordenador de sobremesa o portátil; un servidor"
+" en rack; una Raspberry Pi; una máquina virtual que se ejecuta en la nube."
+
+#: ../../glossary.rst:18
+msgid "**Full device**"
+msgstr "**Dispositivo completo**"
+
+#: ../../glossary.rst:20
+msgid ""
+"A device that is a fully-featured Kolibri server and can be used by "
+"admins, coaches and learners. A full device enables access to all "
+"learner, coach and admin features."
+msgstr ""
+"Dispositivo donde se ejecuta un servidor de Kolibri con todas las funciones "
+"que pueden usar administradores, tutores y estudiantes. Un dispositivo "
+"completo da acceso a todas las funciones de estudiante, de tutor y de "
+"administrador."
+
+#: ../../glossary.rst:22
+msgid "**Learn-only device**"
+msgstr "**Dispositivo estudiante**"
+
+#: ../../glossary.rst:24
+msgid ""
+"Most commonly a mobile device (tablet or a smartphone) where Kolibri app "
+"is configured to be used only by one or more learners, and always "
+"associated with a full facility on a server device (:term:`read the full "
+"description below <Learn-only device>`)."
+msgstr ""
+"Normalmente es un dispositivo móvil (una tableta o un teléfono inteligente) "
+"en el que la aplicación de Kolibri está configurada para que la usen solo "
+"uno o varios estudiantes, y que siempre está asociado a un centro educativo "
+"completo de un dispositivo servidor (:term:`lee la descripción completa más "
+"abajo <Learn-only device>`)."
+
+#: ../../glossary.rst:25
+msgid "Learn-only device"
+msgstr "Dispositivo estudiante"
+
+#: ../../glossary.rst:27
+msgid ""
+"Setup modality to use Kolibri app on mobile devices by learners in "
+"**Group learning** environments, either formal (schools) or non-formal "
+"(libraries or community centers), that already have a Kolibri server "
+"device."
+msgstr ""
+"Modalidad de configuración para que los estudiantes usen la aplicación de "
+"Kolibri en dispositivos móviles en entornos de **Aprendizaje en grupo**, ya "
+"sean formales (escuelas) o no formales (bibliotecas o centros comunitarios),"
+" que ya cuentan con un dispositivo servidor de Kolibri."
+
+#: ../../glossary.rst:29
+msgid ""
+"In this setup Kolibri app has the **device auto-discovery** and "
+"**automated syncing** configured by default."
+msgstr ""
+"En esta configuración, la aplicación de Kolibri tiene configurados por "
+"defecto el **descubrimiento automático de dispositivos** y la "
+"**sincronización automática**."
+
+#: ../../glossary.rst:31
+msgid ""
+"**Device auto-discovery** allows Kolibri to recognize other instances of "
+"*Kolibris* in the local network, without the the need for user to know "
+"their :ref:`IP addresses <ips>` and set them up in advance, in order to "
+"connect (for user import, browsing libraries, and syncing)."
+msgstr ""
+"El **descubrimiento automático de dispositivos** permite que Kolibri "
+"reconozca otras instancias de *Kolibri* en la red local, sin que el usuario "
+"tenga que conocer sus :ref:`direcciones IP <ips>` ni configurarlas de "
+"antemano para conectarse (para importar usuarios, explorar bibliotecas y "
+"sincronizar)."
+
+#: ../../glossary.rst:33
+msgid ""
+"**Automated syncing** enables seamless and automatic download of all the "
+"resources (assigned by coaches in lessons and quizzes) from the Kolibri "
+"server to learn-only devices associated with it, whenever they are "
+"connected to the same local network. The same process allows for all the "
+"progress data about learners' interactions with the assigned resources on"
+" learn-only devices, to be synced back to the Kolibri server, in order "
+"for coaches to oversee their progress."
+msgstr ""
+"La **sincronización automática** permite la descarga fluida y automática de "
+"todos los recursos (asignados por los tutores en lecciones y pruebas) desde "
+"el servidor de Kolibri a los dispositivos estudiante asociados a él, siempre"
+" que estén conectados a la misma red local. Ese mismo proceso permite que "
+"todos los datos de progreso sobre las interacciones de los estudiantes con "
+"los recursos asignados, se sincronicen desde sus propios dispositivos con el"
+" servidor de Kolibri, para que los tutores puedan supervisar su progreso."
+
+#: ../../glossary.rst:35
+msgid ""
+"Unlike a 'full device', a 'learn-only device' will have available only "
+"the features for learners. Coaches and admins can sign in but will only "
+"see the *Learn* page."
+msgstr ""
+"A diferencia de un «dispositivo completo», un «dispositivo estudiante» solo "
+"tendrá disponibles las funciones para estudiantes. Los tutores y los "
+"administradores pueden iniciar sesión, pero solo verán la página *Aprender*."
+
+#: ../../glossary.rst:36
+msgid "Sync"
+msgstr "Sincronización"
+
+#: ../../glossary.rst:38
+msgid ""
+"The term **sync** is used to describe 2 similar processes in working with"
+" Kolibri learning platform, but you must keep in mind their differences "
+"for the optimum usage."
+msgstr ""
+"El término **sincronización** se usa para describir 2 procesos similares al "
+"trabajar con la plataforma de aprendizaje Kolibri, pero conviene tener "
+"presentes sus diferencias para un uso óptimo."
+
+#: ../../glossary.rst:40
+msgid ""
+"**Full facility** sync is the process of synchronizing facility data "
+"(learners, groups, classes, learner progress, assignments) between "
+"devices that have the same full facility. The facility created on a full "
+"device can later be imported to other devices, which enables "
+"administrators to perform the facility data sync between those devices, "
+"when they are in the same local network."
+msgstr ""
+"La sincronización del **centro educativo completo** es el proceso de "
+"sincronizar los datos del centro educativo (estudiantes, grupos, clases, "
+"progreso de los estudiantes, asignaciones) entre dispositivos que tienen el "
+"mismo centro educativo completo. El centro educativo creado en un "
+"dispositivo completo puede importarse más tarde a otros dispositivos, lo que"
+" permite a los administradores sincronizar los datos del centro educativo "
+"entre esos dispositivos cuando están en la misma red local."
+
+#: ../../glossary.rst:42
+msgid ""
+"**Learn-only device** syncs constantly with the device that has the full "
+"facility it is associated with, while both are in the same local network."
+" This process is performed in the background, and does not need to be "
+"initiated manually. Syncing on learn-only device includes the data about "
+"learner's interactions with resources and their progress with class "
+"assignments (to be reviewed by coaches), **and** it also enables the "
+"resources assigned by coaches to be transferred seamlessly and "
+"automatically from the full device to learn-only device."
+msgstr ""
+"Un **dispositivo estudiante** se sincroniza constantemente con el "
+"dispositivo que tiene el centro educativo completo al que está asociado, "
+"mientras ambos están en la misma red local. Este proceso se realiza en "
+"segundo plano y no hace falta iniciarlo manualmente. La sincronización en un"
+" dispositivo estudiante incluye los datos sobre las interacciones del "
+"estudiante con los recursos y su progreso en las asignaciones de la clase "
+"(que revisarán los tutores) **y**, además, permite que los recursos "
+"asignados por los tutores se transfieran de forma fluida y automática desde "
+"el dispositivo completo al dispositivo estudiante."
+
+#: ../../glossary.rst:43
+msgid "On my own"
+msgstr "Por mi cuenta"
+
+#: ../../glossary.rst:45
+msgid ""
+"Setup modality to use Kolibri at home, or for supplemental learning "
+"outside any larger facility. You will need Internet access or a data plan"
+" on your mobile device to download Kolibri and import learning resources,"
+" but no Internet or data is required thereafter to use the app. In this "
+"setup Kolibri will have full admin, coach and learner features."
+msgstr ""
+"Modalidad de configuración para usar Kolibri en casa, o como aprendizaje "
+"complementario fuera de un centro educativo más grande. Necesitarás acceso a"
+" Internet o un plan de datos en tu dispositivo móvil para descargar Kolibri "
+"e importar recursos de aprendizaje, pero después no se necesita Internet ni "
+"datos para usar la aplicación. En esta configuración, Kolibri tendrá todas "
+"las funciones de administrador, tutor y estudiante."
+
