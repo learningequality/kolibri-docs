@@ -1,0 +1,44 @@
+#
+msgid ""
+msgstr ""
+"Language: hi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Kolibri User Guide"
+msgstr "कोलिब्री उपयोगकर्ता गाइड"
+
+msgid "Home"
+msgstr "होम"
+
+msgid "Previous"
+msgstr "पिछला"
+
+msgid "Next"
+msgstr "अगला"
+
+msgid "On this page"
+msgstr "इस पेज पर"
+
+msgid "Back to top"
+msgstr "सबसे ऊपर जाएँ"
+
+msgid "Last updated on %(last_updated)s"
+msgstr "पिछला अपडेट: %(last_updated)s"
+
+msgid "Permalink to this heading"
+msgstr "इस शीर्षक का स्थायी लिंक"
+
+msgid "Permalink to this image"
+msgstr "इस चित्र का स्थायी लिंक"
+
+msgid "Permalink to this term"
+msgstr "इस शब्द का स्थायी लिंक"
+
+msgid "Permalink to this table"
+msgstr "इस तालिका का स्थायी लिंक"
+
+msgid "Please activate JavaScript to enable the search functionality."
+msgstr "खोज सुविधा चालू करने के लिए कृपया JavaScript सक्रिय करें।"

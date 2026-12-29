@@ -1,0 +1,470 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2023, Learning Equality
+# This file is distributed under the same license as the Kolibri package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2023.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Kolibri 0.20\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 13:56-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: hi\n"
+"Language-Team: hi <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.12.1\n"
+
+#: ../../faq.rst:2
+msgid "Frequently Asked Questions"
+msgstr "अक्सर पूछे जाने वाले सवाल"
+
+#: ../../faq.rst:6
+msgid "How much does Kolibri cost to install?"
+msgstr "कोलिब्री इंस्टॉल करने में कितना ख़र्च होता है?"
+
+#: ../../faq.rst:8
+msgid ""
+"Kolibri is `free and open-source <https://www.fsf.org/about/what-is-free-"
+"software>`_ software!"
+msgstr ""
+"कोलिब्री `मुफ़्त और ओपन-सोर्स <https://www.fsf.org/about/what-is-free-"
+"software>`_ सॉफ़्टवेयर है!"
+
+#: ../../faq.rst:12
+msgid "Do I need the internet to run Kolibri?"
+msgstr "क्या कोलिब्री चलाने के लिए इंटरनेट ज़रूरी है?"
+
+#: ../../faq.rst:14
+msgid ""
+"**No!** You can bring or send a storage device (USB or HDD unit) with "
+"Kolibri installer and channels downloaded somewhere with available "
+"internet connection, and install everything on an completely offline "
+"device."
+msgstr ""
+"**नहीं!** जहाँ इंटरनेट उपलब्ध हो, वहाँ कोलिब्री इंस्टॉलर और चैनल डाउनलोड "
+"करके आप उन्हें किसी स्टोरेज डिवाइस (USB या HDD) पर ला या भेज सकते हैं, और सब"
+" कुछ पूरी तरह ऑफ़लाइन डिवाइस पर इंस्टॉल कर सकते हैं।"
+
+#: ../../faq.rst:16
+msgid ""
+"In a nutshell, Kolibri can run independently of internet availability, "
+"but you need to procure the installer and channels from somewhere for the"
+" initial installation and for subsequent upgrades."
+msgstr ""
+"संक्षेप में, कोलिब्री इंटरनेट हो या न हो, चल सकता है, लेकिन पहली बार इंस्टॉल"
+" करने और बाद में अपग्रेड करने के लिए आपको इंस्टॉलर और चैनल कहीं से लाने "
+"होंगे।"
+
+#: ../../faq.rst:18
+msgid ""
+"One possibility is to have Kolibri installed in one location with "
+"internet connection, where you can import channels from `Kolibri Studio "
+"<https://studio.learningequality.org/>`_ (curriculum tool and content "
+"curation server), and then export them to removable USB drives that you "
+"bring or send to offline locations (rural schools, refugee camps, etc.) "
+"to import locally."
+msgstr ""
+"एक तरीक़ा यह है कि कोलिब्री को इंटरनेट वाली किसी जगह पर इंस्टॉल करें, वहाँ "
+"`कोलिब्री स्टूडियो <https://studio.learningequality.org/>`_ (पाठ्यक्रम टूल "
+"और सामग्री संकलन सर्वर) से चैनल आयात करें, और फिर उन्हें हटाने योग्य USB "
+"ड्राइव में निर्यात करें, जिन्हें आप ऑफ़लाइन जगहों (ग्रामीण स्कूल, शरणार्थी "
+"शिविर आदि) पर ले जाकर या भेजकर वहाँ आयात कर सकें।"
+
+#: ../../faq.rst:28
+msgid "How do I get help if something isn't working?"
+msgstr "अगर कुछ काम न करे तो मुझे मदद कैसे मिलेगी?"
+
+#: ../../faq.rst:30
+msgid ""
+"Please refer to the :ref:`Troubleshoot and Support <support>` section of "
+"this guide."
+msgstr "कृपया इस गाइड का :ref:`समस्या निवारण और सहायता <support>` भाग देखें।"
+
+#: ../../faq.rst:34
+msgid "What languages is Kolibri available in?"
+msgstr "कोलिब्री किन भाषाओं में उपलब्ध है?"
+
+#: ../../faq.rst:36
+msgid ""
+"Both Kolibri and `Kolibri Studio <https://studio.learningequality.org/>`_"
+" are translation-ready and currently available in these languages:"
+msgstr ""
+"कोलिब्री और `कोलिब्री स्टूडियो <https://studio.learningequality.org/>`_ "
+"दोनों अनुवाद के लिए तैयार हैं और फ़िलहाल इन भाषाओं में उपलब्ध हैं:"
+
+#: ../../faq.rst:39
+msgid "Language"
+msgstr "भाषा"
+
+#: ../../faq.rst:39
+msgid "Kolibri"
+msgstr "कोलिब्री"
+
+#: ../../faq.rst:39
+msgid "Kolibri Studio"
+msgstr "कोलिब्री स्टूडियो"
+
+#: ../../faq.rst:41
+msgid "English"
+msgstr "अंग्रेज़ी"
+
+#: ../../faq.rst:41 ../../faq.rst:43 ../../faq.rst:45 ../../faq.rst:47
+#: ../../faq.rst:49 ../../faq.rst:51 ../../faq.rst:53 ../../faq.rst:55
+#: ../../faq.rst:57 ../../faq.rst:59 ../../faq.rst:61 ../../faq.rst:63
+#: ../../faq.rst:65 ../../faq.rst:67 ../../faq.rst:69 ../../faq.rst:71
+#: ../../faq.rst:73 ../../faq.rst:75 ../../faq.rst:77 ../../faq.rst:79
+#: ../../faq.rst:81 ../../faq.rst:83 ../../faq.rst:85 ../../faq.rst:87
+#: ../../faq.rst:89 ../../faq.rst:91 ../../faq.rst:93 ../../faq.rst:95
+#: ../../faq.rst:97 ../../faq.rst:99 ../../faq.rst:101 ../../faq.rst:103
+msgid "✓"
+msgstr "✓"
+
+#: ../../faq.rst:43
+msgid "Arabic"
+msgstr "अरबी"
+
+#: ../../faq.rst:45
+msgid "Bengali"
+msgstr "बांग्ला"
+
+#: ../../faq.rst:47
+msgid "Bulgarian"
+msgstr "बल्गेरियाई"
+
+#: ../../faq.rst:49
+msgid "Burmese"
+msgstr "बर्मी"
+
+#: ../../faq.rst:51
+msgid "Chinese (simplified)"
+msgstr "चीनी (सरलीकृत)"
+
+#: ../../faq.rst:53
+msgid "Chinyanja"
+msgstr "चिन्यांजा"
+
+#: ../../faq.rst:55
+msgid "Farsi"
+msgstr "फ़ारसी"
+
+#: ../../faq.rst:57
+msgid "French"
+msgstr "फ़्रेंच"
+
+#: ../../faq.rst:59
+msgid "Fulfulde Mbororoore"
+msgstr "फ़ुलफ़ुल्दे म्बोरोरूरे"
+
+#: ../../faq.rst:61
+msgid "Georgian"
+msgstr "जॉर्जियाई"
+
+#: ../../faq.rst:63
+msgid "German"
+msgstr "जर्मन"
+
+#: ../../faq.rst:65
+msgid "Greek"
+msgstr "यूनानी"
+
+#: ../../faq.rst:67
+msgid "Gujarati"
+msgstr "गुजराती"
+
+#: ../../faq.rst:69
+msgid "Haitian Creole"
+msgstr "हैतियन क्रियोल"
+
+#: ../../faq.rst:71
+msgid "Hausa"
+msgstr "हौसा"
+
+#: ../../faq.rst:73
+msgid "Hindi (India)"
+msgstr "हिन्दी (भारत)"
+
+#: ../../faq.rst:75
+msgid "Indonesian"
+msgstr "इंडोनेशियाई"
+
+#: ../../faq.rst:77
+msgid "Italian"
+msgstr "इतालवी"
+
+#: ../../faq.rst:79
+msgid "Khmer"
+msgstr "ख्मेर"
+
+#: ../../faq.rst:81
+msgid "Korean"
+msgstr "कोरियाई"
+
+#: ../../faq.rst:83
+msgid "Marathi"
+msgstr "मराठी"
+
+#: ../../faq.rst:85
+msgid "Portuguese (Brazil)"
+msgstr "पुर्तगाली (ब्राज़ील)"
+
+#: ../../faq.rst:87
+msgid "Portuguese (Mozambique)"
+msgstr "पुर्तगाली (मोज़ाम्बीक)"
+
+#: ../../faq.rst:89
+msgid "Punjabi"
+msgstr "पंजाबी"
+
+#: ../../faq.rst:91
+msgid "Spanish (Latin America)"
+msgstr "स्पेनिश (लैटिन अमेरिका)"
+
+#: ../../faq.rst:93
+msgid "Spanish (Spain)"
+msgstr "स्पेनिश (स्पेन)"
+
+#: ../../faq.rst:95
+msgid "Swahili (Tanzania)"
+msgstr "स्वाहिली (तंज़ानिया)"
+
+#: ../../faq.rst:97
+msgid "Telugu"
+msgstr "तेलुगु"
+
+#: ../../faq.rst:99
+msgid "Urdu (Pakistan)"
+msgstr "उर्दू (पाकिस्तान)"
+
+#: ../../faq.rst:101
+msgid "Yoruba"
+msgstr "योरूबा"
+
+#: ../../faq.rst:103
+msgid "Vietnamese"
+msgstr "वियतनामी"
+
+#: ../../faq.rst:109
+msgid "What are some typical implementation scenarios?"
+msgstr "कोलिब्री को लागू करने के आम तरीक़े क्या हैं?"
+
+#: ../../faq.rst:111
+msgid ""
+"There is no typical implementation setting. However, we can share with "
+"you what we’ve learned from our community of KA Lite and Kolibri users. "
+"Some example implementation settings are provided below based on the "
+"presence of a coach and whether the settings allows for formal, non-"
+"formal, and informal learning."
+msgstr ""
+"लागू करने का कोई एक आम माहौल नहीं होता। फिर भी, KA Lite और कोलिब्री के "
+"उपयोगकर्ता समुदाय से हमने जो सीखा है, वह हम आपके साथ साझा कर सकते हैं। नीचे "
+"कुछ उदाहरण दिए गए हैं, जो इस आधार पर हैं कि कोच मौजूद है या नहीं, और सीखना "
+"औपचारिक, गैर-औपचारिक या अनौपचारिक है।"
+
+#: ../../faq.rst:114
+msgid "Coach"
+msgstr "कोच"
+
+#: ../../faq.rst:114
+msgid "No Coach"
+msgstr "बिना कोच"
+
+#: ../../faq.rst:116
+msgid "Formal and Non-Formal"
+msgstr "औपचारिक और गैर-औपचारिक"
+
+#: ../../faq.rst:116
+msgid "School classroom"
+msgstr "स्कूल की कक्षा"
+
+#: ../../faq.rst:117
+msgid "Home schooling"
+msgstr "घर पर पढ़ाई"
+
+#: ../../faq.rst:118
+msgid "Supplementary education setting"
+msgstr "पूरक शिक्षा का माहौल"
+
+#: ../../faq.rst:116
+msgid "After school program"
+msgstr "स्कूल के बाद का कार्यक्रम"
+
+#: ../../faq.rst:117
+msgid "Supplementary education setting (computer labs model)"
+msgstr "पूरक शिक्षा का माहौल (कंप्यूटर लैब मॉडल)"
+
+#: ../../faq.rst:118
+msgid ""
+"Use in classroom that has teacher, but without coach engagement or "
+"monitoring"
+msgstr ""
+"ऐसी कक्षा में इस्तेमाल जहाँ शिक्षक है, लेकिन कोच की भागीदारी या निगरानी नहीं"
+" है"
+
+#: ../../faq.rst:121
+msgid "Informal"
+msgstr "अनौपचारिक"
+
+#: ../../faq.rst:121
+msgid "Tutoring session"
+msgstr "ट्यूशन सत्र"
+
+#: ../../faq.rst:121
+msgid "Mobile school vans"
+msgstr "मोबाइल स्कूल वैन"
+
+#: ../../faq.rst:122
+msgid "Use for homework only"
+msgstr "केवल होमवर्क के लिए इस्तेमाल"
+
+#: ../../faq.rst:127
+msgid "What are some possible hardware configurations?"
+msgstr "हार्डवेयर के कुछ संभावित कॉन्फ़िगरेशन क्या हैं?"
+
+#: ../../faq.rst:129
+msgid "To implement Kolibri for multiple users you will need:"
+msgstr "कई उपयोगकर्ताओं के लिए कोलिब्री लागू करने के लिए आपको चाहिए:"
+
+#: ../../faq.rst:131
+msgid ""
+"**Server device**: a computer that is running the Kolibri software (e.g. "
+"a desktop computer, laptop, or Raspberry Pi)."
+msgstr ""
+"**सर्वर डिवाइस**: कोलिब्री सॉफ़्टवेयर चलाने वाला कंप्यूटर (जैसे डेस्कटॉप "
+"कंप्यूटर, लैपटॉप या Raspberry Pi)।"
+
+#: ../../faq.rst:132
+msgid ""
+"One or more **client devices** that have web browsers (laptops, tablets, "
+"desktop computers, etc)"
+msgstr ""
+"वेब ब्राउज़र वाले एक या ज़्यादा **क्लाइंट डिवाइस** (लैपटॉप, टैबलेट, डेस्कटॉप"
+" कंप्यूटर आदि)"
+
+#: ../../faq.rst:135
+msgid ""
+"For a single-device implementation (1) and (2) can be the same computer, "
+"with the browser connecting to the locally running Kolibri server. To "
+"make the software accessible to multiple client devices, you will need to"
+" put them on the same local network as the Kolibri server device (1), "
+"e.g. through a WIFI access point."
+msgstr ""
+"एक ही डिवाइस वाले सेटअप में (1) और (2) एक ही कंप्यूटर हो सकता है, जिसमें "
+"ब्राउज़र उसी पर चल रहे कोलिब्री सर्वर से जुड़ता है। सॉफ़्टवेयर को कई क्लाइंट"
+" डिवाइस तक पहुँचाने के लिए, आपको उन्हें कोलिब्री सर्वर डिवाइस (1) वाले "
+"स्थानीय नेटवर्क पर ही जोड़ना होगा, जैसे किसी WIFI एक्सेस पॉइंट के ज़रिए।"
+
+#: ../../faq.rst:137
+msgid ""
+"To read more details, see the full `Kolibri Hardware Guide "
+"<https://learningequality.org/r/hardware-guide>`_ and examples of "
+"`Hardware Configurations for Kolibri "
+"<https://learningequality.org/r/hardware>`_ (PDF documents)."
+msgstr ""
+"ज़्यादा जानकारी के लिए पूरी `कोलिब्री हार्डवेयर गाइड "
+"<https://learningequality.org/r/hardware-guide>`_ और `कोलिब्री के लिए "
+"हार्डवेयर कॉन्फ़िगरेशन <https://learningequality.org/r/hardware>`_ के उदाहरण"
+" देखें (PDF दस्तावेज़)।"
+
+#: ../../faq.rst:141
+msgid "How can I aligned resources to local curricula?"
+msgstr "मैं संसाधनों को स्थानीय पाठ्यक्रम के अनुरूप कैसे बनाऊँ?"
+
+#: ../../faq.rst:143
+msgid ""
+"Use `Kolibri Studio <https://studio.learningequality.org/>`_ curriculum "
+"tool to curate channels aligned to your local requirements. Once you "
+"finish creating the channels on Studio, you can import them on all your "
+"Kolibri implementations for use in learning environments."
+msgstr ""
+"`कोलिब्री स्टूडियो <https://studio.learningequality.org/>`_ पाठ्यक्रम टूल से"
+" अपनी स्थानीय ज़रूरतों के अनुरूप चैनल तैयार करें। स्टूडियो पर चैनल बना लेने "
+"के बाद, आप उन्हें सीखने के माहौल में इस्तेमाल के लिए अपने सभी कोलिब्री सेटअप"
+" में आयात कर सकते हैं।"
+
+#: ../../faq.rst:147
+msgid "Who maintains Kolibri?"
+msgstr "कोलिब्री का रखरखाव कौन करता है?"
+
+#: ../../faq.rst:149
+msgid ""
+"Kolibri is created, maintained, and operated by `Learning Equality "
+"<https://learningequality.org/>`_."
+msgstr ""
+"कोलिब्री को `Learning Equality <https://learningequality.org/>`_ बनाता, "
+"सँभालता और चलाता है।"
+
+#: ../../faq.rst:151
+msgid ""
+"To stay up-to-date on all our activities, follow our `blog "
+"<https://blog.learningequality.org/>`_, `Twitter "
+"<https://twitter.com/LearnEQ/>`_, and `Facebook "
+"<https://www.facebook.com/learningequality>`_!"
+msgstr ""
+"हमारी सभी गतिविधियों की ताज़ा जानकारी के लिए हमारा `ब्लॉग "
+"<https://blog.learningequality.org/>`_, `Twitter "
+"<https://twitter.com/LearnEQ/>`_ और `Facebook "
+"<https://www.facebook.com/learningequality>`_ फ़ॉलो करें!"
+
+#: ../../faq.rst:155
+msgid "How are Kolibri implementations operated?"
+msgstr "कोलिब्री सेटअप कैसे चलाए जाते हैं?"
+
+#: ../../faq.rst:157
+msgid ""
+"The Learning Equality team primarily works in our San Diego offices, "
+"building software and shaping our road map based on our interactions with"
+" our partners around the world. We work with individual humanitarians and"
+" NGOs of all sizes to help them distribute Kolibri to offline communities"
+" around the world, and will work on site for research and training "
+"purposes."
+msgstr ""
+"Learning Equality की टीम मुख्य रूप से हमारे सैन डिएगो कार्यालयों में काम "
+"करती है, जहाँ हम दुनिया भर के अपने साझेदारों के साथ बातचीत के आधार पर "
+"सॉफ़्टवेयर बनाते हैं और आगे की योजना तय करते हैं। हम अकेले काम करने वाले "
+"मानवीय कार्यकर्ताओं और हर आकार के NGO के साथ काम करते हैं, ताकि वे दुनिया भर"
+" के ऑफ़लाइन समुदायों तक कोलिब्री पहुँचा सकें। शोध और प्रशिक्षण के लिए हम "
+"मौक़े पर जाकर भी काम करते हैं।"
+
+#: ../../faq.rst:161
+msgid "What is Kolibri’s affiliation with Khan Academy?"
+msgstr "Khan Academy के साथ कोलिब्री का क्या संबंध है?"
+
+#: ../../faq.rst:163
+msgid ""
+"Kolibri is an independent, open-source project maintained by `Learning "
+"Equality <https://learningequality.org/>`_, and is not officially "
+"affiliated with Khan Academy, although they are very supportive of the "
+"Kolibri project."
+msgstr ""
+"कोलिब्री `Learning Equality <https://learningequality.org/>`_ द्वारा सँभाला "
+"जाने वाला एक स्वतंत्र ओपन-सोर्स प्रोजेक्ट है और Khan Academy से आधिकारिक रूप"
+" से जुड़ा नहीं है, हालाँकि वे कोलिब्री प्रोजेक्ट का भरपूर समर्थन करते हैं।"
+
+#: ../../faq.rst:167
+msgid "Can I contribute to Kolibri?"
+msgstr "क्या मैं कोलिब्री में योगदान दे सकता/सकती हूँ?"
+
+#: ../../faq.rst:169
+msgid ""
+"Yes, `contributions are welcome <https://kolibri-"
+"dev.readthedocs.io/en/develop/contributing/ways_to_contribute.html>`_! We"
+" can use help with feedback, bug reports, software development, and "
+"translations."
+msgstr ""
+"हाँ, `योगदान का स्वागत है <https://kolibri-"
+"dev.readthedocs.io/en/develop/contributing/ways_to_contribute.html>`_! "
+"प्रतिक्रिया, बग रिपोर्ट, सॉफ़्टवेयर विकास और अनुवाद में हमें मदद चाहिए।"
+
+#~ msgid ""
+#~ "To contribute to Kolibri and Kolibri "
+#~ "Studio as a translator, you can "
+#~ "get started over on our `translations"
+#~ " and internationalization page "
+#~ "<https://learningequality.org/translate/>`_."
+#~ msgstr ""
+

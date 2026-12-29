@@ -1,0 +1,140 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2023, Learning Equality
+# This file is distributed under the same license as the Kolibri package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2023.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Kolibri 0.20\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 13:56-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: hi\n"
+"Language-Team: hi <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.12.1\n"
+
+#: ../../index.rst:3
+msgid "Kolibri User Guide"
+msgstr "कोलिब्री उपयोगकर्ता गाइड"
+
+#: ../../index.rst:5
+msgid ""
+"**Kolibri** is an open-source educational platform specially designed to "
+"provide offline access to a wide range of quality, openly licensed "
+"educational resources in low-resource contexts like rural schools, "
+"refugee camps, orphanages, and also in non-formal school programs."
+msgstr ""
+"**कोलिब्री** एक ओपन-सोर्स शैक्षिक प्लेटफ़ॉर्म है। इसे ख़ास तौर पर इस तरह "
+"बनाया गया है कि ग्रामीण स्कूलों, शरणार्थी शिविरों, अनाथालयों जैसे कम संसाधन "
+"वाले माहौल में, और अनौपचारिक स्कूली कार्यक्रमों में भी, खुले लाइसेंस वाले "
+"तरह-तरह के बेहतरीन शैक्षिक संसाधन बिना इंटरनेट के उपलब्ध कराए जा सकें।"
+
+#: ../../index.rst:7
+msgid ""
+"Kolibri can serve high quality education materials from several publicly "
+"available **channels**, collections of educational resources (exercises, "
+"videos, audio or document files) and associated metadata, prepared and "
+"organized for their use in Kolibri. It works in conjunction with `Kolibri"
+" Studio <https://studio.learningequality.org>`_, the curriculum tool used"
+" to organize resources and build custom channels, aligned to the local "
+"curricula, or according to specific learning needs."
+msgstr ""
+"कोलिब्री सार्वजनिक रूप से उपलब्ध कई **चैनल** से उच्च गुणवत्ता वाली शैक्षिक "
+"सामग्री उपलब्ध करा सकता है। चैनल शैक्षिक संसाधनों (अभ्यास, वीडियो, ऑडियो या "
+"दस्तावेज़ फ़ाइलें) और उनसे जुड़े मेटाडेटा का संग्रह होते हैं, जिन्हें "
+"कोलिब्री में इस्तेमाल के लिए तैयार और व्यवस्थित किया जाता है। यह `कोलिब्री "
+"स्टूडियो <https://studio.learningequality.org>`_ के साथ मिलकर काम करता है। "
+"कोलिब्री स्टूडियो पाठ्यक्रम से जुड़ा एक टूल है, जिससे संसाधन व्यवस्थित किए "
+"जाते हैं और स्थानीय पाठ्यक्रम या ख़ास सीखने की ज़रूरतों के अनुसार अपने चैनल "
+"बनाए जाते हैं।"
+
+#: ../../index.rst:12
+msgid ""
+"Logos of several publicly available collections of learning resources "
+"that can be used with Kolibri."
+msgstr ""
+"सार्वजनिक रूप से उपलब्ध सीखने के संसाधनों के कई संग्रहों के लोगो, जिन्हें "
+"कोलिब्री के साथ इस्तेमाल किया जा सकता है।"
+
+#: ../../index.rst:12
+msgid ""
+"Some of the publicly available learning resources that you can use with "
+"Kolibri."
+msgstr ""
+"सार्वजनिक रूप से उपलब्ध कुछ सीखने के संसाधन, जिन्हें आप कोलिब्री के साथ "
+"इस्तेमाल कर सकते हैं।"
+
+#: ../../index.rst:31
+msgid ":ref:`Learners and students<learn>`"
+msgstr ":ref:`शिक्षार्थी और छात्र<learn>`"
+
+#: ../../index.rst:33
+msgid ""
+"Whether you are using Kolibri at your school, in a training center or at "
+"home, learn how to :ref:`open <access_learner>` it on your device, what "
+"kind of :ref:`materials and activities <content_types>` can you work "
+"with, and how to submit :ref:`quizzes <quizzes>` created by your coaches "
+"or tutors."
+msgstr ""
+"आप कोलिब्री का इस्तेमाल स्कूल में करें, प्रशिक्षण केंद्र में या घर पर, जानें"
+" कि इसे अपने डिवाइस पर कैसे :ref:`खोलें <access_learner>`, किस तरह की "
+":ref:`सामग्री और गतिविधियों <content_types>` पर काम कर सकते हैं, और अपने कोच"
+" या ट्यूटर की बनाई :ref:`क्विज़ <quizzes>` कैसे जमा करें।"
+
+#: ../../index.rst:37
+msgid ":ref:`Coaches and teachers <coach>`"
+msgstr ":ref:`कोच और शिक्षक <coach>`"
+
+#: ../../index.rst:39
+msgid ""
+"Read how to :ref:`monitor activity and track the progress "
+"<track_progress>` of your learners all the way to single answers to "
+"particular questions. Create and :ref:`manage different learner groups "
+"<manage_groups>`, :ref:`assign lessons <manage_lessons>`, administer "
+":ref:`quizzes <manage_quizzes>` and view reports."
+msgstr ""
+"पढ़ें कि अपने शिक्षार्थियों की :ref:`गतिविधि पर नज़र कैसे रखें और उनकी "
+"प्रगति कैसे देखें <track_progress>`, यहाँ तक कि किसी ख़ास प्रश्न पर दिए गए "
+"हर उत्तर तक। :ref:`शिक्षार्थियों के अलग-अलग समूह <manage_groups>` बनाएँ और "
+"प्रबंधित करें, :ref:`पाठ सौंपें <manage_lessons>`, :ref:`क्विज़ "
+"<manage_quizzes>` कराएँ और रिपोर्ट देखें।"
+
+#: ../../index.rst:43
+msgid ":ref:`Administrators <manage>`"
+msgstr ":ref:`व्यवस्थापक <manage>`"
+
+#: ../../index.rst:45
+msgid ""
+"Begin by reading how to :ref:`install <install>` and :ref:`start "
+"<access>` Kolibri server on the supported platforms, and :ref:`configure "
+"other devices <access_LAN>` in the local network to access it. Proceed on"
+" how to :ref:`import channels <manage_resources_ref>`, create and manage "
+":ref:`users <manage_users_ref>` and :ref:`classes <manage_classes_ref>`. "
+"Configure the :ref:`settings for your facility <manage_facility_ref>`, "
+"and assign or edit :ref:`permissions <permissions>` for other users. "
+"Learn how to work with Kolibri from :ref:`the command line "
+"<command_line>`, :ref:`troubleshoot network issues <network>`, and ask "
+"for support on our :ref:`Community Forums <contact>`."
+msgstr ""
+"सबसे पहले पढ़ें कि समर्थित प्लेटफ़ॉर्म पर कोलिब्री सर्वर कैसे :ref:`इंस्टॉल "
+"<install>` और :ref:`शुरू <access>` करें, और स्थानीय नेटवर्क में :ref:`दूसरे "
+"डिवाइस कॉन्फ़िगर करें <access_LAN>` ताकि वे सर्वर तक पहुँच सकें। इसके बाद "
+"जानें कि :ref:`चैनल कैसे आयात करें <manage_resources_ref>`, और "
+":ref:`उपयोगकर्ता <manage_users_ref>` तथा :ref:`कक्षाएँ <manage_classes_ref>`"
+" कैसे बनाएँ और प्रबंधित करें। :ref:`अपनी सुविधा की सेटिंग "
+"<manage_facility_ref>` कॉन्फ़िगर करें, और दूसरे उपयोगकर्ताओं को "
+":ref:`अनुमतियाँ <permissions>` दें या उनमें बदलाव करें। :ref:`कमांड लाइन "
+"<command_line>` से कोलिब्री के साथ काम करना सीखें, :ref:`नेटवर्क की समस्याएँ"
+" हल करें <network>`, और हमारे :ref:`सामुदायिक फ़ोरम्स <contact>` पर मदद "
+"माँगें।"
+
+#: ../../index.rst:48
+msgid "Happy learning with Kolibri!"
+msgstr "कोलिब्री के साथ सीखने का आनंद लें!"
+

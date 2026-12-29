@@ -1,0 +1,257 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2026, Learning Equality
+# This file is distributed under the same license as the Kolibri package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2026.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Kolibri 0.20\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 13:56-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: hi\n"
+"Language-Team: hi <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.12.1\n"
+
+#: ../../glossary.rst:2
+msgid "Glossary of Kolibri terms"
+msgstr "कोलिब्री शब्दावली"
+
+#: ../../glossary.rst:5
+msgid "Server"
+msgstr "सर्वर"
+
+#: ../../glossary.rst:7
+msgid ""
+"Any device that can make digital data (videos, files, etc.) available for"
+" browsing, either to other clients and peers on the local network, or "
+"publicly on the Internet. When Kolibri is installed and run on a device, "
+"it effectively turns that device into a ‘Kolibri server’, which means "
+"that device is capable of transmitting (‘serving’) educational resources "
+"in the local network."
+msgstr ""
+"कोई भी डिवाइस जो डिजिटल डेटा (वीडियो, फ़ाइलें आदि) को स्थानीय नेटवर्क के "
+"दूसरे क्लाइंट और डिवाइस के लिए, या इंटरनेट पर सार्वजनिक रूप से, देखने के लिए"
+" उपलब्ध करा सकता है। जब किसी डिवाइस पर कोलिब्री इंस्टॉल करके चलाया जाता है, "
+"तो वह डिवाइस असल में ‘कोलिब्री सर्वर’ बन जाता है, यानी वह स्थानीय नेटवर्क "
+"में शैक्षिक संसाधन भेज (‘सर्व’ कर) सकता है।"
+
+#: ../../glossary.rst:8
+msgid "Client"
+msgstr "क्लाइंट"
+
+#: ../../glossary.rst:10
+msgid ""
+"Any device in a local network that uses a browser to access the "
+"educational resources available on the Kolibri server device running in "
+"that same network."
+msgstr ""
+"स्थानीय नेटवर्क का कोई भी डिवाइस जो ब्राउज़र के ज़रिए उसी नेटवर्क में चल रहे"
+" कोलिब्री सर्वर डिवाइस के शैक्षिक संसाधनों तक पहुँचता है।"
+
+#: ../../glossary.rst:11
+msgid "Facility"
+msgstr "सुविधा"
+
+#: ../../glossary.rst:13
+msgid ""
+"A facility in Kolibri connects a set of user accounts, classes, and "
+"associated data such as assignments and learner progress. The same "
+"facility can be shared across multiple devices, and there can also be "
+"multiple facilities on a single device. A facility could represent "
+"physical schools, temporary learning hubs, organizations distributing "
+"devices across multiple locations, parent or family programs, and other "
+"types of learning environments featuring continuity between learners' "
+"activities."
+msgstr ""
+"कोलिब्री में सुविधा उपयोगकर्ता खातों, कक्षाओं और उनसे जुड़े डेटा, जैसे "
+"असाइनमेंट और शिक्षार्थियों की प्रगति, के एक समूह को आपस में जोड़ती है। एक ही"
+" सुविधा कई डिवाइस पर साझा की जा सकती है, और एक डिवाइस पर कई सुविधाएँ भी हो "
+"सकती हैं। सुविधा कोई असली स्कूल, अस्थायी शिक्षण केंद्र, कई जगहों पर डिवाइस "
+"बाँटने वाली संस्था, अभिभावक या पारिवारिक कार्यक्रम, या कोई और ऐसा शिक्षण "
+"माहौल हो सकती है जिसमें शिक्षार्थियों की गतिविधियों में निरंतरता हो।"
+
+#: ../../glossary.rst:14
+msgid "Device"
+msgstr "डिवाइस"
+
+#: ../../glossary.rst:16
+msgid ""
+"Physical or virtual machine that Kolibri Learning Platform is installed "
+"on. **Kolibri server** device will minimally include a processor, "
+"storage, and memory. It may also include a screen, a network connection, "
+"a battery, etc. Common examples of server devices are: a desktop or "
+"laptop computer; a rack-mounted server; a Raspberry Pi; a virtual machine"
+" running in the cloud."
+msgstr ""
+"वह भौतिक या वर्चुअल मशीन जिस पर कोलिब्री लर्निंग प्लेटफ़ॉर्म इंस्टॉल है। "
+"**कोलिब्री सर्वर** डिवाइस में कम से कम प्रोसेसर, स्टोरेज और मेमरी होगी। "
+"इसमें स्क्रीन, नेटवर्क कनेक्शन, बैटरी आदि भी हो सकते हैं। सर्वर डिवाइस के आम"
+" उदाहरण हैं: डेस्कटॉप या लैपटॉप कंप्यूटर; रैक में लगा सर्वर; Raspberry Pi; "
+"क्लाउड में चल रही वर्चुअल मशीन।"
+
+#: ../../glossary.rst:18
+msgid "**Full device**"
+msgstr "**पूर्ण डिवाइस**"
+
+#: ../../glossary.rst:20
+msgid ""
+"A device that is a fully-featured Kolibri server and can be used by "
+"admins, coaches and learners. A full device enables access to all "
+"learner, coach and admin features."
+msgstr ""
+"सभी सुविधाओं वाला कोलिब्री सर्वर डिवाइस, जिसका इस्तेमाल एडमिन, कोच और "
+"शिक्षार्थी कर सकते हैं। पूर्ण डिवाइस में शिक्षार्थी, कोच और एडमिन के सभी "
+"फ़ीचर उपलब्ध होते हैं।"
+
+#: ../../glossary.rst:22
+msgid "**Learn-only device**"
+msgstr "**केवल-सीखने वाला डिवाइस**"
+
+#: ../../glossary.rst:24
+msgid ""
+"Most commonly a mobile device (tablet or a smartphone) where Kolibri app "
+"is configured to be used only by one or more learners, and always "
+"associated with a full facility on a server device (:term:`read the full "
+"description below <Learn-only device>`)."
+msgstr ""
+"आम तौर पर कोई मोबाइल डिवाइस (टैबलेट या स्मार्टफ़ोन), जिस पर कोलिब्री ऐप केवल"
+" एक या ज़्यादा शिक्षार्थियों के इस्तेमाल के लिए कॉन्फ़िगर किया गया हो, और जो"
+" हमेशा किसी सर्वर डिवाइस की पूर्ण सुविधा से जुड़ा हो (:term:`नीचे पूरा विवरण"
+" पढ़ें <Learn-only device>`)।"
+
+#: ../../glossary.rst:25
+msgid "Learn-only device"
+msgstr "केवल-सीखने वाला डिवाइस"
+
+#: ../../glossary.rst:27
+msgid ""
+"Setup modality to use Kolibri app on mobile devices by learners in "
+"**Group learning** environments, either formal (schools) or non-formal "
+"(libraries or community centers), that already have a Kolibri server "
+"device."
+msgstr ""
+"**ग्रुप लर्निंग** वाले माहौल में शिक्षार्थियों के लिए मोबाइल डिवाइस पर "
+"कोलिब्री ऐप इस्तेमाल करने का सेटअप तरीक़ा। यह माहौल औपचारिक (स्कूल) या "
+"गैर-औपचारिक (पुस्तकालय या सामुदायिक केंद्र) हो सकता है, जहाँ पहले से कोई "
+"कोलिब्री सर्वर डिवाइस मौजूद हो।"
+
+#: ../../glossary.rst:29
+msgid ""
+"In this setup Kolibri app has the **device auto-discovery** and "
+"**automated syncing** configured by default."
+msgstr ""
+"इस सेटअप में कोलिब्री ऐप में **डिवाइस की स्वतः खोज** और **स्वचालित सिंक** "
+"पहले से कॉन्फ़िगर होते हैं।"
+
+#: ../../glossary.rst:31
+msgid ""
+"**Device auto-discovery** allows Kolibri to recognize other instances of "
+"*Kolibris* in the local network, without the the need for user to know "
+"their :ref:`IP addresses <ips>` and set them up in advance, in order to "
+"connect (for user import, browsing libraries, and syncing)."
+msgstr ""
+"**डिवाइस की स्वतः खोज** से कोलिब्री स्थानीय नेटवर्क में *कोलिब्री* के दूसरे "
+"इंस्टेंस पहचान लेता है। उपयोगकर्ता को जुड़ने के लिए (उपयोगकर्ता आयात, "
+"लाइब्रेरी ब्राउज़ करने और सिंक के लिए) पहले से उनके :ref:`IP पते <ips>` "
+"जानने और सेट करने की ज़रूरत नहीं होती।"
+
+#: ../../glossary.rst:33
+msgid ""
+"**Automated syncing** enables seamless and automatic download of all the "
+"resources (assigned by coaches in lessons and quizzes) from the Kolibri "
+"server to learn-only devices associated with it, whenever they are "
+"connected to the same local network. The same process allows for all the "
+"progress data about learners' interactions with the assigned resources on"
+" learn-only devices, to be synced back to the Kolibri server, in order "
+"for coaches to oversee their progress."
+msgstr ""
+"**स्वचालित सिंक** से, (कोच द्वारा पाठों और क्विज़ में सौंपे गए) सभी संसाधन, "
+"कोलिब्री सर्वर से उससे जुड़े केवल-सीखने वाले डिवाइस पर अपने-आप और बिना "
+"रुकावट डाउनलोड हो जाते हैं, जब भी वे एक ही स्थानीय नेटवर्क से जुड़े होते "
+"हैं। इसी प्रक्रिया से केवल-सीखने वाले डिवाइस पर सौंपे गए संसाधनों के साथ "
+"शिक्षार्थियों का सारा प्रगति डेटा वापस कोलिब्री सर्वर पर सिंक होता है, ताकि "
+"कोच उनकी प्रगति पर नज़र रख सकें।"
+
+#: ../../glossary.rst:35
+msgid ""
+"Unlike a 'full device', a 'learn-only device' will have available only "
+"the features for learners. Coaches and admins can sign in but will only "
+"see the *Learn* page."
+msgstr ""
+"'पूर्ण डिवाइस' के विपरीत, 'केवल-सीखने वाले डिवाइस' में केवल शिक्षार्थियों के"
+" फ़ीचर उपलब्ध होते हैं। कोच और एडमिन साइन इन कर सकते हैं, लेकिन उन्हें केवल "
+"*सीखें* पेज दिखाई देगा।"
+
+#: ../../glossary.rst:36
+msgid "Sync"
+msgstr "सिंक"
+
+#: ../../glossary.rst:38
+msgid ""
+"The term **sync** is used to describe 2 similar processes in working with"
+" Kolibri learning platform, but you must keep in mind their differences "
+"for the optimum usage."
+msgstr ""
+"**सिंक** शब्द कोलिब्री लर्निंग प्लेटफ़ॉर्म की 2 मिलती-जुलती प्रक्रियाओं के "
+"लिए इस्तेमाल होता है, लेकिन सबसे अच्छे इस्तेमाल के लिए आपको इनका अंतर ध्यान "
+"में रखना होगा।"
+
+#: ../../glossary.rst:40
+msgid ""
+"**Full facility** sync is the process of synchronizing facility data "
+"(learners, groups, classes, learner progress, assignments) between "
+"devices that have the same full facility. The facility created on a full "
+"device can later be imported to other devices, which enables "
+"administrators to perform the facility data sync between those devices, "
+"when they are in the same local network."
+msgstr ""
+"**पूर्ण सुविधा** सिंक, एक ही पूर्ण सुविधा वाले डिवाइस के बीच सुविधा के डेटा "
+"(शिक्षार्थी, समूह, कक्षाएँ, शिक्षार्थियों की प्रगति, असाइनमेंट) को "
+"सिंक्रनाइज़ करने की प्रक्रिया है। पूर्ण डिवाइस पर बनाई गई सुविधा को बाद में "
+"दूसरे डिवाइस पर आयात किया जा सकता है, जिससे व्यवस्थापक उन डिवाइस के बीच "
+"सुविधा का डेटा सिंक कर सकते हैं, जब वे एक ही स्थानीय नेटवर्क में हों।"
+
+#: ../../glossary.rst:42
+msgid ""
+"**Learn-only device** syncs constantly with the device that has the full "
+"facility it is associated with, while both are in the same local network."
+" This process is performed in the background, and does not need to be "
+"initiated manually. Syncing on learn-only device includes the data about "
+"learner's interactions with resources and their progress with class "
+"assignments (to be reviewed by coaches), **and** it also enables the "
+"resources assigned by coaches to be transferred seamlessly and "
+"automatically from the full device to learn-only device."
+msgstr ""
+"**केवल-सीखने वाला डिवाइस** अपनी पूर्ण सुविधा वाले डिवाइस के साथ लगातार सिंक "
+"होता रहता है, जब तक दोनों एक ही स्थानीय नेटवर्क में हों। यह प्रक्रिया "
+"बैकग्राउंड में होती है और इसे ख़ुद शुरू करने की ज़रूरत नहीं होती। केवल-सीखने"
+" वाले डिवाइस पर सिंक में संसाधनों के साथ शिक्षार्थी की गतिविधि और कक्षा के "
+"असाइनमेंट में उसकी प्रगति का डेटा शामिल होता है (जिसे कोच देखते हैं), **और**"
+" इससे कोच द्वारा सौंपे गए संसाधन पूर्ण डिवाइस से केवल-सीखने वाले डिवाइस पर "
+"बिना रुकावट और अपने-आप पहुँच जाते हैं।"
+
+#: ../../glossary.rst:43
+msgid "On my own"
+msgstr "अपने दम पर"
+
+#: ../../glossary.rst:45
+msgid ""
+"Setup modality to use Kolibri at home, or for supplemental learning "
+"outside any larger facility. You will need Internet access or a data plan"
+" on your mobile device to download Kolibri and import learning resources,"
+" but no Internet or data is required thereafter to use the app. In this "
+"setup Kolibri will have full admin, coach and learner features."
+msgstr ""
+"घर पर, या किसी बड़ी सुविधा से बाहर पूरक पढ़ाई के लिए कोलिब्री इस्तेमाल करने "
+"का सेटअप तरीक़ा। कोलिब्री डाउनलोड करने और सीखने के संसाधन आयात करने के लिए "
+"आपको इंटरनेट या मोबाइल डिवाइस पर डेटा प्लान की ज़रूरत होगी, लेकिन उसके बाद "
+"ऐप इस्तेमाल करने के लिए इंटरनेट या डेटा ज़रूरी नहीं है। इस सेटअप में "
+"कोलिब्री में एडमिन, कोच और शिक्षार्थी के सभी फ़ीचर होंगे।"
+
