@@ -12,6 +12,27 @@ Kolibri can serve high quality education materials from several publicly availab
   Some of the publicly available learning resources that you can use with Kolibri.
 
 
+.. rubric:: :ref:`Learners and students<learn>`
+   :class: audience-heading
+
+Whether you are using Kolibri at your school, in a training center or at home, learn how to :ref:`open <access_learner>` it on your device, what kind of :ref:`materials and activities <content_types>` can you work with, and how to submit :ref:`quizzes <quizzes>` created by your coaches or tutors.
+
+
+.. rubric:: :ref:`Coaches and teachers <coach>`
+   :class: audience-heading
+
+Read how to :ref:`monitor activity and track the progress <track_progress>` of your learners all the way to single answers to particular questions. Create and :ref:`manage different learner groups <manage_groups>`, :ref:`assign lessons <manage_lessons>`, administer :ref:`quizzes <manage_quizzes>` and view reports.
+
+
+.. rubric:: :ref:`Administrators <manage>`
+   :class: audience-heading
+
+Begin by reading how to :ref:`install <install>` and :ref:`start <access>` Kolibri server on the supported platforms, and :ref:`configure other devices <access_LAN>` in the local network to access it. Proceed on how to :ref:`import channels <manage_resources_ref>`, create and manage :ref:`users <manage_users_ref>` and :ref:`classes <manage_classes_ref>`. Configure the :ref:`settings for your facility <manage_facility_ref>`, and assign or edit :ref:`permissions <permissions>` for other users. Learn how to work with Kolibri from :ref:`the command line <command_line>`, 
+:ref:`troubleshoot network issues <network>`, and ask for support on our :ref:`Community Forums <contact>`.
+
+Happy learning with Kolibri!
+
+
 .. toctree::
    :hidden:
 
@@ -24,25 +45,3 @@ Kolibri can serve high quality education materials from several publicly availab
    faq
    glossary
    contact
-
-
-
-:ref:`Learners and students<learn>`
-***********************************
-
-Whether you are using Kolibri at your school, in a training center or at home, learn how to :ref:`open <access_learner>` it on your device, what kind of :ref:`materials and activities <content_types>` can you work with, and how to submit :ref:`quizzes <quizzes>` created by your coaches or tutors.
-
-
-:ref:`Coaches and teachers <coach>`
-***********************************
-
-Read how to :ref:`monitor activity and track the progress <track_progress>` of your learners all the way to single answers to particular questions. Create and :ref:`manage different learner groups <manage_groups>`, :ref:`assign lessons <manage_lessons>`, administer :ref:`quizzes <manage_quizzes>` and view reports.
-
-
-:ref:`Administrators <manage>`
-******************************
-
-Begin by reading how to :ref:`install <install>` and :ref:`start <access>` Kolibri server on the supported platforms, and :ref:`configure other devices <access_LAN>` in the local network to access it. Proceed on how to :ref:`import channels <manage_resources_ref>`, create and manage :ref:`users <manage_users_ref>` and :ref:`classes <manage_classes_ref>`. Configure the :ref:`settings for your facility <manage_facility_ref>`, and assign or edit :ref:`permissions <permissions>` for other users. Learn how to work with Kolibri from :ref:`the command line <command_line>`, 
-:ref:`troubleshoot network issues <network>`, and ask for support on our :ref:`Community Forums <contact>`.
-
-Happy learning with Kolibri!
