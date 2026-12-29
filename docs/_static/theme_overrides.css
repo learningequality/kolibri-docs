@@ -325,3 +325,9 @@ html[lang=ar] article ol.arabic { list-style-type: arabic-indic; }
   color: var(--color-foreground-secondary);
   font-size: var(--font-size--small);
 }
+
+/* Headings on the front page that are not sections, so the PDF keeps them in place */
+p.rubric.audience-heading {
+  font-size: 1.5rem;
+  margin-top: 1.75rem;
+}
