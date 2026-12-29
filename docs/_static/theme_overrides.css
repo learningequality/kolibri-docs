@@ -317,3 +317,11 @@ html[lang=ar] .related-pages a.prev-page svg { transform: none; }
 
 /* Numbered lists use Arabic-Indic digits */
 html[lang=ar] article ol.arabic { list-style-type: arabic-indic; }
+/* Notice on translations that a native speaker has not reviewed yet */
+.review-notice {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--color-background-border);
+  color: var(--color-foreground-secondary);
+  font-size: var(--font-size--small);
+}

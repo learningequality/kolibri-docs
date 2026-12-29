@@ -1,0 +1,136 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) 2023, Learning Equality
+# This file is distributed under the same license as the Kolibri package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2023.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: Kolibri 0.20\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-23 13:56-0800\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language: hi\n"
+"Language-Team: hi <LL@li.org>\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: Babel 2.12.1\n"
+
+#: ../../contact.rst:4
+msgid "Get in touch"
+msgstr "संपर्क करें"
+
+#: ../../contact.rst:10
+msgid "Getting support from Learning Equality and our community"
+msgstr "Learning Equality और हमारे समुदाय से मदद पाना"
+
+#: ../../contact.rst:12
+msgid ""
+"Due to the open-source nature of our work, we encourage that all "
+"inquiries, inputs, contributions and feedback are openly shared in our "
+"`Community Forums <https://community.learningequality.org/>`_, so that "
+"any user with similar questions to yours can benefit from the answer, and"
+" have a centralized place to search for it. *Please consider supporting "
+"others whenever you can. Your goals are likely overlapping with other "
+"users of Kolibri, so you may consider yourself as part of a community of "
+"like-minded practitioners!*"
+msgstr ""
+"हमारा काम ओपन-सोर्स है, इसलिए हमारा सुझाव है कि सभी सवाल, राय, योगदान और "
+"प्रतिक्रियाएँ हमारे `सामुदायिक फ़ोरम्स "
+"<https://community.learningequality.org/>`_ पर खुले तौर पर साझा की जाएँ। "
+"इससे आपके जैसे सवाल वाले दूसरे उपयोगकर्ता भी जवाब का लाभ उठा सकते हैं और उसे"
+" एक ही जगह खोज सकते हैं। *जब भी हो सके, दूसरों की मदद करने पर भी विचार करें।"
+" आपके लक्ष्य शायद कोलिब्री के दूसरे उपयोगकर्ताओं से मिलते-जुलते हैं, इसलिए "
+"आप ख़ुद को एक जैसी सोच वाले लोगों के समुदाय का हिस्सा मान सकते हैं!*"
+
+#: ../../contact.rst:14
+msgid ""
+"The first thing you need to do is register on the forum. Once registered,"
+" please read the the first two pinned topics (*Welcome to LE’s Support "
+"Community* and *How do I post to this forum?* )"
+msgstr ""
+"सबसे पहले आपको फ़ोरम पर रजिस्टर करना होगा। रजिस्टर करने के बाद, कृपया सबसे "
+"ऊपर पिन किए गए पहले दो विषय पढ़ें (*Welcome to LE’s Support Community* और "
+"*How do I post to this forum?* )"
+
+#: ../../contact.rst:16
+msgid ""
+"You can add a new topic with the :guilabel:`+ New Topic` button on the "
+"right. Make sure to select the appropriate category in the **Create a New"
+" Topic** window to facilitate the triage and response processes."
+msgstr ""
+"आप दाईं ओर दिए गए :guilabel:`+ New Topic` बटन से नया विषय जोड़ सकते हैं। "
+"**Create a New Topic** विंडो में सही श्रेणी ज़रूर चुनें, ताकि आपके सवाल को "
+"छाँटना और उसका जवाब देना आसान हो।"
+
+#: ../../contact.rst:-1
+msgid "add new topic on community forums"
+msgstr "सामुदायिक फ़ोरम्स पर नया विषय जोड़ें"
+
+#: ../../contact.rst:23
+msgid "Feedback"
+msgstr "प्रतिक्रिया"
+
+#: ../../contact.rst:26
+msgid "New ideas"
+msgstr "नए विचार"
+
+#: ../../contact.rst:28
+msgid ""
+"Until we can present a proper feedback platform, we encourage you to post"
+" any new ideas to the `Community Forums "
+"<https://community.learningequality.org/>`_."
+msgstr ""
+"जब तक हम प्रतिक्रिया देने के लिए कोई उचित प्लेटफ़ॉर्म नहीं बना लेते, तब तक "
+"हमारा सुझाव है कि आप कोई भी नया विचार `सामुदायिक फ़ोरम्स "
+"<https://community.learningequality.org/>`_ पर पोस्ट करें।"
+
+#: ../../contact.rst:33
+msgid "Technical issues"
+msgstr "तकनीकी समस्याएँ"
+
+#: ../../contact.rst:35
+msgid ""
+"Try reading the :ref:`Troubleshooting <support>` section of this guide "
+"first."
+msgstr "पहले इस गाइड का :ref:`समस्या निवारण <support>` वाला भाग पढ़कर देखें।"
+
+#: ../../contact.rst:38
+msgid ""
+"In order to report  a technical issue, you can either use the *Support* "
+"category in our forum, or open up an issue report in our public software "
+"repository, following the guidelines:"
+msgstr ""
+"किसी तकनीकी समस्या की सूचना देने के लिए, आप हमारे फ़ोरम की *Support* श्रेणी "
+"इस्तेमाल कर सकते हैं, या दिशानिर्देशों का पालन करते हुए हमारी सार्वजनिक "
+"सॉफ़्टवेयर रिपॉज़िटरी में इश्यू रिपोर्ट दर्ज कर सकते हैं:"
+
+#: ../../contact.rst:40
+msgid ""
+"`github.com/learningequality/kolibri "
+"<https://github.com/learningequality/kolibri/>`__"
+msgstr ""
+"`github.com/learningequality/kolibri "
+"<https://github.com/learningequality/kolibri/>`__"
+
+#: ../../contact.rst:44
+msgid "Contributions and development"
+msgstr "योगदान और विकास"
+
+#: ../../contact.rst:46
+msgid ""
+"Kolibri is an open-source project, and as such, contributions from the "
+"tech community are welcomed, encouraged and appreciated. If you'd like to"
+" contribute to Kolibri, please refer to our developer docs:"
+msgstr ""
+"कोलिब्री एक ओपन-सोर्स प्रोजेक्ट है, इसलिए तकनीकी समुदाय के योगदान का स्वागत "
+"है, हम उन्हें प्रोत्साहित करते हैं और उनकी सराहना करते हैं। अगर आप कोलिब्री "
+"में योगदान देना चाहते हैं, तो कृपया हमारा डेवलपर प्रलेखन देखें:"
+
+#: ../../contact.rst:48
+msgid "`kolibri-dev.readthedocs.io <http://kolibri-dev.readthedocs.io/>`__"
+msgstr "`kolibri-dev.readthedocs.io <http://kolibri-dev.readthedocs.io/>`__"
+

@@ -42,3 +42,17 @@ msgstr "Enlace permanente a esta tabla"
 
 msgid "Please activate JavaScript to enable the search functionality."
 msgstr "Activa JavaScript para poder usar la búsqueda."
+
+msgid "Published by Learning Equality"
+msgstr "Publicado por Learning Equality"
+
+#, python-format
+msgid "More information available at %s"
+msgstr "Más información en %s"
+
+#, python-format
+msgid ""
+"This user guide was translated with the help of AI and has not yet "
+"been reviewed by a native speaker. If you notice something unclear "
+"or incorrect, please let us know at %s."
+msgstr "Esta guía de usuario se ha traducido con ayuda de la inteligencia artificial y todavía no la ha revisado ningún hablante nativo. Si ves algo poco claro o incorrecto, escríbenos a %s."

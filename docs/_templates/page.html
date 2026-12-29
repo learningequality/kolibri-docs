@@ -1,0 +1,8 @@
+{% extends "!page.html" %}
+
+{% block footer %}
+  {{ super() }}
+  {% if review_notice %}
+    <p class="review-notice">{{ review_notice }}</p>
+  {% endif %}
+{% endblock footer %}
