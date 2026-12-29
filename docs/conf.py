@@ -227,16 +227,96 @@ def configure_arabic_pdf(config):
     )
 
 
+def configure_hindi_pdf(config):
+    # pdfLaTeX cannot typeset Devanagari, so use LuaLaTeX for the Hindi docs
+    config.latex_engine = "lualatex"
+    config.latex_use_xindy = False  # Read the Docs runs makeindex
+    config.latex_elements = dict(
+        config.latex_elements,
+        babel="",
+        polyglossia="",
+        fontpkg=r"""
+\usepackage[layout=sectioning]{babel}
+\babelprovide[import, main]{hindi}
+\directlua{
+  luaotfload.add_fallback("latinserif", {"Noto Serif:mode=harf;"})
+  luaotfload.add_fallback("latinsans", {"Noto Sans:mode=harf;"})
+  luaotfload.add_fallback("devamono", {"Noto Sans Devanagari:mode=harf;script=dev2;"})
+}
+\babelfont{rm}[Renderer=HarfBuzz, RawFeature={fallback=latinserif}]{Noto Serif Devanagari}
+\babelfont{sf}[Renderer=HarfBuzz, RawFeature={fallback=latinsans}]{Noto Sans Devanagari}
+\babelfont{tt}[Renderer=HarfBuzz, RawFeature={fallback=devamono}, Scale=0.85]{DejaVu Sans Mono}
+""",
+        # makeindex cannot group Devanagari entries, so the PDF has no index
+        makeindex="",
+        printindex="",
+        # url.sty sets addresses in math mode, where the Latin fallback does not apply
+        preamble=config.latex_elements["preamble"] + r"\urlstyle{tt}",
+    )
+
+
+# Translations reviewed by a native speaker. All other languages show a notice
+# saying that they were translated with the help of AI: add a language here once
+# its review is done.
+reviewed_languages = ["en", "es"]
+contact_email = "i18nteam@learningequality.org"
+
+
+def add_review_notice(config):
+    """Set the notice for the HTML footer and return the one for the PDF cover."""
+    from sphinx.locale import _
+
+    language = (config.language or "en").split("_")[0]
+    if language in reviewed_languages:
+        return ""
+
+    text = str(
+        _(
+            "This user guide was translated with the help of AI and has not yet "
+            "been reviewed by a native speaker. If you notice something unclear "
+            "or incorrect, please let us know at %s."
+        )
+    )
+    link = '<a href="mailto:{0}">{0}</a>'.format(contact_email)
+    config.html_context = dict(config.html_context, review_notice=text % link)
+    return text % (r"\textup{\href{mailto:%s}{%s}}" % (contact_email, contact_email))
+
+
+def translate_pdf_cover(config):
+    # Cover page and PDF properties, translated in each language's sphinx.po
+    from sphinx.locale import _
+
+    title = str(_("Kolibri User Guide"))
+    publisher = str(_("Published by Learning Equality"))
+    link = r"\textup{\href{https://learningequality.org}{learningequality.org}}"
+    more_info = str(_("More information available at %s")) % link
+
+    cover = config.latex_elements["maketitle"]
+    cover = cover.replace("@TITLE@", title)
+    cover = cover.replace("@PUBLISHER@", publisher)
+    cover = cover.replace("@MORE_INFO@", more_info)
+    cover = cover.replace("@REVIEW_NOTICE@", add_review_notice(config))
+    config.latex_elements = dict(config.latex_elements, maketitle=cover)
+    config.latex_documents = [
+        (start, target, title, publisher) + tuple(rest)
+        for start, target, _title, _author, *rest in config.latex_documents
+    ]
+
+
 def translate_html_title(app, config):
     from sphinx.locale import _
 
     config.html_title = str(_("Kolibri User Guide"))
+    if config.language == "hi":
+        configure_hindi_pdf(config)
+        config.html_last_updated_fmt = "%-d %B %Y"
     if config.language == "ar":
         configure_arabic_pdf(config)
         today = datetime.now()
         digits = str.maketrans("0123456789", "٠١٢٣٤٥٦٧٨٩")
         day, year = str(today.day).translate(digits), str(today.year).translate(digits)
         config.html_last_updated_fmt = day + " %b " + year
+    translate_pdf_cover(config)
 
 
 def setup(app):
@@ -367,14 +447,17 @@ latex_elements = {
             \end{figure}
 
             \vspace{0mm}
-            \textbf{\Huge {Kolibri User Guide}}
+            \textbf{\Huge {@TITLE@}}
 
             \vspace{0mm}
-            \small Published by Learning Equality
+            \small @PUBLISHER@
 
             %% \vfill adds at the bottom
             \vfill
-            \small \textit{More information available at }{\href{https://learningequality.org}{learningequality.org}}
+            \small \textit{@MORE_INFO@}
+
+            \medskip
+            {\footnotesize @REVIEW_NOTICE@\par}
         \end{titlepage}
 
         \clearpage

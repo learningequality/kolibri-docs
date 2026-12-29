@@ -2,6 +2,9 @@ version: 2
 formats: all
 build:
   os: ubuntu-22.04
+  apt_packages:
+    # Fonts for the Hindi PDF
+    - fonts-noto-core
   tools:
     python: "3.11"
 sphinx:

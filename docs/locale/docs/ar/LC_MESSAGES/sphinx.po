@@ -41,3 +41,17 @@ msgstr "رابط دائم لهذا الجدول"
 
 msgid "Please activate JavaScript to enable the search functionality."
 msgstr "يُرجى تفعيل JavaScript لاستخدام البحث."
+
+msgid "Published by Learning Equality"
+msgstr "من إصدار Learning Equality"
+
+#, python-format
+msgid "More information available at %s"
+msgstr "لمزيد من المعلومات: %s"
+
+#, python-format
+msgid ""
+"This user guide was translated with the help of AI and has not yet "
+"been reviewed by a native speaker. If you notice something unclear "
+"or incorrect, please let us know at %s."
+msgstr "تُرجم دليل المستخدم هذا بمساعدة الذكاء الاصطناعي، ولم يراجعه بعد متحدث أصلي باللغة. إذا لاحظت أي شيء غير واضح أو غير صحيح، فيرجى إبلاغنا على %s."

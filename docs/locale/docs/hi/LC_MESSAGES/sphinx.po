@@ -42,3 +42,17 @@ msgstr "इस तालिका का स्थायी लिंक"
 
 msgid "Please activate JavaScript to enable the search functionality."
 msgstr "खोज सुविधा चालू करने के लिए कृपया JavaScript सक्रिय करें।"
+
+msgid "Published by Learning Equality"
+msgstr "Learning Equality द्वारा प्रकाशित"
+
+#, python-format
+msgid "More information available at %s"
+msgstr "अधिक जानकारी %s पर उपलब्ध है"
+
+#, python-format
+msgid ""
+"This user guide was translated with the help of AI and has not yet "
+"been reviewed by a native speaker. If you notice something unclear "
+"or incorrect, please let us know at %s."
+msgstr "इस उपयोगकर्ता गाइड का अनुवाद AI की मदद से किया गया है और किसी मूल भाषी ने अभी तक इसकी समीक्षा नहीं की है। अगर आपको कुछ अस्पष्ट या गलत लगे, तो कृपया हमें %s पर बताएँ।"
