@@ -49,7 +49,7 @@ For the import to be successful, you must have a CSV file with properly formatte
 #. Wait for the file to be ready and click the :guilabel:`DOWNLOAD` button to save the CSV file which contains all users and classes you already have in the facility.
 #. Open the CSV file with an external spreadsheet program and make the required changes.
 #. Export the edited records as *a new CSV file* from the spreadsheet program.
-#. Click the :guilabel:`IMPORT` button and select that CSV file exported from the spreadsheet  to import and update users and classes.
+#. Click the :guilabel:`IMPORT` button and select that CSV file exported from the spreadsheet to import and update users and classes.
 
 .. tip:: You can also use this :download:`CSV file template </data/users_example.csv>` to get familiar with the required format. 
 
@@ -80,7 +80,7 @@ The first row must be a header row, and contain the columns:
 
 * **User type** (``USER_TYPE``) - Required
   
-  Use one of theses values:
+  Use one of these values:
 
   * ``ADMIN``
   * ``FACILITY_COACH``
@@ -97,7 +97,7 @@ The first row must be a header row, and contain the columns:
 
 * **Gender** (``GENDER``) - Optional
 
-  Use one of theses values:
+  Use one of these values:
 
   * ``MALE``
   * ``FEMALE``

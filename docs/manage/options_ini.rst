@@ -5,7 +5,7 @@ Customize Kolibri settings with the ``options.ini`` file
 
 Installing Kolibri generates a default ``options.ini`` file with all the sections and values commented out with the ``#`` character at the beginning of the line. To see the ``options.ini`` file, open the Kolibri :ref:`Home <home>` folder. 
 
-.. warning:: Some of the values in the  ``options.ini`` file, especially in the sections ``[Cache]``, ``[Database]``, and ``[Server]`` can have serious effects on the performance of your Kolibri server. **Do not edit them if you are not sure how they work!** 
+.. warning:: Some of the values in the ``options.ini`` file, especially in the sections ``[Cache]``, ``[Database]``, and ``[Server]`` can have serious effects on the performance of your Kolibri server. **Do not edit them if you are not sure how they work!** 
    
 .. _port:
 
@@ -148,7 +148,7 @@ Kolibri currently supports the following locales:
 +---------------------------+-----------------+
 | Portuguese (Brazil)       | ``pt-br``       | 
 +---------------------------+-----------------+
-| Portuguese (Mozmbique)    | ``pt-mz``       | 
+| Portuguese (Mozambique)   | ``pt-mz``       | 
 +---------------------------+-----------------+
 | Punjabi                   | ``pa``          | 
 +---------------------------+-----------------+

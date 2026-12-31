@@ -22,7 +22,7 @@ On my own
 To do the initial setup of Kolibri for use at home, follow these steps.
 
 
-#. **Select the On my own** setup option.
+#. Select the **On my own** setup option.
    
    .. figure:: /img/on-my-own.png
       :alt:  
@@ -81,7 +81,7 @@ Group learning
    .. figure:: /img/select-device-type-full.png
       :alt:  
 
-      Select the how do you want to set up your device.
+      Select how you want to set up your device.
    
 Full device
 ***********
@@ -101,7 +101,7 @@ Create a new learning facility
 
       Select what type of learning environment is your learning facility and give it a name.
 
-#. Enable **Guest access**. 
+#. **Guest access**. Answer **Yes** or **No** to the question *Enable users to explore Kolibri without an account?*
 
    .. figure:: /img/guest-access.png
      :alt: Step 2 of 5. 
@@ -133,7 +133,7 @@ Create a new learning facility
      Review the super admin responsibilities regarding the data usage and privacy.
 
 
-#. **Create super admin account**. This admin user will be a **super admin**, able to manage not only the content, but also all users and  permissions in this facility.
+#. **Create super admin account**. This admin user will be a **super admin**, able to manage not only the content, but also all users and permissions in this facility.
 
    .. warning::
      **Make sure to save these super admin credentials in a safe place!** 
@@ -178,7 +178,7 @@ If you are part of a wider learning environment, where several learning faciliti
      Select the device from which to import the facility.
 
 
-   .. note:: If you do not see the address of the device listed, but you know the IP address, you can add it manually. Click the *Add new address* link, and fill in the required information.
+   .. note:: If you do not see the address of the device listed, but you know the IP address, you can add it manually. Click the *Add new device* link, and fill in the required information.
 
    .. warning:: **Firewalls** may impede your ability to see other devices in your local network or add them as source. If you are unable to see other devices, make sure to:
 
@@ -276,7 +276,7 @@ Once you finish the initial setup, you will see the :ref:`library` page, where y
 Import one or more accounts from an existing facility
 """""""""""""""""""""""""""""""""""""""""""""""""""""
 
-#. Select the **Import one or more user accounts from an existing facility** option in the **Select a facility setup for this learn-only device** step. 
+#. Select the **Import one or more existing user accounts from an existing facility** option in the **Select a facility setup for this learn-only device** step. 
 
 #. Any device that has Kolibri running in the local network should appear in the **Select device** window. 
 
@@ -296,4 +296,4 @@ Import one or more accounts from an existing facility
 
 #. Wait for the learner data to load on your device. It may take some time, so please be patient. When you see the confirmation that the process is completed, you can choose to create another learner account on the same device. Otherwise, click the :guilabel:`Finish` button.
    
-Once you finish the initial setup, you will see the :ref:`learn_home` page with the classes you have been enrolled in the main facility, and their respective assignements. If the account you just imported to your learn-only device was not enrolled in any classes on the main facility, you will see the :ref:`library` page, where you can navigate the libraries of other Kolibris in the local network, and even download some resources from them to keep in the library of your own device.
+Once you finish the initial setup, you will see the :ref:`learn_home` page with the classes you have been enrolled in the main facility, and their respective assignments. If the account you just imported to your learn-only device was not enrolled in any classes on the main facility, you will see the :ref:`library` page, where you can navigate the libraries of other Kolibris in the local network, and even download some resources from them to keep in the library of your own device.

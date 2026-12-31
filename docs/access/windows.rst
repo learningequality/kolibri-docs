@@ -3,7 +3,7 @@
 Windows
 #######
 
-To start **Kolibri** on Windows, double-click the Kolibri desktop shortcut, or select **Kolibri** from the Start menu. You will see the notification message *Kolibri is starting... Please wait.*.
+To start **Kolibri** on Windows, double-click the Kolibri desktop shortcut, or select **Kolibri** from the Start menu. You will see the notification message *Kolibri is starting... Please wait.*
 
 When you see the notification *Kolibri is ready* with the message *Kolibri is running*, Kolibri opens in its own app window. If something goes wrong, you will see the notification *Kolibri is experiencing an error* with the location of the logs.
 

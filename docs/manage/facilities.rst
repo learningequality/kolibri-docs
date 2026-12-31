@@ -24,9 +24,9 @@ If you are part of a wider learning environment (for example when several learni
 
 To import a facility on your device, follow these steps.
 
-#. Click the :guilabel:`Import facility` button. 
+#. Click the :guilabel:`Add facility` button and select the **Import facility** option.
 
-#. Any device that has Kolibri running in the local network should appear in the **Select network address** window.
+#. Any device that has Kolibri running in the local network should appear in the **Select device** window.
 
    Select the device and click the :guilabel:`Continue` button.
 
@@ -35,7 +35,7 @@ To import a facility on your device, follow these steps.
 
 	 Select the network address of the device from which you want to import a facility.
 
-	 .. note:: If you do not see the address of the device listed, but you know the IP address, you can add it manually. Click the *Add new address* link, and fill in the required information.
+	 .. note:: If you do not see the address of the device listed, but you know the IP address, you can add it manually. Click the *Add new device* link, and fill in the required information.
 
 	 .. .. figure:: /img/import-facility-add-device.png
 	   :alt: Add the network address of the device manually.
@@ -82,10 +82,10 @@ You can use the **Sync facility** feature for a variety of needs in both offline
 To sync all facility data with a device from which you previously imported it from, follow these steps.
 
 #. Click the :guilabel:`SYNC` button for the desired facility.
-#. Any device that has Kolibri running in the local network should appear in the **Select network address** window. Select the network address of the device you want to sync with. 
+#. Any device that has Kolibri running in the local network should appear in the **Select device** window. Select the device you want to sync with. 
 #. Syncing process will start immediately and you will see the task progress bar in the **Facilities** page. When the sync process is completed you can open the task manager and review the size of the sent and received data.
    
-.. warning:: **Firewals** may impede your ability to see other devices in your local network, or add them as source. If you are unable to see other devices, make sure to:
+.. warning:: **Firewalls** may impede your ability to see other devices in your local network, or add them as source. If you are unable to see other devices, make sure to:
 
 	* disable the firewalls on all the devices that you need to sync
 	* restart Kolibri for broadcast to take effect		
@@ -114,4 +114,4 @@ To remove a facility from the device, follow these steps.
    .. figure:: /img/remove-facility.png
      :alt: 
 
-.. warning:: When you remove a facility you will loose all its data. However,  if you have previously synced it to another device or to the Kolibri Data Portal, you should be able to recover the removed facility data.
+.. warning:: When you remove a facility you will lose all its data. However, if you have previously synced it to another device or to the Kolibri Data Portal, you should be able to recover the removed facility data.

@@ -8,7 +8,7 @@ You can assign additional permissions to Kolibri users which will provide them a
 .. figure:: ../img/manage-permissions.png
   :alt: Open the Device page and navigate to Permissions tab to see permissions for every user  
 
-.. tip:: Use filters to find users more efficiently, you can filter users by current **Permissions**, **User type** or  **Facility**.
+.. tip:: Use filters to find users more efficiently, you can filter users by current **Permissions**, **User type** or **Facility**.
 
 
 Permission to manage channels and resources

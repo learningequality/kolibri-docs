@@ -11,7 +11,7 @@ Kolibri is `free and open-source <https://www.fsf.org/about/what-is-free-softwar
 Do I need the internet to run Kolibri?
 --------------------------------------
 
-**No!** You can bring or send a storage device (USB or HDD unit) with Kolibri installer and channels downloaded somewhere with available internet connection, and install everything on an completely offline device.
+**No!** You can bring or send a storage device (USB or HDD unit) with Kolibri installer and channels downloaded somewhere with available internet connection, and install everything on a completely offline device.
 
 In a nutshell, Kolibri can run independently of internet availability, but you need to procure the installer and channels from somewhere for the initial installation and for subsequent upgrades.
 
@@ -27,7 +27,7 @@ One possibility is to have Kolibri installed in one location with internet conne
 How do I get help if something isn't working?
 ---------------------------------------------
 
-Please refer to the :ref:`Troubleshoot and Support <support>` section of this guide.
+Please refer to the :ref:`Troubleshooting <support>` section of this guide.
 
 
 What languages is Kolibri available in?
@@ -108,7 +108,7 @@ Both Kolibri and `Kolibri Studio <https://studio.learningequality.org/>`_ are tr
 What are some typical implementation scenarios?
 -----------------------------------------------
 
-There is no typical implementation setting. However, we can share with you what we’ve learned from our community of KA Lite and Kolibri users. Some example implementation settings are provided below based on the presence of a coach and whether the settings allows for formal, non-formal, and informal learning.
+There is no typical implementation setting. However, we can share with you what we’ve learned from our community of KA Lite and Kolibri users. Some example implementation settings are provided below based on the presence of a coach and whether the setting allows for formal, non-formal, and informal learning.
 
 +---------------------------+-----------------------------------+--------------------------------------------------------------------------------+
 |                           | Coach                             | No Coach                                                                       |
@@ -129,16 +129,16 @@ What are some possible hardware configurations?
 To implement Kolibri for multiple users you will need:
 
 #. **Server device**: a computer that is running the Kolibri software (e.g. a desktop computer, laptop, or Raspberry Pi).
-#. One or more **client devices** that have web browsers (laptops, tablets, desktop computers, etc)
+#. One or more **client devices** that have web browsers (laptops, tablets, desktop computers, etc.)
 
 .. note::
-  For a single-device implementation (1) and (2) can be the same computer, with the browser connecting to the locally running Kolibri server. To make the software accessible to multiple client devices, you will need to put them on the same local network as the Kolibri server device (1), e.g. through a WIFI access point.
+  For a single-device implementation (1) and (2) can be the same computer, with the browser connecting to the locally running Kolibri server. To make the software accessible to multiple client devices, you will need to put them on the same local network as the Kolibri server device (1), e.g. through a Wi-Fi access point.
 
 To read more details, see the full `Kolibri Hardware Guide <https://learningequality.org/r/hardware-guide>`_ and examples of `Hardware Configurations for Kolibri <https://learningequality.org/r/hardware>`_ (PDF documents).
 
 
-How can I aligned resources to local curricula?
------------------------------------------------
+How can I align resources to local curricula?
+---------------------------------------------
 
 Use `Kolibri Studio <https://studio.learningequality.org/>`_ curriculum tool to curate channels aligned to your local requirements. Once you finish creating the channels on Studio, you can import them on all your Kolibri implementations for use in learning environments.
 
@@ -148,7 +148,7 @@ Who maintains Kolibri?
 
 Kolibri is created, maintained, and operated by `Learning Equality <https://learningequality.org/>`_.
 
-To stay up-to-date on all our activities, follow our `blog <https://blog.learningequality.org/>`_, `Twitter <https://twitter.com/LearnEQ/>`_, and `Facebook <https://www.facebook.com/learningequality>`_!
+To stay up-to-date on all our activities, follow our `blog <https://blog.learningequality.org/>`_, `YouTube <https://www.youtube.com/@learningequality>`_, `Instagram <https://www.instagram.com/learningequality>`_, `LinkedIn <https://www.linkedin.com/company/foundation-for-learning-equality>`_, and `Facebook <https://www.facebook.com/learningequality>`_!
 
 
 How are Kolibri implementations operated?

@@ -89,7 +89,7 @@ If the computer where Kolibri is running has an Internet connection with the suf
    .. warning:: This could take some time for big channels. Please be patient, as Kolibri needs to retrieve a lot of information to display.
 
 
-#. In the following page you will see all the details for the selected channel: description, version, total size and number of learning resources, with the information weather you have some of the resources from that channel already imported on the local device.
+#. In the following page you will see all the details for the selected channel: description, version, total size and number of learning resources, with the information whether you have some of the resources from that channel already imported on the local device.
 
    .. figure:: /img/select-content.png
      :alt: 
@@ -107,7 +107,7 @@ If the computer where Kolibri is running has an Internet connection with the suf
 Import entire channels
 """"""""""""""""""""""
 
-To import entire channels instead of a selected resources, follow these steps.
+To import entire channels instead of selected resources, follow these steps.
 
 #. Click the **Select entire channels instead** link above the list of public channels in Kolibri.
 #. Use the checkboxes to select the channels you want to import in full. As you keep selecting, you will see the total number and size of *channels selected* at the bottom of the page.
@@ -150,11 +150,11 @@ Import channel collection
 Channel collection is a package of multiple Studio channels all associated with its unique **collection token**. You can use a collection token to import multiple channels at once in Kolibri, instead of importing channels with their individual tokens. To import channel collection, follow these steps.
 
 #. Click the **Select entire channels instead** link above the list of public channels in Kolibri.
-#. Enter the **collection token** received from the colection curator on Kolibri Studio.
+#. Enter the **collection token** received from the collection curator on Kolibri Studio.
 #. Click :guilabel:`CONTINUE` to unlock the collection, or :guilabel:`CANCEL` to exit.
 #. Proceed to select and import channels.
 
-   .. note:: Once import has finished, you will not see the *collection*, but just the channels it unclocked, listed among the others imported on the device.
+   .. note:: Once import has finished, you will not see the *collection*, but just the channels it unlocked, listed among the others imported on the device.
 
 
 
@@ -177,7 +177,7 @@ You can also import resources from a different device running Kolibri in your sa
 Follow these steps to import from a local network.
 
 #. Choose option *Local network or internet*, and click :guilabel:`CONTINUE`.
-#. Click *Add new address* link to add a new network address.
+#. Click the *Add new device* link to add a new device.
 #. Input the full network address, and assign a name for this network. Don't forget to add the correct port if different from the default one ``8080``. You can use either the IP address or the domain name.
   
    .. figure:: /img/new-network-address.png
@@ -200,7 +200,7 @@ Follow these steps to import from a local network.
   * This feature was introduced in Kolibri version 0.11, and all the server devices to be used for this type of resources import **must have the Kolibri version 0.11 or later** running.
 
 
-.. tip:: If want to :ref:`allow peer import of your private channels <allow_peer_import>`, which means that those channels will be visible and available for import on other peer devices in the same network, make sure to enable that option in the **Device > Settings**. 
+.. tip:: If you want to :ref:`allow peer import of your private channels <allow_peer_import>`, which means that those channels will be visible and available for import on other peer devices in the same network, make sure to enable that option in the **Device > Settings**. 
 
    Similarly, if you want to import private channels from a peer in your local network, make sure that the peer device has the same option enabled in the **Device > Settings**, otherwise you will not be able to see or select those channels for import.
 
@@ -274,7 +274,7 @@ To update a channel to its latest version and import new resources into Kolibri,
 Edit channel order 
 ------------------
 
-To change the order in which channels are presented to learners on the **Learn > Channels** page, follow these steps.
+To change the order in which channels are presented to learners on the **Learn > Library** page, follow these steps.
 
 
 #. Click the :guilabel:`OPTIONS` button and select the **Edit channel order** option.
@@ -285,7 +285,7 @@ To change the order in which channels are presented to learners on the **Learn >
 
    You will see a confirmation notification at the bottom every time you change the order of the channels.
 
-3. Close the *Edit channel order* to return to **Device > Channels**, and review their order on the **Learn > Channels** page.
+3. Close the *Edit channel order* to return to **Device > Channels**, and review their order on the **Learn > Library** page.
 
 
 .. _export:
@@ -293,7 +293,7 @@ To change the order in which channels are presented to learners on the **Learn >
 Export from Kolibri to local drive
 ----------------------------------
 
-If you have imported resources on one Kolibri device, and want to make it available on another computer where Kolibri is installed, you can export it either in full, or make a selection of the resources to be exported
+If you have imported resources on one Kolibri device, and want to make them available on another computer where Kolibri is installed, you can export them either in full, or make a selection of the resources to be exported.
 
 .. note::
   You must have an external drive (SD card, USB stick or hard disk) attached to your device.

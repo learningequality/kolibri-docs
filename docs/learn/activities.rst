@@ -19,7 +19,6 @@ When you start doing an exercise, viewing a video, or reading a document, it wil
 
 .. figure:: /img/progress-icons.png
 	:alt: Progress status for each learning material will be indicated together with their title.
-		:align: left
 
 	Progress indicator icons for learning resources.
 
@@ -75,7 +74,7 @@ Total points will also be visible on your :ref:`profile <profile>` page: access 
 |watchSolid| Video and |listenShaded| audio player options
 ----------------------------------------------------------
 
-To play videos and listen to audio files in Kolibri you have several available control buttons at the bottom of the player screen. Move the cursor or tap on the player screen to make appear the control buttons while playing.
+To play videos and listen to audio files in Kolibri you have several available control buttons at the bottom of the player screen. Move the cursor or tap on the player screen to make the control buttons appear while playing.
 
 .. figure:: /img/video.png
 	:alt: 
@@ -247,7 +246,7 @@ To take a quiz, follow these steps.
 
 #. Each time you fill in the answer field, or select one of the available options, the question will be marked with a filled |unpublishedResource| dot in the list. The questions that you did not answer yet are marked with an empty |unpublishedChange| circle.
 #. At the top of the quiz you can see the **Time spent** on it. On a larger screen you can also see at the bottom how many questions you answered.
-#. You can review and correct your answers to all questions as many times you need before submitting.
+#. You can review and correct your answers to all questions as many times as you need before submitting.
 #. Click the |close| close button in the upper left corner if you want to pause the quiz and come back later.
 #. Click the :guilabel:`SUBMIT QUIZ` button when you want to submit it for grading. If some of the questions are not answered, a window tells you how many, and reminds you that you cannot change your answers after you submit. Click :guilabel:`SUBMIT QUIZ` again to confirm.
 

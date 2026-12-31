@@ -33,7 +33,7 @@ On the |dashboard| **Class Home** tab you can see the overview of the class acti
 To view the currently connected learner devices and check how recently they have synced with the classroom server, follow these steps
 
 #. Click the *View learner devices* link next to the number of learners.
-#. Review which learner devices are connected to the central Kolibri server, and when did they last synced the progress activity.
+#. Review which learner devices are connected to the central Kolibri server, and when they last synced the progress activity.
 
    .. .. figure:: /img/view-learners.png
      :alt:
@@ -96,7 +96,7 @@ You can review the progress of learners on the assigned lessons in the |lesson| 
 
 * Progress bar will indicate how many learners have |inProgress| started and |mastered| completed the lesson, and if they |helpNeeded| need help with some of the resources in it.
 * You can click on the progress bar to open the complete lesson data.
-* Click :guilabel:`VIEW ALL` to access the full list of notification about lessons (only the 3 most recent are displayed in the block).
+* Click :guilabel:`VIEW ALL` to access the full list of notifications about lessons (only the 3 most recent are displayed in the block).
 
 
 Class activity
@@ -105,7 +105,7 @@ Class activity
 As learners interact with lessons and quizzes, you can track their progress in the **Class activity** block. 
 
 * When learners start or complete lessons, you will see one notification displaying the title of the lesson they |inProgress| started or |mastered| completed, and another displaying the title of the specific resource in the lesson they interacted with. In case of quizzes, you will see only the quiz title notification.
-* When multiple learners are working on the same lesson or quiz, you will see a notification like *Learner1 and 3 other have started...*
+* When multiple learners are working on the same lesson or quiz, you will see a notification like *Learner1 and 3 others have started...*
 * When learners input multiple incorrect answers to a question in a lesson, the notification in the **Class activity** block will display that one or more learners |helpNeeded| need help with a specific resource.
 * You can click each notification link to review the complete progress on resource data.
 * Click :guilabel:`VIEW ALL` to access the full list of activity notifications (only the 10 most recent are displayed in the block).

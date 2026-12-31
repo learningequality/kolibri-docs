@@ -48,7 +48,7 @@ If the pictures are not right, you will see the **Wrong pictures, try again.** m
 You can see your own pictures in your |profile| **Profile** page, in the **Password** row.
 
 
-If the device you are using has more than one facility, you will have to select the facility (for example you school name) that your account is associated with, and only then input your username and password (if required). 
+If the device you are using has more than one facility, you will have to select the facility (for example your school name) that your account is associated with, and only then input your username and password (if required). 
 
 .. .. figure:: /img/login-modal-facility.png
   :alt: 

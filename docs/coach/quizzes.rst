@@ -17,9 +17,9 @@ Manage quizzes
 Create new quiz
 """""""""""""""
 
-To create a new |quiz| quiz, click the :guilabel:`NEW QUIZ` button. If there are practice quizzes available on your device, a menu opens, and you need to select **Create new quiz**. To use a ready-made quiz instead, read :ref:`how to select a practice quiz <select_practice_quiz>`.
+To create a new |quiz| quiz, click the :guilabel:`NEW QUIZ` button. If there are practice quizzes available on your device, a menu opens: select **Create new quiz** to build a quiz yourself, or **Select quiz** to use a ready-made practice quiz (read :ref:`how to select a practice quiz <select_practice_quiz>`).
 
-#. Fill in the field for the quiz title in the *Create new quiz* |nbrs| page.
+#. Fill in the field for the quiz title in the *Create new quiz* page.
 #. Select the *Report visibility* to learners: either **After learner submits the quiz**, or **After coach ends the quiz**.
 #. Under the *Recipients* heading, select **Entire class**, or **Groups and individual learners**.
 
@@ -95,11 +95,11 @@ Practice quizzes are ready-made quizzes that you can import into a class, withou
 Start and end quiz
 """"""""""""""""""
 
-Newly created quizzes are by default *not started*, meaning that learners will not see them in the **Learn > Classes** view. 
+Newly created quizzes are by default *not started*, meaning that learners will not see them in the **Your classes** section on the **Learn** page. 
 
 * Click the :guilabel:`START QUIZ` button to enable learners to see the quiz and start answering the questions, and confirm by clicking :guilabel:`CONTINUE` in the window that opens. Button will change the label to indicate that the quiz is now opened for learners, and can be *ended*.
 
-* Click the :guilabel:`END QUIZ` button once the designated time had passed, and you want to stop learners from interacting with it. Confirm by clicking :guilabel:`CONTINUE` in the window that opens: all learners will be given a final score and a quiz report, and unfinished questions will be counted as incorrect.
+* Click the :guilabel:`END QUIZ` button once the designated time has passed, and you want to stop learners from interacting with it. Confirm by clicking :guilabel:`CONTINUE` in the window that opens: all learners will be given a final score and a quiz report, and unfinished questions will be counted as incorrect.
   
   .. .. figure:: /img/start-end-quiz.png
     :alt: 
@@ -141,7 +141,7 @@ To copy a quiz to a different group or another class, follow these steps.
 #. Click to open a quiz from the list in the **Quizzes** tab.
 #. Click the |optionsHorizontal| options button and select **Copy quiz** option.
 #. Select the class to which you wish to copy the quiz to and click :guilabel:`CONTINUE`.
-#. Select the entire class, groups or inidividual learners to whom you wish to assign the quiz under the *Assign quiz to* heading.
+#. Select the entire class, groups or individual learners to whom you wish to assign the quiz under the *Assign quiz to* heading.
 #. Click :guilabel:`COPY` to confirm, or :guilabel:`CANCEL` to exit without change.
 
 If the quiz is copied to another group in the same class, it will appear in the **Quizzes** tab as the *Copy of...*. Follow the steps in the next section to rename it.
@@ -176,7 +176,7 @@ In the main view of the **Quizzes** tab you can view the summary of the progress
 
 * **Average score** in the first column is calculated only from quizzes that were completed.
 * **Progress** column presents the summary of learners that |inProgress| *started* and |mastered| *completed* each quiz.
-* The **Status** column indicates whether the quiz is *opened* for learners (whether they can still answer the questions), or whether the quiz has *ended*. It also indicates whether the quiz is still visible to learners in the **Learn > Classes** view.
+* The **Status** column indicates whether the quiz is *opened* for learners (whether they can still answer the questions), or whether the quiz has *ended*. It also indicates whether the quiz is still visible to learners in the **Your classes** section on the **Learn** page.
 
 Use the **Status** and **Recipients** filters above the table to find specific quizzes.
 

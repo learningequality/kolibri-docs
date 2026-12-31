@@ -80,10 +80,10 @@ To create a new |lesson| lesson, follow these steps.
 Change lesson visibility
 """"""""""""""""""""""""
 
-A newly created lesson is by default *not visible to learners*, and they will not see it in the **Learn > Classes** view. 
+A newly created lesson is by default *not visible to learners*, and they will not see it in the **Your classes** section on the **Learn** page. 
 
 * Click the **Visible to learners** switch in the summary block to enable learners to see the lesson and interact with its resources.
-* Click the switch again to make the lesson invisible to learners once the designated time had passed.
+* Click the switch again to make the lesson invisible to learners once the designated time has passed.
 
 
 Change lesson recipients
@@ -93,7 +93,7 @@ You can change the recipients of the lesson, reassigning the lesson to a differe
 
 #. Select the desired lesson from the list in the **Lessons** tab.
 #. Click the |optionsHorizontal| options button and select **Edit details**.
-#. Select the entire class, groups or individual learners to whom you wish to assign the lesson under the *Recipients* |nbrs| heading.
+#. Select the entire class, groups or individual learners to whom you wish to assign the lesson under the *Recipients* heading.
 #. Click :guilabel:`SAVE CHANGES` to confirm, or :guilabel:`CANCEL` to exit without change.
 
 
@@ -137,9 +137,9 @@ View learner progress in lessons
 
 In the main view of the **Lessons** tab you can view the summary of the progress for all lessons created in the class. 
 
-* **Progress** column presents the summary of learners who |inProgress| *started* |nbrs| and |mastered| *completed* |nbrs| the lessons, or |helpNeeded| *need help* |nbrs| with some of the included resources.
+* **Progress** column presents the summary of learners who |inProgress| *started* and |mastered| *completed* the lessons, or |helpNeeded| *need help* with some of the included resources.
 
-* The switch in the **Visible to learners** column indicates whether the learners can access the lesson resources or not. You can change the lesson visibility from here, as well as in detail page of each lessons.
+* The switch in the **Visible to learners** column indicates whether the learners can access the lesson resources or not. You can change the lesson visibility from here, as well as in detail page of each lesson.
 
 * You can filter the lessons by **Status** (visible or not visible) and **Recipients** (entire class or groups).
   
@@ -149,8 +149,8 @@ In the main view of the **Lessons** tab you can view the summary of the progress
 To view more detailed report about the progress of learners in the class for each lesson, follow these steps. 
 
 #. Click on the lesson title to open it.
-#. In the **Resources** sub-tab, you can see the clickable list of resources, with their own *progress* |nbrs| and the *average time spent* |nbrs| values.
-#. When you click to open the single resource, you can see the progress report for each learner (|inProgress| *started*, |mastered| *completed* |nbrs| or |helpNeeded| *need help*), and the time spent on it.
+#. In the **Resources** sub-tab, you can see the clickable list of resources, with their own *progress* and the *average time spent* values.
+#. When you click to open the single resource, you can see the progress report for each learner (|inProgress| *started*, |mastered| *completed* or |helpNeeded| *need help*), and the time spent on it.
 #. If the resource is an exercise, you can access the **Difficult questions** sub-tab and review each attempt with incorrect answers.
 #. Open the **Learners** sub-tab to access the progress report for each learner. 
 

@@ -28,7 +28,7 @@ If you are having trouble connecting to Kolibri from other computers, your firew
 
 Windows systems often come with firewalls bundled and enabled, and this may interfere with running Kolibri. That said, you probably want to keep your firewall enabled for security reasons, especially if the server is connected to the public internet.
 
-You can try temporarily disable your firewall to see if it helps with connecting to Kolibri. If so, you'll want to turn the firewall back on and then create a exception rule for Kolibri to allow access.
+You can try to temporarily disable your firewall to see if it helps with connecting to Kolibri. If so, you'll want to turn the firewall back on and then create an exception rule for Kolibri to allow access.
 
 
 .. _malformed_db:
@@ -140,7 +140,7 @@ Kolibri needs read and write access to USB drives in order to import and export 
 
 * **User account does not have access**:
 
-  - you installed Kolibri in your own environment running as a non-desktop user (for instance UWSGI)
+  - you installed Kolibri in your own environment, and it runs under a different user than the desktop user (for instance uWSGI)
   - you have upgraded Kolibri on Debian from a version prior to v0.10. Follow these instructions to :ref:`change the ownership of Kolibri system service <changing-system-user>` from one user account to another
   - to grant access to USB drives to other accounts, refer to the documentation of your operating system
 
@@ -157,7 +157,7 @@ Kolibri needs read and write access to USB drives in order to import and export 
 Locate Kolibri log files
 ------------------------
 
-When you report a problem with Kolibri, we may ask you to send us Kolibri **log** files to help us find out why is it not working or crashing.
+When you report a problem with Kolibri, we may ask you to send us Kolibri **log** files to help us find out why it is not working or crashing.
 
 Open the :ref:`Home <home>` folder of the Kolibri server and locate the ``logs/`` folder. You will be able to find these two files:
 
@@ -194,7 +194,7 @@ About IP addresses
 
 .. ``0.0.0.0`` = A special IP address on the **server** (your device running Kolibri and "serving" its content to others in the local network), which actually means "all available IP addresses". It's a kind of alias. But accessing ``0.0.0.0`` from another computer doesn't make sense and doesn't work. By default, Kolibri will serve on ``0.0.0.0``, which essentially means all IP addresses that are available on the device will render Kolibri accessible.
 
-* ``127.0.0.1`` IP address, or ``localhost``, is device's own IP address. You can use it in the browser on the device where Kolibri is running to make sure it is working correctly.
+* ``127.0.0.1`` IP address, or ``localhost``, is the device's own IP address. You can use it in the browser on the device where Kolibri is running to make sure it is working correctly.
 * Aside from its own `localhost <https://en.wikipedia.org/wiki/Localhost>`_ address, a device running Kolibri also has an external IP address like ``192.*.*.*`` or ``10.*.*.*``, under which it is recognized by other devices in the same local network. That is the IP address that you need to use in the :ref:`browsers on client devices <access_LAN>` (learner tablets or computers), to connect with Kolibri server.
 * Kolibri by default runs on the port number ``8080``, but you can :ref:`change this setting <port>` to meet your particular needs.
 * So when you type the full IP address like ``http://192.168.1.1:8080`` in the browser of a client device, you are telling it to: "Connect to IP address ``192.168.1.1`` on port ``8080`` with the HTTP protocol, and display its content".
