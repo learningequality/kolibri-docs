@@ -47,7 +47,7 @@ The first option is recommended when you want to encourage the learners to alway
 
 * **Allow users to explore resources without signing in**, if you want to allow guest browsing.
 * **Learners must sign in to explore resources**, if you want to restrict guest browsing and allow learners to access Kolibri only if they sign in.
-* **Signed in learners should only see resources assigned to them in classes**, if you don't want to allow free browsing of resources available on your device. In this case learners will only see the lessons and quizzes that they have been assigned in their classes when they sign in to Kolibri, and they will not be able to open the |library| **Library** and |bookmark| **Bookmarks** tabs.
+* **Signed in learners should only see resources assigned to them in classes**, if you don't want to allow free browsing of resources available on your device. In this case learners will only have access to the lessons and quizzes that they have been assigned in their classes when they sign in to Kolibri, and they will not be able to open the |library| **Library** and |bookmark| **Bookmarks** tabs.
   
 If your device is located in a less formal learning facility setting (like a library or a community center), where you are not tracking individual learning progress, or you want to encourage self-exploration of channels and resources available on Kolibri, use the |learn| **Learn** page as the default landing page. 
 
@@ -57,7 +57,7 @@ If your device is located in a less formal learning facility setting (like a lib
 Primary storage location
 ------------------------
 
-In this section you can see the location where channels and resource databases and files are stored. You can add more storage locations, remove them, and change which one is the primary.
+This section shows the location where channels and resource databases and files are stored. You can add more storage locations, remove them, and change which one is the primary.
 
 Auto-download
 -------------
@@ -96,7 +96,7 @@ Import a user
 *************
 
 #. Click the :guilabel:`IMPORT USER` button.
-#. Select the learning facility that has the user account, and click :guilabel:`CONTINUE`. If you do not see your learning facility, click *Don’t see your learning facility?* to select a different device. It must have Kolibri version 0.15 or greater.
+#. Select the learning facility that has the user account, and click :guilabel:`CONTINUE`. If your learning facility is not listed, click *Don’t see your learning facility?* to select a different device. It must have Kolibri version 0.15 or greater.
 #. Enter the username and password of the account that you want to import, and click :guilabel:`IMPORT`.
 
    If you do not have the user credentials, you can use an admin account instead: enter the username and password of a facility admin or a super admin of the facility, select the user from the list, and click :guilabel:`IMPORT`.

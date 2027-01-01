@@ -3,7 +3,7 @@
 Customize Kolibri settings with the ``options.ini`` file
 ########################################################
 
-Installing Kolibri generates a default ``options.ini`` file with all the sections and values commented out with the ``#`` character at the beginning of the line. To see the ``options.ini`` file, open the Kolibri :ref:`Home <home>` folder. 
+Installing Kolibri generates a default ``options.ini`` file with all the sections and values commented out with the ``#`` character at the beginning of the line. To find the ``options.ini`` file, open the Kolibri :ref:`Home <home>` folder. 
 
 .. warning:: Some of the values in the ``options.ini`` file, especially in the sections ``[Cache]``, ``[Database]``, and ``[Server]`` can have serious effects on the performance of your Kolibri server. **Do not edit them if you are not sure how they work!** 
    
@@ -25,7 +25,7 @@ If you need Kolibri to start and run from a port different than the default ``80
 
 
 .. tip::
-  If after setting the desired port in the ``options.ini`` file you still see Kolibri running from a different one, you probably have the environment variable ``KOLIBRI_HTTP_PORT`` from a previous installation, which takes precedence. Check the ``.bashrc`` file on Linux, or run the ``set`` command in Windows command prompt, to verify and correct if necessary.  
+  If after setting the desired port in the ``options.ini`` file Kolibri still runs from a different one, you probably have the environment variable ``KOLIBRI_HTTP_PORT`` from a previous installation, which takes precedence. Check the ``.bashrc`` file on Linux, or run the ``set`` command in Windows command prompt, to verify and correct if necessary.  
 
 Use different port to serve content
 -----------------------------------

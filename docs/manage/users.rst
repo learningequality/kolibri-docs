@@ -29,7 +29,7 @@ To create a new user account, follow these steps.
    .. note::
      If the facility uses :ref:`picture passwords <picture_passwords>`, the side panel for a *Learner* does not have password fields: it shows the **Signing in** message, explaining that Kolibri automatically assigns a picture password after the user is created. Coaches and admins still need a password.
 
-     The picture password is not displayed after you click :guilabel:`SAVE AND CLOSE`. To see it, click the |optionsVertical| options button of the new user in the **Users** table and select **Edit details**, or :ref:`print the picture passwords of the class <print_picture_passwords>`.
+     The picture password is not displayed after you click :guilabel:`SAVE AND CLOSE`. To display it, click the |optionsVertical| options button of the new user in the **Users** table and select **Edit details**, or :ref:`print the picture passwords of the class <print_picture_passwords>`.
 
 #. Select the user type (*Admin*, *Coach* or *Learner*).
 #. Add the **Identifier**, **Birth year** and **Gender** (optional).
@@ -78,7 +78,7 @@ The **Filter** link shows the number of active filters. Click the **Clear filter
 View new users
 **************
 
-To see only the users created in the last 30 days, click the :guilabel:`OPTIONS` button and select **View new users**. Click the **Back to Users** link to return to the full list.
+To list only the users created in the last 30 days, click the :guilabel:`OPTIONS` button and select **View new users**. Click the **Back to Users** link to return to the full list.
 
 
 Edit user’s account
@@ -112,7 +112,7 @@ Enroll users in classes, assign coaches, or remove users from classes
 
 You can enroll learners in classes, assign coaches to classes, and remove users from classes, for many users at once.
 
-#. Select the users with the checkboxes in the table, or use the checkbox in the table header to select all the users of the page. Above the table you will see the number of selected users, and a **Clear selection** link.
+#. Select the users with the checkboxes in the table, or use the checkbox in the table header to select all the users of the page. Above the table, the number of selected users and a **Clear selection** link are displayed.
 #. Click one of the action buttons above the table:
 
    * :guilabel:`ENROLL IN CLASS` to enroll the users in one or more classes.
@@ -143,7 +143,7 @@ Delete users
 Users are deleted in two steps. First they are moved to the **Deleted users** page, where they stay for 30 days and can be recovered. After 30 days Kolibri deletes them permanently.
 
 #. Click the |optionsVertical| options button for the desired user and select the **Delete** option. To delete several users, select them with the checkboxes and click the |trash| **Delete selected** button above the table.
-#. Read the warning in the **Delete (number) users** window, and click :guilabel:`DELETE` to confirm, or :guilabel:`CANCEL` to exit without deleting. If admins are among the selected users, you will see how many.
+#. Read the warning in the **Delete (number) users** window, and click :guilabel:`DELETE` to confirm, or :guilabel:`CANCEL` to exit without deleting. If admins are among the selected users, the window also shows how many.
 #. A notification confirms that the users were deleted. Click **Undo** if you deleted them by mistake.
 
 Deleted users are signed out immediately, and they do not appear in classes, lessons, quizzes or groups. While they are in the trash their records are kept.
@@ -159,7 +159,7 @@ Deleted users are signed out immediately, and they do not appear in classes, les
 Recover deleted users
 *********************
 
-To see the deleted users, click the :guilabel:`OPTIONS` button and select **View deleted users**. The **Deleted users** page shows the users deleted in the last 30 days, with the date of their **Permanent deletion**. Click the **Back to Users** link to return to the list of users.
+To list the deleted users, click the :guilabel:`OPTIONS` button and select **View deleted users**. The **Deleted users** page shows the users deleted in the last 30 days, with the date of their **Permanent deletion**. Click the **Back to Users** link to return to the list of users.
 
 To recover users, follow these steps.
 

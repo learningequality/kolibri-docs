@@ -26,7 +26,7 @@ To sign in to **Kolibri** and start learning, follow these steps:
 
 	Main Kolibri sign in page.
 
-If you have used the same device before, you may see the field to directly type in your username and password (if required) on the main sign in page.
+If you have used the same device before, you may find the field to directly type in your username and password (if required) on the main sign in page.
 
 If your facility uses :ref:`picture passwords <picture_passwords>`, you can sign in by selecting your pictures:
 
@@ -37,15 +37,15 @@ If your facility uses :ref:`picture passwords <picture_passwords>`, you can sign
      :alt: The sign in page with the 12 pictures and the 3 numbered boxes for the selected pictures.
 
 
-#. Click the arrow button.
-#. In the **Is this you?** window, check your name and pictures, and click the check mark (**Yes**) to continue. Click the X (**No, go back**) if the name is not yours.
+#. Click the arrow button to sign in with the selected pictures.
+#. In the **Is this you?** window, check your name and pictures, and click the |correct| **Yes** button to continue. Click the |close| **No, go back** button if the name is not yours.
 
    .. figure:: /img/is-this-you.png
      :alt: The Is this you? window, with the name and the 3 pictures of the learner.
 
-If the pictures are not right, you will see the **Wrong pictures, try again.** message. If you forget your pictures, ask your coach: coaches can see them in the class. Use the *Sign in with username* link to go back to the username field.
+If the pictures are not right, the **Wrong pictures, try again.** message appears. If you forget your pictures, ask your coach: coaches can find them in the class. Use the *Sign in with username* link to go back to the username field.
 
-You can see your own pictures in your |profile| **Profile** page, in the **Password** row.
+Your own password pictures are in your |profile| **Profile** page, in the **Password** row.
 
 
 If the device you are using has more than one facility, you will have to select the facility (for example your school name) that your account is associated with, and only then input your username and password (if required). 
@@ -68,13 +68,13 @@ If the device you are using has more than one facility, you will have to select 
 
 .. _profile:
 
-Once you have signed in to Kolibri, you can see and edit your user data from the **Profile** option: access it from the main sidebar menu (below |learn| **Learn**), or from the user menu.
+Once you have signed in to Kolibri, you can review and edit your user data from the **Profile** option: access it from the main sidebar menu (below |learn| **Learn**), or from the user menu.
 
 .. .. figure:: /img/update-profile.png
   :alt:	 
 
 .. note::
-   If your account has been created prior to version 0.13 of Kolibri, you will see a notification that you can update your profile to provide your birth year and gender. This information is optional, and you can choose not to provide it. 
+   If your account has been created prior to version 0.13 of Kolibri, a notification tells you that you can update your profile to provide your birth year and gender. This information is optional, and you can choose not to provide it. 
 
    * Click the *Usage and privacy* link to read more information about who will have access to your personal information.
    * Click the :guilabel:`UPDATE` button if you choose to provide it.
@@ -94,7 +94,7 @@ To create your own account on a **Kolibri** facility and start learning, follow 
 
 #. Click the :guilabel:`CREATE AN ACCOUNT` button on :ref:`Kolibri sign in page <sign_in_page>`. 
 #. Type in your chosen username and password (twice).
-#. If there is more than one facility on the server device, make sure that the one where you want to create an account is visible under the *Facility* heading. If it is not, use the browser *back* button, and select the correct facility first.
+#. If there is more than one facility on the server device, make sure that the one where you want to create an account is displayed under the *Facility* heading. If it is not, use the browser *back* button, and select the correct facility first.
 
    .. figure:: /img/create-account.png
 		 :alt: 
@@ -104,7 +104,7 @@ To create your own account on a **Kolibri** facility and start learning, follow 
 #. Select your birth year and gender. This information is optional, and you can choose not to provide it.
 #. Click the :guilabel:`FINISH` button.
 
-When page reloads you will see the Learn page with Kolibri channels.
+When the page reloads, the Learn page with Kolibri channels opens.
 
 .. tip::
    Make sure to remember your username and password, or save them in a safe place!

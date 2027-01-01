@@ -43,7 +43,7 @@ Kolibri folder structure
 
 At this point you have the main server set-up and preloaded with channels. Before you proceed to copy the channels and the database to the rest of the server devices, let’s get familiar with the Kolibri folder structure.
 
-* On Windows, the main server database and all the files related to the channels are stored in the hidden folder ``C:\ProgramData\kolibri`` (if your main hard drive is ``C:``), shared by all the users of the computer. To see the ``ProgramData`` folder in File Explorer, open the **View** menu and select **Show > Hidden items**.
+* On Windows, the main server database and all the files related to the channels are stored in the hidden folder ``C:\ProgramData\kolibri`` (if your main hard drive is ``C:``), shared by all the users of the computer. To display the ``ProgramData`` folder in File Explorer, open the **View** menu and select **Show > Hidden items**.
 
 * On Linux the ``.kolibri`` folder is located inside your user home folder.
 
@@ -55,7 +55,7 @@ At this point you have the main server set-up and preloaded with channels. Befor
 
 In the rest of this tutorial, the **Kolibri home folder** is the ``kolibri`` folder in ``C:\ProgramData`` on Windows, or the ``.kolibri`` folder on Linux.
 
-The contents of the Kolibri home folder is the same for all platforms. Inside you can see the main database file ``db.sqlite3``, and the subfolder named ``content`` which contains 2 subfolders: ``databases`` with the separate database for each of the channels imported into Kolibri, and the ``storage`` folder with all the resources files.
+The contents of the Kolibri home folder is the same for all platforms. Inside there is the main database file ``db.sqlite3``, and the subfolder named ``content`` which contains 2 subfolders: ``databases`` with the separate database for each of the channels imported into Kolibri, and the ``storage`` folder with all the resources files.
 
 .. figure:: /img/db-and-content.*
     :alt:
@@ -110,7 +110,7 @@ Use the external USB drive to copy channels
 
    .. note:: On Windows you need to copy the **contents** of the ``kolibri`` folder (not the folder itself) into the ``C:\ProgramData\kolibri`` folder on the destination device. On Linux you need to copy the ``.kolibri`` folder inside the home folder of the user who installed Kolibri, or is the owner of the Kolibri system service.
 
-   .. warning:: You should see an alert message that the files or the folder already exist on the destination device: choose the option to replace (overwrite) them.
+   .. warning:: An alert message tells you that the files or the folder already exist on the destination device: choose the option to replace (overwrite) them.
 
 
 Use the cabled LAN connection to copy channels
@@ -120,14 +120,14 @@ Use the cabled LAN connection to copy channels
 
    Configure the network access on the main server, so the rest of the devices can:
 
-   * See it among their Network locations in the Windows Explorer
+   * Find it among their Network locations in the Windows Explorer
    * Open it and freely browse its shared folders (the Kolibri home folder should be shared)
 
 #. Use the Windows or File Explorer on each destination device to copy the Kolibri home folder from the main server hard drive, and paste it on the destination device hard drive.
 
    .. note:: On Windows you need to copy the **contents** of the ``kolibri`` folder (not the folder itself) into the ``C:\ProgramData\kolibri`` folder on the destination device. On Linux you need to copy the ``.kolibri`` folder inside the home folder of the user who installed Kolibri, or is the owner of the Kolibri system service.
 
-   .. warning:: You should see an alert message that the files or the folder already exist on the destination device: choose the option to replace (overwrite) them.
+   .. warning:: An alert message tells you that the files or the folder already exist on the destination device: choose the option to replace (overwrite) them.
 
 #. You should be able to access the main server from several other destination servers through the LAN, and copy the Kolibri home folder at the same time.
 
@@ -135,7 +135,7 @@ Use the cabled LAN connection to copy channels
 Restart Kolibri servers on destination devices
 **********************************************
 
-* On Windows double-click the Kolibri icon on the desktop to start Kolibri after copying channels. You will see the notification message *Kolibri is starting, please wait…*. When you see the next notification that *Kolibri is running…*, Kolibri will open in the browser with the URL ``http://127.0.0.1:8080``.
+* On Windows double-click the Kolibri icon on the desktop to start Kolibri after copying channels. The notification message *Kolibri is starting, please wait…* appears. When the next notification *Kolibri is running…* appears, Kolibri will open in the browser with the URL ``http://127.0.0.1:8080``.
 * On Linux open the Terminal and run ``kolibri start`` or ``sudo service kolibri start`` (if you installed Kolibri to run as the system service).
 
 Since the deprovision command emptied the user database on the main server, you will need to perform the :ref:`setup_initial` on each destination device to set their Facility name and the super admin account. The Facility name could be the name of the learning center or school in which the respective server will be implemented.

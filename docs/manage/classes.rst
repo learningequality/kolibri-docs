@@ -6,7 +6,7 @@ Classes
 You can view, create, copy, rename and delete classes, as well as enroll Kolibri users in them, using the |classes| **Classes** tab in your |facility| **Facility** dashboard. Default view displays the list of all classes in your facility, with the number of enrolled users for each class, and the coaches assigned.
 
 .. figure:: /img/classes.png
-  :alt: Open Facility page and navigate to Classes tab to see the list of all the classes, and access the options to manage them.
+  :alt: Open Facility page and navigate to Classes tab to display the list of all the classes, and access the options to manage them.
 
 .. note::
   If you have more than one facility on the device, you must first select a facility. Click on the name of the facility from the list to access its classes.

@@ -32,7 +32,7 @@ Glossary of Kolibri terms
 
       * **Automated syncing** enables seamless and automatic download of all the resources (assigned by coaches in lessons and quizzes) from the Kolibri server to learn-only devices associated with it, whenever they are connected to the same local network. The same process allows for all the progress data about learners' interactions with the assigned resources on learn-only devices, to be synced back to the Kolibri server, in order for coaches to oversee their progress.
 
-      Unlike a 'full device', a 'learn-only device' will have available only the features for learners. Coaches and admins can sign in but will only see the *Learn* page.
+      Unlike a 'full device', a 'learn-only device' will have available only the features for learners. Coaches and admins can sign in but will only have access to the *Learn* page.
 
     Sync
       The term **sync** is used to describe 2 similar processes in working with the Kolibri Learning Platform, but you must keep in mind their differences for the optimum usage.

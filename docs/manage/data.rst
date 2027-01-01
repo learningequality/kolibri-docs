@@ -141,7 +141,7 @@ To import users from a CSV file, follow these steps.
 
      Browse for the CSV file.
 
-#. Click the :guilabel:`CONTINUE` button to see the summary of changes that will be made.
+#. Click the :guilabel:`CONTINUE` button to display the summary of changes that will be made.
 
    .. figure:: /img/csv-import-review-summary.png
      :alt:
@@ -149,7 +149,7 @@ To import users from a CSV file, follow these steps.
      Review the changes in users and classes.
 
 #. Click the :guilabel:`IMPORT` button to finish importing.
-#. When you see the notification that the import was successful, click the :guilabel:`CLOSE` button.
+#. When the notification that the import was successful appears, click the :guilabel:`CLOSE` button.
 #. Open the **Users** or **Classes** tab to verify the changes.
 
 .. _csv_export:

@@ -35,7 +35,7 @@ To import a facility on your device, follow these steps.
 
 	 Select the network address of the device from which you want to import a facility.
 
-	 .. note:: If you do not see the address of the device listed, but you know the IP address, you can add it manually. Click the *Add new device* link, and fill in the required information.
+	 .. note:: If the address of the device is not listed, but you know the IP address, you can add it manually. Click the *Add new device* link, and fill in the required information.
 
 	 .. .. figure:: /img/import-facility-add-device.png
 	   :alt: Add the network address of the device manually.
@@ -63,7 +63,7 @@ To import a facility on your device, follow these steps.
 
      Facility is successfully imported on your device.
 
-#. When the import process is completed click the *Back to facilities* link and you will see the new facility on the list.
+#. When the import process is completed click the *Back to facilities* link and the new facility appears on the list.
 
    .. figure:: /img/new-imported-facility.png
      :alt:
@@ -83,9 +83,9 @@ To sync all facility data with a device from which you previously imported it fr
 
 #. Click the :guilabel:`SYNC` button for the desired facility.
 #. Any device that has Kolibri running in the local network should appear in the **Select device** window. Select the device you want to sync with. 
-#. Syncing process will start immediately and you will see the task progress bar in the **Facilities** page. When the sync process is completed you can open the task manager and review the size of the sent and received data.
+#. Syncing process will start immediately and the task progress bar appears in the **Facilities** page. When the sync process is completed you can open the task manager and review the size of the sent and received data.
    
-.. warning:: **Firewalls** may impede your ability to see other devices in your local network, or add them as source. If you are unable to see other devices, make sure to:
+.. warning:: **Firewalls** may prevent Kolibri from detecting other devices in your local network, or from using them as source. If the other devices are not listed, make sure to:
 
 	* disable the firewalls on all the devices that you need to sync
 	* restart Kolibri for broadcast to take effect		

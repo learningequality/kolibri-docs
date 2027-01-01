@@ -25,7 +25,7 @@ Content:
 * Kolibri app will most probably occupy more storage when set up in the :term:`On my own` mode that allows :ref:`direct import of channels and resources from Kolibri Studio <import_studio>`. Video resources will in general occupy much more storage space and take longer to import compared to exercises and resources in HTML format. 
 * Kolibri app on a :term:`Learn-only device` cannot import resources from Studio, but learners can browse and download single resources from libraries on other Kolibris in the local network. 
 
-Check the **Settings > Storage** on your Android device to see how much internal space you have available for download globally, and configure the :ref:`maximum storage space you want to set aside for Kolibri resources <storage>`. 
+Check the **Settings > Storage** on your Android device to find out how much internal space you have available for download globally, and configure the :ref:`maximum storage space you want to set aside for Kolibri resources <storage>`. 
 
 
 Install

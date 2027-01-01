@@ -20,7 +20,7 @@ Click on a class to access the progress-tracking features and create lessons, qu
 Class home
 ~~~~~~~~~~
 
-On the |dashboard| **Class Home** tab you can see the overview of the class activity and track progress of the learners on lessons and quizzes assigned to them. At the top of the page you can see the name of the class, its coaches and the number of learners.
+On the |dashboard| **Class Home** tab you can review the overview of the class activity and track progress of the learners on lessons and quizzes assigned to them. The top of the page shows the name of the class, its coaches and the number of learners.
 
 .. figure:: /img/coach-home.*
   :alt: Open the Coach page to view the list of classes
@@ -52,7 +52,7 @@ To view the currently connected learner devices and check how recently they have
 Picture passwords
 -----------------
 
-If the facility uses :ref:`picture passwords <picture_passwords>`, you will see the :guilabel:`VIEW PASSWORDS` button on the **Class Home** and **Learners** tabs.
+If the facility uses :ref:`picture passwords <picture_passwords>`, the :guilabel:`VIEW PASSWORDS` button is available on the **Class Home** and **Learners** tabs.
 
 #. Click :guilabel:`VIEW PASSWORDS` to open the **All passwords** page, with the name, username and picture password of each learner in the class. Sort the list by **Name** or **Username**.
 #. Click :guilabel:`PRINT PASSWORDS`, choose **Print with images** or **Print with text only** in the **Print passwords** window, and click :guilabel:`CONTINUE`.
@@ -67,7 +67,7 @@ If a learner forgets the pictures, check them here.
 Attendance
 ----------
 
-If the **Allow coaches to mark attendance** option is activated in the :ref:`facility settings <manage_facility_ref>`, you will see the **Attendance** block, where you can take the attendance of the class and review the most recent attendance sessions.
+If the **Allow coaches to mark attendance** option is activated in the :ref:`facility settings <manage_facility_ref>`, the **Attendance** block is available, where you can take the attendance of the class and review the most recent attendance sessions.
 
 * Click :guilabel:`MARK ATTENDANCE` to :ref:`take the attendance <mark_attendance>` of the class.
 * Each session shows its date and time, a bar with the proportion of learners present and absent, and the number of learners **Present** and **Absent** (only the 5 most recent sessions are displayed in the block).
@@ -104,8 +104,8 @@ Class activity
 
 As learners interact with lessons and quizzes, you can track their progress in the **Class activity** block. 
 
-* When learners start or complete lessons, you will see one notification displaying the title of the lesson they |inProgress| started or |mastered| completed, and another displaying the title of the specific resource in the lesson they interacted with. In case of quizzes, you will see only the quiz title notification.
-* When multiple learners are working on the same lesson or quiz, you will see a notification like *Learner1 and 3 others have started...*
+* When learners start or complete lessons, one notification displays the title of the lesson they |inProgress| started or |mastered| completed, and another displays the title of the specific resource in the lesson they interacted with. In case of quizzes, only the quiz title notification appears.
+* When multiple learners are working on the same lesson or quiz, a notification like *Learner1 and 3 others have started...* appears
 * When learners input multiple incorrect answers to a question in a lesson, the notification in the **Class activity** block will display that one or more learners |helpNeeded| need help with a specific resource.
 * You can click each notification link to review the complete progress on resource data.
 * Click :guilabel:`VIEW ALL` to access the full list of activity notifications (only the 10 most recent are displayed in the block).
@@ -132,7 +132,7 @@ However, coach can decide to include any of these resources in :ref:`lessons <ma
 Coach resources and channels that contain them are marked with the |coachContent| coach resource icon in Kolibri.
 
 .. figure:: /img/coach-resource.png
-  :alt: Indicators of the number of available coach support resources for all the channels are visible on the Kolibri Learn page, inside each channel card.
+  :alt: Indicators of the number of available coach support resources for all the channels are displayed on the Kolibri Learn page, inside each channel card.
 
   Channel with 4 support resources for coaches in Kolibri.
 
