@@ -17,7 +17,7 @@ Working with Kolibri from the command line
 .. warning:: In the commands below, angle brackets and the text between them ``<...>`` are used to denote placeholders for you to modify. Make sure to replace them with your own information.
 
 
-If you see errors in the prompt/terminal output while running the commands below, ask for help at our `Community Forums <https://community.learningequality.org/>`_, or `file an issue on GitHub <https://github.com/learningequality/kolibri/issues/new>`_.
+If errors appear in the prompt/terminal output while running the commands below, ask for help at our `Community Forums <https://community.learningequality.org/>`_, or `file an issue on GitHub <https://github.com/learningequality/kolibri/issues/new>`_.
 
 
 .. _command_line_start_stop:
@@ -201,14 +201,14 @@ This feature is also available from the Kolibri user interface in the **Facility
 Import from CSV
 ^^^^^^^^^^^^^^^
 
-Execute the *dry-run* of the command to review the report containing the number of users and classes to be created, updated or deleted, and see the list of any potential errors.
+Execute the *dry-run* of the command to review the report containing the number of users and classes to be created, updated or deleted, and the list of any potential errors.
 
 .. code-block:: bash
 
   kolibri manage bulkimportusers --dryrun my-school-users-2021.csv
 
 
-Run the command and review that the changes are visible in the **Facility** dashboard.
+Run the command and review that the changes are shown in the **Facility** dashboard.
 
 .. code-block:: bash
 
@@ -292,7 +292,7 @@ This command will create a time-stamped ``.dump`` file in the ``./kolibri/backup
 
   kolibri manage dbrestore --latest
 
-To restore the DB from a specific ``.dump`` file, use the flag ``--select`` to see all that available sorted by date, and select the one you need.
+To restore the DB from a specific ``.dump`` file, use the flag ``--select`` to list all the available ones sorted by date, and select the one you need.
 
 .. code-block:: bash
 
@@ -350,7 +350,7 @@ Change the location of ALL Kolibri files
 
 If you want to change the directory where all of Kolibri's runtime files are located, together with the imported channels, you need to change the environment variable called ``KOLIBRI_HOME`` to the path of your choice. The steps below are for Linux and macOS; on Windows, Kolibri keeps its files in the ``C:\ProgramData\kolibri`` folder.
 
-If the variable is left unset, by default, Kolibri's runtime files and channels will be placed in your user’s home folder, under the ``.kolibri`` subfolder. In the Kolibri app for Windows, the default location is the ``C:\ProgramData\kolibri`` folder, shared by all the users of the computer. The ``ProgramData`` folder is hidden: in File Explorer, open the **View** menu and select **Show > Hidden items** to see it.
+If the variable is left unset, by default, Kolibri's runtime files and channels will be placed in your user’s home folder, under the ``.kolibri`` subfolder. In the Kolibri app for Windows, the default location is the ``C:\ProgramData\kolibri`` folder, shared by all the users of the computer. The ``ProgramData`` folder is hidden: in File Explorer, open the **View** menu and select **Show > Hidden items** to display it.
 
 .. note::
   Adjusting this environment variable behaves differently than the ``movedirectory`` command above:

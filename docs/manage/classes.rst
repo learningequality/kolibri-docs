@@ -6,7 +6,7 @@ Classes
 You can view, create, copy, rename and delete classes, as well as enroll Kolibri users in them, using the |classes| **Classes** tab in your |facility| **Facility** dashboard. Default view displays the list of all classes in your facility, with the number of enrolled users for each class, and the coaches assigned.
 
 .. figure:: /img/classes.png
-  :alt: Open Facility page and navigate to Classes tab to see the the list of all the classes, and access the options to manage them.
+  :alt: Open Facility page and navigate to Classes tab to display the list of all the classes, and access the options to manage them.
 
 .. note::
   If you have more than one facility on the device, you must first select a facility. Click on the name of the facility from the list to access its classes.
@@ -48,7 +48,7 @@ You can create a copy of an existing class, with its learners and coaches, for e
 Delete class
 ------------
 
-To delete class, follow these steps.
+To delete a class, follow these steps.
 
 #. Click the |optionsVertical| options button of the chosen class in the list, or the :guilabel:`OPTIONS` button on the class page, and select **Delete class**.
 #. Click :guilabel:`DELETE` in the confirmation window to proceed, or :guilabel:`CANCEL` to exit without deleting the class.

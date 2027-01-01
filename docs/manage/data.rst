@@ -49,7 +49,7 @@ For the import to be successful, you must have a CSV file with properly formatte
 #. Wait for the file to be ready and click the :guilabel:`DOWNLOAD` button to save the CSV file which contains all users and classes you already have in the facility.
 #. Open the CSV file with an external spreadsheet program and make the required changes.
 #. Export the edited records as *a new CSV file* from the spreadsheet program.
-#. Click the :guilabel:`IMPORT` button and select that CSV file exported from the spreadsheet  to import and update users and classes.
+#. Click the :guilabel:`IMPORT` button and select that CSV file exported from the spreadsheet to import and update users and classes.
 
 .. tip:: You can also use this :download:`CSV file template </data/users_example.csv>` to get familiar with the required format. 
 
@@ -80,7 +80,7 @@ The first row must be a header row, and contain the columns:
 
 * **User type** (``USER_TYPE``) - Required
   
-  Use one of theses values:
+  Use one of these values:
 
   * ``ADMIN``
   * ``FACILITY_COACH``
@@ -97,7 +97,7 @@ The first row must be a header row, and contain the columns:
 
 * **Gender** (``GENDER``) - Optional
 
-  Use one of theses values:
+  Use one of these values:
 
   * ``MALE``
   * ``FEMALE``
@@ -141,7 +141,7 @@ To import users from a CSV file, follow these steps.
 
      Browse for the CSV file.
 
-#. Click the :guilabel:`CONTINUE` button to see the summary of changes that will be made.
+#. Click the :guilabel:`CONTINUE` button to display the summary of changes that will be made.
 
    .. figure:: /img/csv-import-review-summary.png
      :alt:
@@ -149,7 +149,7 @@ To import users from a CSV file, follow these steps.
      Review the changes in users and classes.
 
 #. Click the :guilabel:`IMPORT` button to finish importing.
-#. When you see the notification that the import was successful, click the :guilabel:`CLOSE` button.
+#. When the notification that the import was successful appears, click the :guilabel:`CLOSE` button.
 #. Open the **Users** or **Classes** tab to verify the changes.
 
 .. _csv_export:

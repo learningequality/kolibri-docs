@@ -6,7 +6,7 @@ Activities, lessons and quizzes
 Types of activities
 ===================
 
-You may see different types of icons for activities available in Kolibri channels, and you can easily distinguish them by their icons:
+The activities available in Kolibri channels are marked with different types of icons, so you can easily distinguish them:
 
 * |watchSolid| **Watch** for videos
 * |listenShaded| **Listen** for audio
@@ -19,11 +19,10 @@ When you start doing an exercise, viewing a video, or reading a document, it wil
 
 .. figure:: /img/progress-icons.png
 	:alt: Progress status for each learning material will be indicated together with their title.
-		:align: left
 
 	Progress indicator icons for learning resources.
 
-When you complete a resource, the **Resource completed** window opens. If you are signed in, you will see the points you earned, and if you are not, you will be invited to sign in or create an account to begin earning points. Depending on the resource, you can then:
+When you complete a resource, the **Resource completed** window opens. If you are signed in, the window shows the points you earned, and if you are not, you will be invited to sign in or create an account to begin earning points. Depending on the resource, you can then:
 
 * Click :guilabel:`MOVE ON` to open the next resource in the folder.
 * Click :guilabel:`STAY HERE` to stay on the resource and keep practicing.
@@ -38,7 +37,7 @@ You can open this window again with the |forwardRounded| **Next steps** button i
 |practiceShaded| Exercises
 --------------------------
 
-Kolibri **Exercises** can require you to do different things: fill in a missing number, write a formula, choose one of the available options, etc. Each correct answer gets you a check mark, and majority of exercises require 5 correct answers in a row to be completed. Some exercises can offer one or more hints, to help you solve the problem.
+Kolibri **Exercises** can require you to do different things: fill in a missing number, write a formula, choose one of the available options, etc. Each correct answer gets you a |correct| correct icon, and majority of exercises require 5 correct answers in a row to be completed. Some exercises can offer one or more hints, to help you solve the problem.
 
 Independent of the required action (writing an answer yourself or choosing one of the options), these are the steps to follow.
 
@@ -51,7 +50,7 @@ Independent of the required action (writing an answer yourself or choosing one o
    * The progress bar below the exercise is taking into account only the most recent answers you give, which means that you need to have the required number of |correct| correct icons **in the row** for the exercise to be considered completed.
 
      .. figure:: /img/get-5-correct.png
-	     :alt: If the exercise requires 5 green check marks, you must provide 5 correct answers one after another.
+	     :alt: If the exercise requires 5 correct icons, you must provide 5 correct answers one after another.
 
 	     The correct answers are not in a row; this exercise will be completed only after you give 5 correct answers one after another.
 
@@ -69,13 +68,13 @@ You can keep track of the total points you have in the upper right corner, near 
 .. .. figure:: /img/points.png
 	:alt: 
 
-Total points will also be visible on your :ref:`profile <profile>` page: access it from the main sidebar menu (below |learn| **Learn**), or from the |person| user menu.
+Total points are also shown on your :ref:`profile <profile>` page: access it from the main sidebar menu (below |learn| **Learn**), or from the |person| user menu.
 
 
 |watchSolid| Video and |listenShaded| audio player options
 ----------------------------------------------------------
 
-To play videos and listen to audio files in Kolibri you have several available control buttons at the bottom of the player screen. Move the cursor or tap on the player screen to make appear the control buttons while playing.
+To play videos and listen to audio files in Kolibri you have several available control buttons at the bottom of the player screen. Move the cursor or tap on the player screen to make the control buttons appear while playing.
 
 .. figure:: /img/video.png
 	:alt: 
@@ -162,7 +161,7 @@ Under **My themes** you can also:
 * Click :guilabel:`EDIT` to change the name or the colors of a theme, and :guilabel:`SAVE` to keep the changes.
 * Click :guilabel:`DELETE` to remove a theme, and confirm in the window that opens.
 
-You can keep up to 8 themes of your own. They are saved on the device you are using, not in your user account, so you will not see them when you sign in on another device, and other users of the same device and browser see them too.
+You can keep up to 8 themes of your own. They are saved on the device you are using, not in your user account, so they are not available when you sign in on another device, and other users of the same device and browser can use them too.
 
 
 |readShaded| Bloom book viewer options
@@ -174,7 +173,7 @@ Bloom books are listed as **Read** activities, with the same |readShaded| icon a
 * Use the |fullscreen| fullscreen button in the upper right corner to open the book in fullscreen view.
 * Close the fullscreen view with the :guilabel:`Esc` key or the |fullscreen_exit| fullscreen exit button.
 
-Depending on the content of each book, you may also see some of these buttons, all of them, or none:
+Depending on the content of each book, some of these buttons may also be available, all of them, or none:
 
 * **Read aloud** activates the read aloud feature of the book.
 * **Ignore image descriptions** skips the descriptions of images.
@@ -190,7 +189,7 @@ Articles are listed as **Read** activities, with the same |readShaded| icon as P
 
 * Scroll down the page to read the article. Kolibri follows your progress as you scroll.
 * If an image is shown smaller than its original size, click the |expand| **Expand image** button in the upper right corner of the image to open it in a larger view. In the larger view, use the **Zoom out** and **Zoom in** buttons to change the size of the image, and the |close| **Close** button to return to the article.
-* If a table is wider than your screen, scroll it sideways to see all of its columns.
+* If a table is wider than your screen, scroll it sideways to read all of its columns.
 * Videos, audio, PDF documents and ebooks in an article have the same controls as when you open them on their own (see :ref:`content_types`).
 * When you reach the end of an article, Kolibri marks it as completed and opens the **Resource completed** window. If the article contains videos, audio, documents or ebooks, Kolibri also counts your progress in them, so the article is completed only after you reach the end and finish all of them.
 
@@ -213,7 +212,7 @@ Articles are listed as **Read** activities, with the same |readShaded| icon as P
 Lessons
 =======
 
-Your teacher or coach may prepare a |lesson| lesson, a recommended set of learning materials for you or your class to view. You may have more than one lesson available at the time. You will see the recent ones on the |learn| **Home** page, under the **Recent lessons** heading, and all of them in the page of the class, under the **Your lessons** heading: select one of your classes under **Your classes** on the Home page.
+Your teacher or coach may prepare a |lesson| lesson, a recommended set of learning materials for you or your class to view. You may have more than one lesson available at the time. The recent ones are listed on the |learn| **Home** page, under the **Recent lessons** heading, and all of them in the page of the class, under the **Your lessons** heading: select one of your classes under **Your classes** on the Home page.
 
 Click on a lesson title to open its materials, and follow the indications of your teachers or coaches on how to use them.
 
@@ -226,7 +225,7 @@ Click on a lesson title to open its materials, and follow the indications of you
 Quizzes 
 =======
 
-If your teacher or coach scheduled a |quiz| quiz for you or your class, and started it, you will see it on the |learn| **Home** page under the **Recent quizzes** heading, and in the page of the class under the **Your quizzes** heading: select one of your classes under **Your classes** on the Home page to open it. You may have more than one quiz available at the time.
+If your teacher or coach scheduled a |quiz| quiz for you or your class, and started it, it appears on the |learn| **Home** page under the **Recent quizzes** heading, and in the page of the class under the **Your quizzes** heading: select one of your classes under **Your classes** on the Home page to open it. You may have more than one quiz available at the time.
 
 .. .. figure:: /img/exams3.png
 	:alt: 
@@ -235,7 +234,7 @@ The quiz cards show your progress.
 
 * A quiz that you did not start yet has no progress indicator.
 * A quiz that you started but did not submit yet is marked with the |inProgress| in-progress icon and the number of questions left, so you can easily recognize it, and click to resume when you are ready.
-* A quiz that you submitted shows your score, for example *Score: 80%*, with the |mastered| completed icon. If your coach decided to show the quiz reports only after the quiz ends, you will see the |permissions| lock icon instead until then.
+* A quiz that you submitted shows your score, for example *Score: 80%*, with the |mastered| completed icon. If your coach decided to show the quiz reports only after the quiz ends, the |permissions| lock icon is displayed instead until then.
 
 To take a quiz, follow these steps.
 
@@ -246,8 +245,8 @@ To take a quiz, follow these steps.
       :alt: 
 
 #. Each time you fill in the answer field, or select one of the available options, the question will be marked with a filled |unpublishedResource| dot in the list. The questions that you did not answer yet are marked with an empty |unpublishedChange| circle.
-#. At the top of the quiz you can see the **Time spent** on it. On a larger screen you can also see at the bottom how many questions you answered.
-#. You can review and correct your answers to all questions as many times you need before submitting.
+#. The top of the quiz shows the **Time spent** on it. On a larger screen, the bottom also shows how many questions you answered.
+#. You can review and correct your answers to all questions as many times as you need before submitting.
 #. Click the |close| close button in the upper left corner if you want to pause the quiz and come back later.
 #. Click the :guilabel:`SUBMIT QUIZ` button when you want to submit it for grading. If some of the questions are not answered, a window tells you how many, and reminds you that you cannot change your answers after you submit. Click :guilabel:`SUBMIT QUIZ` again to confirm.
 
@@ -256,7 +255,7 @@ To take a quiz, follow these steps.
 .. figure:: /img/quiz-learner-page.png
    :alt: A quiz with its questions grouped into two sections in the list at the left, the Time spent timer, and the Submit quiz button at the bottom.
 
-Once you submit a quiz, it will be marked with the |mastered| completed icon, and you can still click on it to see the score and review the report with your answers, as soon as it is visible. If the report is not visible yet, you will see the message *Quiz report coming soon*: you can see your quiz report when your coach ends the quiz.
+Once you submit a quiz, it will be marked with the |mastered| completed icon, and you can still click on it to check the score and review the report with your answers, as soon as it is available. If the report is not available yet, the message *Quiz report coming soon* is displayed: you can open your quiz report when your coach ends the quiz.
 
 .. figure:: /img/exam-result.png
 	:alt:  

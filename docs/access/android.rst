@@ -22,7 +22,7 @@ When selecting resources to import to your Android device, keep in mind 2 things
 
 * Available storage space. 
   
-  Do frequent checks in **Settings > Storage** on your device to see how much internal space is available to import.
+  Do frequent checks in **Settings > Storage** on your device to find out how much internal space is available to import.
 
 * Mobile data consumption. 
   

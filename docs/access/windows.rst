@@ -3,9 +3,9 @@
 Windows
 #######
 
-To start **Kolibri** on Windows, double-click the Kolibri desktop shortcut, or select **Kolibri** from the Start menu. You will see the notification message *Kolibri is starting... Please wait.*.
+To start **Kolibri** on Windows, double-click the Kolibri desktop shortcut, or select **Kolibri** from the Start menu. The notification message *Kolibri is starting... Please wait.* appears.
 
-When you see the notification *Kolibri is ready* with the message *Kolibri is running*, Kolibri opens in its own app window. If something goes wrong, you will see the notification *Kolibri is experiencing an error* with the location of the logs.
+When the notification *Kolibri is ready* appears with the message *Kolibri is running*, Kolibri opens in its own app window. If something goes wrong, the notification *Kolibri is experiencing an error* appears, with the location of the logs.
 
 .. figure:: /img/other-libraries.png
    :alt: The Kolibri app window on Windows, showing the Library page of the Learn app.
@@ -29,7 +29,7 @@ When you close the window with the X button, Kolibri is not stopped: it keeps ru
 Kolibri taskbar options
 ***********************
 
-While it is running, **Kolibri** displays an icon in the Windows taskbar (usually at bottom right, near the clock). Click the icon to open the Kolibri app window, or right click it to see the taskbar options.
+While it is running, **Kolibri** displays an icon in the Windows taskbar (usually at bottom right, near the clock). Click the icon to open the Kolibri app window, or right click it to display the taskbar options.
 
 .. figure:: /img/windows-taskbar-menu.png
    :alt: The Kolibri taskbar menu with the options Open Kolibri App, Open Kolibri App after sign in, Run Kolibri service on Windows startup, and Close.

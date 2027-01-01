@@ -63,7 +63,7 @@ To use picture passwords, follow these steps.
    * **Child-friendly icons** (default): the same objects, drawn in a more colorful and engaging style for young learners.
    * **Standard icons**: the same objects in the standard style.
 
-   Select the information icon (**About icon styles**) to see a preview of both styles.
+   Select the information icon (**About icon styles**) to display a preview of both styles.
 
 #. Select the **Show icon names** checkbox if you want the name of each picture to be displayed under it.
 #. Click :guilabel:`SAVE CHANGES`.

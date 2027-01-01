@@ -27,14 +27,14 @@ To create a new |lesson| lesson, follow these steps.
    .. .. figure:: /img/new-lesson.png
      :alt: 
 
-3. Click :guilabel:`SAVE CHANGES`. In this step, the lesson does not have any learning resources yet, but you can see and edit some options.
+3. Click :guilabel:`SAVE CHANGES`. In this step, the lesson does not have any learning resources yet, but you can review and edit some options.
 
    .. .. figure:: /img/lesson-options.png
      :alt: New lesson with no resources added; navigate to Options button and click to open it for more actions.
 
 4. Click :guilabel:`MANAGE RESOURCES`. A side panel opens on the right, where you can browse the channels available on your device and select the resources for the lesson.
 
-   * If you have :ref:`saved resources to bookmarks <learn_bookmarks>`, you will also see a **Bookmarks** card, from where you can select them.
+   * If you have :ref:`saved resources to bookmarks <learn_bookmarks>`, a **Bookmarks** card is also available, from where you can select them.
 
    .. figure:: /img/lesson-add-resources.png
      :alt: The Add resources to lesson side panel, with the Search button, the Bookmarks card and the list of channels.
@@ -50,7 +50,7 @@ To create a new |lesson| lesson, follow these steps.
    * **Activities**: click the type of learning activity, such as *Watch*, *Listen*, *Read*, or *Practice*.
    * **Category**: select a category, for example a school subject, and then one of its subcategories, if available.
    * **Language**, **Level** and **Accessibility**: open the section and activate one or more checkboxes.
-   * **Show resources**: activate the checkboxes to see only resources with specific characteristics, such as being suitable for beginners, or needing an internet connection, other materials or special software.
+   * **Show resources**: activate the checkboxes to list only resources with specific characteristics, such as being suitable for beginners, or needing an internet connection, other materials or special software.
 
    The matching resources are displayed automatically as you set the options.
 
@@ -72,7 +72,7 @@ To create a new |lesson| lesson, follow these steps.
    * Use the |chevronUp| up and |chevronDown| down buttons to reorder by keyboard navigation.
    * Click the |close| close button to remove a resource from the lesson.
 
-     You will see a confirmation notification at the bottom every time you change something in the lesson.
+     A confirmation notification appears at the bottom every time you change something in the lesson.
 
 10. To add more resources to the same lesson and keep editing if needed, follow the steps 4 to 8 again.
 
@@ -80,10 +80,10 @@ To create a new |lesson| lesson, follow these steps.
 Change lesson visibility
 """"""""""""""""""""""""
 
-A newly created lesson is by default *not visible to learners*, and they will not see it in the **Learn > Classes** view. 
+A newly created lesson is by default *not visible to learners*, and it does not appear in the **Your classes** section on the **Learn** page. 
 
-* Click the **Visible to learners** switch in the summary block to enable learners to see the lesson and interact with its resources.
-* Click the switch again to make the lesson invisible to learners once the designated time had passed.
+* Click the **Visible to learners** switch in the summary block to make the lesson available to learners, so they can interact with its resources.
+* Click the switch again to make the lesson invisible to learners once the designated time has passed.
 
 
 Change lesson recipients
@@ -93,7 +93,7 @@ You can change the recipients of the lesson, reassigning the lesson to a differe
 
 #. Select the desired lesson from the list in the **Lessons** tab.
 #. Click the |optionsHorizontal| options button and select **Edit details**.
-#. Select the entire class, groups or individual learners to whom you wish to assign the lesson under the *Recipients* |nbrs| heading.
+#. Select the entire class, groups or individual learners to whom you wish to assign the lesson under the *Recipients* heading.
 #. Click :guilabel:`SAVE CHANGES` to confirm, or :guilabel:`CANCEL` to exit without change.
 
 
@@ -137,9 +137,9 @@ View learner progress in lessons
 
 In the main view of the **Lessons** tab you can view the summary of the progress for all lessons created in the class. 
 
-* **Progress** column presents the summary of learners who |inProgress| *started* |nbrs| and |mastered| *completed* |nbrs| the lessons, or |helpNeeded| *need help* |nbrs| with some of the included resources.
+* **Progress** column presents the summary of learners who |inProgress| *started* and |mastered| *completed* the lessons, or |helpNeeded| *need help* with some of the included resources.
 
-* The switch in the **Visible to learners** column indicates whether the learners can access the lesson resources or not. You can change the lesson visibility from here, as well as in detail page of each lessons.
+* The switch in the **Visible to learners** column indicates whether the learners can access the lesson resources or not. You can change the lesson visibility from here, as well as in detail page of each lesson.
 
 * You can filter the lessons by **Status** (visible or not visible) and **Recipients** (entire class or groups).
   
@@ -149,8 +149,8 @@ In the main view of the **Lessons** tab you can view the summary of the progress
 To view more detailed report about the progress of learners in the class for each lesson, follow these steps. 
 
 #. Click on the lesson title to open it.
-#. In the **Resources** sub-tab, you can see the clickable list of resources, with their own *progress* |nbrs| and the *average time spent* |nbrs| values.
-#. When you click to open the single resource, you can see the progress report for each learner (|inProgress| *started*, |mastered| *completed* |nbrs| or |helpNeeded| *need help*), and the time spent on it.
+#. In the **Resources** sub-tab, the clickable list of resources is displayed, with their own *progress* and the *average time spent* values.
+#. When you click to open the single resource, the report shows the progress of each learner (|inProgress| *started*, |mastered| *completed* or |helpNeeded| *need help*), and the time spent on it.
 #. If the resource is an exercise, you can access the **Difficult questions** sub-tab and review each attempt with incorrect answers.
 #. Open the **Learners** sub-tab to access the progress report for each learner. 
 
@@ -158,7 +158,7 @@ To view more detailed report about the progress of learners in the class for eac
 Print and export coach reports
 """"""""""""""""""""""""""""""
 
-Whenever you see the |print| print and |download| download buttons, you will be able to print the report on paper, save in a PDF format, or export as a CSV file, for further analysis or to share with others. Follow these steps.
+Whenever the |print| print and |download| download buttons are available, you can print the report on paper, save in a PDF format, or export as a CSV file, for further analysis or to share with others. Follow these steps.
 
 #. Click the |print| print button for the report you want to print or save as PDF file on your local drive. You will either have to select your paper printer device, or the *Save as PDF* option in the print dialog.
     

@@ -22,7 +22,7 @@ On my own
 To do the initial setup of Kolibri for use at home, follow these steps.
 
 
-#. **Select the On my own** setup option.
+#. Select the **On my own** setup option.
    
    .. figure:: /img/on-my-own.png
       :alt:  
@@ -81,7 +81,7 @@ Group learning
    .. figure:: /img/select-device-type-full.png
       :alt:  
 
-      Select the how do you want to set up your device.
+      Select how you want to set up your device.
    
 Full device
 ***********
@@ -101,7 +101,7 @@ Create a new learning facility
 
       Select what type of learning environment is your learning facility and give it a name.
 
-#. Enable **Guest access**. 
+#. **Guest access**. Answer **Yes** or **No** to the question *Enable users to explore Kolibri without an account?*
 
    .. figure:: /img/guest-access.png
      :alt: Step 2 of 5. 
@@ -133,7 +133,7 @@ Create a new learning facility
      Review the super admin responsibilities regarding the data usage and privacy.
 
 
-#. **Create super admin account**. This admin user will be a **super admin**, able to manage not only the content, but also all users and  permissions in this facility.
+#. **Create super admin account**. This admin user will be a **super admin**, able to manage not only the content, but also all users and permissions in this facility.
 
    .. warning::
      **Make sure to save these super admin credentials in a safe place!** 
@@ -178,9 +178,9 @@ If you are part of a wider learning environment, where several learning faciliti
      Select the device from which to import the facility.
 
 
-   .. note:: If you do not see the address of the device listed, but you know the IP address, you can add it manually. Click the *Add new address* link, and fill in the required information.
+   .. note:: If the address of the device is not listed, but you know the IP address, you can add it manually. Click the *Add new device* link, and fill in the required information.
 
-   .. warning:: **Firewalls** may impede your ability to see other devices in your local network or add them as source. If you are unable to see other devices, make sure to:
+   .. warning:: **Firewalls** may prevent Kolibri from detecting other devices in your local network, or from using them as source. If the other devices are not listed, make sure to:
 
    * disable the firewalls on all the devices that you need to sync
    * restart Kolibri for broadcast to take effect
@@ -217,7 +217,7 @@ If you are part of a wider learning environment, where several learning faciliti
 
       Review the super admin responsibilities regarding the data usage and privacy.
 
-#. Wait for the facility data to load on your device. It may take some time, so please be patient. When you see the confirmation that the process is completed click the :guilabel:`Continue` button.
+#. Wait for the facility data to load on your device. It may take some time, so please be patient. When the confirmation that the process is completed appears, click the :guilabel:`Continue` button.
 
 
 .. _learn_only_device:
@@ -259,7 +259,7 @@ Create a new account for an existing facility
 
    Select the device and click the :guilabel:`Continue` button.
 
-   .. warning:: **Firewalls** may impede your ability to see other devices in your local network or add them as source. If you are unable to see other devices, make sure to:
+   .. warning:: **Firewalls** may prevent Kolibri from detecting other devices in your local network, or from using them as source. If the other devices are not listed, make sure to:
 
    * disable the firewalls on all the devices that you need to sync
    * restart Kolibri for broadcast to take effect
@@ -268,21 +268,21 @@ Create a new account for an existing facility
 
 #. **Create learner accounts**. Enter the username and password for the learner account you want to create.
 
-#. When you see the confirmation that the process is completed, you can choose to create another learner account on the same device. Otherwise, click the :guilabel:`Finish` button.
+#. When the confirmation that the process is completed appears, you can choose to create another learner account on the same device. Otherwise, click the :guilabel:`Finish` button.
    
-Once you finish the initial setup, you will see the :ref:`library` page, where you can navigate the libraries of other Kolibris in the local network, and even download some resources form them to keep in the library of your own device. 
+Once you finish the initial setup, the :ref:`library` page opens, where you can navigate the libraries of other Kolibri devices in the local network, and even download some resources from them to keep in the library of your own device. 
 
 
 Import one or more accounts from an existing facility
 """""""""""""""""""""""""""""""""""""""""""""""""""""
 
-#. Select the **Import one or more user accounts from an existing facility** option in the **Select a facility setup for this learn-only device** step. 
+#. Select the **Import one or more existing user accounts from an existing facility** option in the **Select a facility setup for this learn-only device** step. 
 
 #. Any device that has Kolibri running in the local network should appear in the **Select device** window. 
 
    Select the device and click the :guilabel:`Continue` button.
 
-   .. warning:: **Firewalls** may impede your ability to see other devices in your local network or add them as source. If you are unable to see other devices, make sure to:
+   .. warning:: **Firewalls** may prevent Kolibri from detecting other devices in your local network, or from using them as source. If the other devices are not listed, make sure to:
 
     * disable the firewalls on all the devices that you need to sync
     * restart Kolibri for broadcast to take effect
@@ -294,6 +294,6 @@ Import one or more accounts from an existing facility
    .. figure:: /img/import-account-learn-only-device.png
      :alt:  
 
-#. Wait for the learner data to load on your device. It may take some time, so please be patient. When you see the confirmation that the process is completed, you can choose to create another learner account on the same device. Otherwise, click the :guilabel:`Finish` button.
+#. Wait for the learner data to load on your device. It may take some time, so please be patient. When the confirmation that the process is completed appears, you can choose to create another learner account on the same device. Otherwise, click the :guilabel:`Finish` button.
    
-Once you finish the initial setup, you will see the :ref:`learn_home` page with the classes you have been enrolled in the main facility, and their respective assignements. If the account you just imported to your learn-only device was not enrolled in any classes on the main facility, you will see the :ref:`library` page, where you can navigate the libraries of other Kolibris in the local network, and even download some resources from them to keep in the library of your own device.
+Once you finish the initial setup, the :ref:`learn_home` page opens, with the classes you are enrolled in on the main facility, and their respective assignments. If the account you just imported to your learn-only device was not enrolled in any classes on the main facility, the :ref:`library` page opens, where you can navigate the libraries of other Kolibri devices in the local network, and even download some resources from them to keep in the library of your own device.

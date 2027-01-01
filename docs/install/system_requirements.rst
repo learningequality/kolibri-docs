@@ -30,4 +30,4 @@ Android app
 
 Kolibri Android app has been tested on devices with the Android version 8 and higher.
 
-If you are using the app in the :term:`On my own` modality, keep in mind that the storage occupied by Kolibri channels will depend on the amount and type of resources you decide to import.
+If you are using the app in the :term:`On my own` mode, keep in mind that the storage occupied by Kolibri channels will depend on the amount and type of resources you decide to import.

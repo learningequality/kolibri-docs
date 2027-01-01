@@ -43,7 +43,7 @@ To review the attendance of the class, follow these steps.
 
 #. Click :guilabel:`VIEW HISTORY` in the **Attendance** block of the **Class home** tab. The button appears once there is at least one attendance session in the class.
 #. The **Attendance history** page lists the sessions of the class, with the **Date** of each one and the number of learners that were **Present** and **Absent**. The list is displayed in pages of 10 sessions, with the arrows to move between pages.
-#. Use the **Date range** menu to select the period you want to see: **Last 7 days**, **Last 30 days** (selected by default), **Last 365 days**, **All time**, or **Custom**.
+#. Use the **Date range** menu to select the period you want to display: **Last 7 days**, **Last 30 days** (selected by default), **Last 365 days**, **All time**, or **Custom**.
 #. If you select **Custom**, choose the **Start date** and the **End date** in the **Select date range** window, and click :guilabel:`CONFIRM`.
 #. Use the |print| **Print report** and |download| **Export as CSV** buttons to print the attendance history, or to export it as a CSV file with the columns **Date**, **Present** and **Absent**. The file contains all the sessions in the selected date range, not only the ones in the current page, and its name includes the name of the class. The printed report shows the selected date range at the top.
 

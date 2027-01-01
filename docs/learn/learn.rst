@@ -7,12 +7,12 @@ Learn Home and Library
 Learn Home
 ==========
 
-Each time you sign in to **Kolibri**, the first thing you will see is the |learn| **Learn Home** page with the list of all the |classes| classes you are enrolled to. 
+Each time you sign in to **Kolibri**, the first page that opens is the |learn| **Learn Home** page, with the list of all the |classes| classes you are enrolled in. 
 
 .. .. figure:: /img/learn-classes.png
   :alt: 
 
-Below the list of classes you will see some recommended resources from your classes to continue learning, as well as recent lessons and quizzes assigned in your classes. Select one of your classes to access the full list of :ref:`lessons <lessons>` and :ref:`quizzes <quizzes>`, that teachers or coaches prepared for your class.
+Below the list of classes there are some recommended resources from your classes to continue learning, as well as recent lessons and quizzes assigned in your classes. Select one of your classes to access the full list of :ref:`lessons <lessons>` and :ref:`quizzes <quizzes>`, that teachers or coaches prepared for your class.
 
 .. note::
    When you arrive to your school or the learning center, new lessons and quizzes assigned to your class may take some time to sync with your own device, in order for you to start interacting with them. Please be patient and wait for the sync to finish. 
@@ -47,7 +47,7 @@ If the full length of the breadcrumbs becomes too wide for the width of your dis
 .. figure:: /img/breadcrumbs-folded.png
 	:alt: Click the expand more button to reveal folded breadcrumb links.
 
-When you open any resource or activity in Kolibri, you will see a series of icons in the upper part of the page.
+When you open any resource or activity in Kolibri, a series of icons appears in the upper part of the page.
 
 .. figure:: /img/resource-topbar.png
 	:alt: Buttons and icons in the resource top bar.
@@ -56,7 +56,7 @@ When you open any resource or activity in Kolibri, you will see a series of icon
 * type of the resource (video, document, app, etc.)
 * title of the resource
 * progress icon indicates if you |mastered| completed the resource, or it is still |inProgress| in progress
-* |resourceList| **View folder resources** (or **View lesson resources**, if you opened the resource from a lesson) button allows you to see other resources in the same folder or lesson
+* |resourceList| **View folder resources** (or **View lesson resources**, if you opened the resource from a lesson) button allows you to browse other resources in the same folder or lesson
 * |bookmarkEmpty| **Save to bookmarks** button allows you to save the location of the resource so you can access it easily from the |bookmark| **Bookmarks** tab.
 * |download| **Download** button appears when you are browsing :ref:`the library of another device <learn_other_libraries>` and downloads are allowed. It adds the resource to :ref:`your downloads <learn_my_downloads>`.
 * |star| **Mark resource as complete** button appears only for the resources for which the channel curator has enabled this option in Kolibri Studio. Confirm your choice in the window that opens.
@@ -79,7 +79,7 @@ If you are looking for a specific subject, topic, or term, use the search bar at
 #. Click the **Find something to learn** field. If you already searched before, Kolibri shows your **Recent searches**: select one to search for it again.
 #. Type a word or combination of words you are looking for. While you type, Kolibri suggests matching resources, with their activity type (for example *Read* or *Watch*). Select a suggestion to go directly to that resource.
 #. Press :guilabel:`Enter` or click the |search| start search button to display all the results.
-#. The number of results is displayed above them (for example *4 results*, or *More than 25 results* if there are many). If nothing matches your search, you will see *0 results*. Use the *View as list* and *View as grid* buttons to change how the results are displayed.
+#. The number of results is displayed above them (for example *4 results*, or *More than 25 results* if there are many). If nothing matches your search, *0 results* is displayed. Use the *View as list* and *View as grid* buttons to change how the results are displayed.
 #. Narrow down the results with the filter buttons under the search bar:
 
    * Your search words, with an X button to remove them.
@@ -126,13 +126,13 @@ All the resources you saved to bookmarks are available in the |bookmark| **Bookm
 Other libraries
 ---------------
 
-If your device is connected to a network where other Kolibri devices are available, you will see the **Other libraries** section at the bottom of the |library| **Library** page. Kolibri searches for the libraries around you, and tells you when it has found all the available ones.
+If your device is connected to a network where other Kolibri devices are available, the **Other libraries** section appears at the bottom of the |library| **Library** page. Kolibri searches for the libraries around you, and tells you when it has found all the available ones.
 
 .. figure:: /img/other-libraries.png
    :alt: The Other libraries section of the Library page, with the available libraries around you.
 
 * Click a library to browse its channels and resources.
-* Click the **More** link to see **All libraries** around you. Use the **Pin to my library page** button of a library to display it under **Pinned** on your **Library** page, and **Remove pin from my library page** to remove it.
+* Click the **More** link to display **All libraries** around you. Use the **Pin to my library page** button of a library to display it under **Pinned** on your **Library** page, and **Remove pin from my library page** to remove it.
 
 .. note:: Some libraries, like the **Kolibri Library**, need an Internet connection to browse and download resources.
 
@@ -149,13 +149,13 @@ Download resources from other libraries
 If your administrator allowed learners to download resources, you can add resources from other libraries to your own device, and use them later.
 
 #. Browse a library in the **Other libraries** section, and find the resource you want.
-#. Click the |download| **Download** button on the resource card, or in the top bar when you open the resource. You will see the *Download requested* message: click **Go to downloads** to see the progress.
+#. Click the |download| **Download** button on the resource card, or in the top bar when you open the resource. The *Download requested* message appears: click **Go to downloads** to follow the progress.
 #. Kolibri will download the resource when it is available in your network.
 
-You can see and manage all the downloaded resources in the |download| **My downloads** page, that you can open from the main sidebar menu (below |learn| **Learn**).
+You can review and manage all the downloaded resources in the |download| **My downloads** page, that you can open from the main sidebar menu (below |learn| **Learn**).
 
-* At the top you can see the **Total size of my downloads** and the **Available storage** on your device.
-* Use the **Activity type** filter to see only some types of resources, and the **Sort by** menu to order them: **Newest**, **Oldest**, **Largest file size**, or **Smallest file size**.
+* The top of the page shows the **Total size of my downloads** and the **Available storage** on your device.
+* Use the **Activity type** filter to list only some types of resources, and the **Sort by** menu to order them: **Newest**, **Oldest**, **Largest file size**, or **Smallest file size**.
 * The table shows the **Name**, **File size**, **Date added** and **Status** of each resource: waiting to download, in progress, downloaded, or failed. If a download fails, Kolibri may try again after some minutes.
 * To remove resources from your device, select them with the checkboxes, click :guilabel:`REMOVE SELECTED`, and confirm by clicking :guilabel:`REMOVE`.
 * You can also click the |optionsHorizontal| **More options** button of a downloaded resource card, and select **Remove from my library**.

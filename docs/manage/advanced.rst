@@ -10,7 +10,7 @@ Access additional configuration options and ways to manage Kolibri from the comm
 
   command_line
 
-Other options that can be configured through the  ``options.ini`` file.
+Other options that can be configured through the ``options.ini`` file.
 
 .. toctree::
   :maxdepth: 1
